@@ -1,0 +1,74 @@
+Applications Memory Usage (in Kilobytes):
+Uptime: 46541 Realtime: 46541
+
+** MEMINFO in pid 3771 [com.ripplegrove.livingrings.placeholder] **
+                   Pss  Private  Private  SwapPss      Rss     Heap     Heap     Heap
+                 Total    Dirty    Clean    Dirty    Total     Size    Alloc     Free
+                ------   ------   ------   ------   ------   ------   ------   ------
+  Native Heap    32706    32688        0       21    34432    47696    41129     2708
+  Dalvik Heap    23445    23392        0       26    27136    18516     9258     9258
+ Dalvik Other    14125     5968        0        0    22560                           
+        Stack     5488     5488        0        0     5488                           
+       Ashmem      356      288        0        0      736                           
+    Other dev      429        0      416        0     1152                           
+     .so mmap     9558     2640      672        0    66032                           
+    .jar mmap     3457       32      704        0    55072                           
+    .apk mmap    26917      896    10704        0    70192                           
+    .ttf mmap      240        0      112        0      368                           
+    .dex mmap    21541    21392        0        0    23248                           
+    .oat mmap       24        0        0        0     1824                           
+    .art mmap     9406     9216        0        4    22608                           
+   Other mmap     5040       16      496        0    11840                           
+        Memfd      514      192        0        0     1808                           
+      Unknown    13324    12720      592        0    16032                           
+        TOTAL   166621   114928    13696       51   360528    66212    50387    11966
+ 
+ App Summary
+                       Pss(KB)                        Rss(KB)
+                        ------                         ------
+           Java Heap:    32608                          49744
+         Native Heap:    32688                          34432
+                Code:    37152                         233072
+               Stack:     5488                           5488
+            Graphics:        0                              0
+       Private Other:    20688
+              System:    37997
+             Unknown:                                   37792
+ 
+           TOTAL PSS:   166621            TOTAL RSS:   360528       TOTAL SWAP PSS:       51
+ 
+ Objects
+               Views:       12         ViewRootImpl:        1
+         AppContexts:       13           Activities:        1
+              Assets:       26        AssetManagers:        0
+       Local Binders:      100        Proxy Binders:      123
+       Parcel memory:       40         Parcel count:      174
+    Death Recipients:       12             WebViews:        3
+ 
+ Native Allocations
+                         Count                       Total(kB)
+                        ------                         ------
+    Other (malloced):      393                             35
+ Other (nonmalloced):      234                            147
+   Bitmap (malloced):        6                              3
+ 
+ Shared Bitmaps
+                         Count                       Size(KB)
+                        ------                         ------
+              Mapped:        0                              0
+  (Enable debug.hwui.bitmap_ashmem_long_name sysprop to count unique bitmap allocations)
+ 
+ SQL
+         MEMORY_USED:      223
+  PAGECACHE_OVERFLOW:       62          MALLOC_SIZE:       46
+ 
+ DATABASES
+      pgsz     dbsz   Lookaside(b) cache hits cache misses cache size  Dbname
+PER CONNECTION STATS
+         4       96            106     4    30     6  /data/user/0/com.ripplegrove.livingrings.placeholder/no_backup/androidx.work.workdb
+         4        8                    0     0     0    (attached) temp
+         4       96             32     2    15     3  /data/user/0/com.ripplegrove.livingrings.placeholder/no_backup/androidx.work.workdb (2)
+POOL STATS
+     cache hits  cache misses    cache size  Dbname
+              6            49             9  /data/user/0/com.ripplegrove.livingrings.placeholder/no_backup/androidx.work.workdb
+ 

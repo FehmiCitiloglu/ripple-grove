@@ -1,0 +1,26 @@
+# Gradle & Kotlin build system
+.gradle/
+.kotlin/
+build/
+**/build/
+android/libs/
+
+# Local Android SDK & machine-specific configuration
+local.properties
+
+# Keystores & signing secrets (never commit!)
+*.jks
+*.keystore
+keystore/
+keystore.properties
+
+# IDE & OS files
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
+
+# Script intermediates
+__pycache__/
+*.py[cod]
+scripts/*.class

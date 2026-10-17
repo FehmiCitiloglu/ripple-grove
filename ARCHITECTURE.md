@@ -1,0 +1,24 @@
+# Ripple Grove 2.0 — Technical Architecture
+
+## 1. Module Responsibilities
+
+- **`:core` (`/core/src/main/kotlin/com/ripplegrove/`)**:
+  - **`core/`**:
+    - [`PuzzleModels.kt`](file:///Users/alien/.gemini/antigravity/scratch/ripple-grove/core/src/main/kotlin/com/ripplegrove/core/PuzzleModels.kt): Immutable domain models (`BiomeRegion`, `PlantSpecies`, `CreatureSpecies`, `ChannelSegment`, `RingDefinition`, `PlantTarget`, `LevelDefinition`, `NodeCoord`, `FlowEdge`).
+    - [`WaterSimulationEngine.kt`](file:///Users/alien/.gemini/antigravity/scratch/ripple-grove/core/src/main/kotlin/com/ripplegrove/core/WaterSimulationEngine.kt): Deterministic two-pass BFS water connectivity simulation.
+    - [`PuzzleSession.kt`](file:///Users/alien/.gemini/antigravity/scratch/ripple-grove/core/src/main/kotlin/com/ripplegrove/core/PuzzleSession.kt): Continuous drag angle tracking, cubic snap easing, outward water propagation wave, and sequential plant bloom progress.
+  - **`levels/`**:
+    - [`PuzzleSolver.kt`](file:///Users/alien/.gemini/antigravity/scratch/ripple-grove/core/src/main/kotlin/com/ripplegrove/levels/PuzzleSolver.kt): Exact BFS state-space solver computing solvability, minimum ring turns, minimum step clicks, and optimal hint rotations.
+    - [`ProceduralLevelGenerator.kt`](file:///Users/alien/.gemini/antigravity/scratch/ripple-grove/core/src/main/kotlin/com/ripplegrove/levels/ProceduralLevelGenerator.kt): Seed-based deterministic puzzle generator verified by `PuzzleSolver`.
+    - [`LevelRepository.kt`](file:///Users/alien/.gemini/antigravity/scratch/ripple-grove/core/src/main/kotlin/com/ripplegrove/levels/LevelRepository.kt): 60 verified campaign levels across 6 biomes, offline Daily Challenge generator, and Endless Procedural Grove pool.
+  - **`progression/`**:
+    - [`ProgressionModels.kt`](file:///Users/alien/.gemini/antigravity/scratch/ripple-grove/core/src/main/kotlin/com/ripplegrove/progression/ProgressionModels.kt) & [`SaveManager.kt`](file:///Users/alien/.gemini/antigravity/scratch/ripple-grove/core/src/main/kotlin/com/ripplegrove/progression/SaveManager.kt): Schema v3 atomic JSON persistence (`.tmp` $\rightarrow$ `.json` + `.bak` fallback), explicit breakdown of `basePetalsAwarded` vs. `achievementPetalsAwarded`, replay farming cap, Sanctuary layout customization, and idempotent rewarded ad deduplication.
+  - **`monetization/`**:
+    - [`MonetizationModels.kt`](file:///Users/alien/.gemini/antigravity/scratch/ripple-grove/core/src/main/kotlin/com/ripplegrove/monetization/MonetizationModels.kt) & [`RewardedAdCoordinator.kt`](file:///Users/alien/.gemini/antigravity/scratch/ripple-grove/core/src/main/kotlin/com/ripplegrove/monetization/RewardedAdCoordinator.kt): Platform-independent `AdService`, opt-in rewarded ad coordinator, and disabled `InterstitialPolicyGuard`.
+  - **`presentation/`**:
+    - [`BiomeThemes.kt`](file:///Users/alien/.gemini/antigravity/scratch/ripple-grove/core/src/main/kotlin/com/ripplegrove/presentation/BiomeThemes.kt): Centralized `DesignTokens` (`#102F28` deep forest, `#204D40` surface, `#56BE86` fresh grass, `#43CDD1` turquoise water, `#DDC59C` warm sand, `#FFF5DC` cream text, `#FFD877` gold accent, `#AA96DF` soft lavender) and 6 biome palettes.
+    - [`AudioAndAssetPool.kt`](file:///Users/alien/.gemini/antigravity/scratch/ripple-grove/core/src/main/kotlin/com/ripplegrove/presentation/AudioAndAssetPool.kt): Pre-allocated 128-slot `ParticlePool`, real-time `PerformanceMonitor` (`RipplePerf` logcat telemetry + adaptive `GraphicsQuality`), SDF-generated `NinePatch` rounded cards/pills, radial glows, and Blender 3D sprites.
+    - [`RippleGroveGame.kt`](file:///Users/alien/.gemini/antigravity/scratch/ripple-grove/core/src/main/kotlin/com/ripplegrove/presentation/RippleGroveGame.kt): Zero-allocation render loop, Main Menu Hero Floating Island, miniature terrain rings, 4-state animated water channels, 5-stage plant growth, interactive hand tutorial, sequenced Victory celebration, illustrated World Biomes, and winding Level Selection path.
+- **`:android` (`/android/src/main/kotlin/com/ripplegrove/android/`)**:
+  - [`MainActivity.kt`](file:///Users/alien/.gemini/antigravity/scratch/ripple-grove/android/src/main/kotlin/com/ripplegrove/android/MainActivity.kt): Configures OpenGL surface (`numSamples = 0` for maximum fill-rate with pre-anti-aliased textures), forwards Android `WindowInsets` (display cutout + gesture navigation bar) to `RippleGroveGame`, and manages lifecycle persistence.
+  - [`AdMobAdService.kt`](file:///Users/alien/.gemini/antigravity/scratch/ripple-grove/android/src/main/kotlin/com/ripplegrove/android/AdMobAdService.kt) & [`UmpConsentManager.kt`](file:///Users/alien/.gemini/antigravity/scratch/ripple-grove/android/src/main/kotlin/com/ripplegrove/android/UmpConsentManager.kt): Official Google Mobile Ads SDK (`24.9.0`) and UMP SDK (`3.2.0`) integration.

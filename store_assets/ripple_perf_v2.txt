@@ -1,0 +1,4 @@
+--------- beginning of main
+10-17 11:55:47.433  3771  3835 I RipplePerf: screen=MAIN_MENU fps=40.1 p50=16.8ms p95=33.4ms p99=250.0ms heapKb=24122 quality=HIGH
+10-17 11:55:49.934  3771  3835 I RipplePerf: screen=PLAY fps=60.0 p50=16.6ms p95=18.3ms p99=19.8ms heapKb=24714 quality=HIGH
+10-17 11:55:52.450  3771  3835 I RipplePerf: screen=PLAY fps=60.0 p50=16.6ms p95=18.3ms p99=18.7ms heapKb=25162 quality=HIGH
