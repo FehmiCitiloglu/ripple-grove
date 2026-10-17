@@ -1,0 +1,32 @@
+Ripple Grove - Living Rings
+Privacy Policy
+
+Effective date: 17 October 2026
+Developer: Fehmi Çitiloğlu
+Contact: fehmi@kaizokuoni.com
+
+This policy applies to the ad-free Android app, package com.ripplegrove.livingrings.
+
+The game works offline. It has no account system, advertising SDK, analytics service, tracking, or in-app purchases. The app does not collect, transmit, sell, or share personal data. It does not access advertising identifiers or request internet access.
+---
+Local progress and preferences
+
+Completed levels, stars, hints, petals, garden unlocks, cosmetic choices, daily challenges, and settings are saved in the app's private storage on your device. These files are used only to restore your progress and preferences.
+
+The app does not upload these files to the developer or a third party. Android automatic cloud backup is disabled for this app. Any local performance information is used only during the current session and is not transmitted.
+---
+Permissions and children
+
+The game requests vibration permission for optional haptic feedback. You can turn haptics off in Settings. It does not request access to your contacts, camera, microphone, location, photos, or shared files.
+
+The app does not knowingly collect personal information from anyone, including children. All puzzles and progression work without advertisements, an account, or a network connection.
+
+The app does not open external websites or send messages on your behalf.
+---
+Deleting local data
+
+To remove progress and preferences, use Android Settings > Apps > Ripple Grove > Storage > Clear storage, or uninstall the app. Clearing storage or uninstalling deletes your local progress; the developer cannot recover it because it is not stored on a server.
+
+If you contact us by email, your email provider processes that message under its own policy. We use information you voluntarily send only to respond to your request.
+
+Changes to this policy will be included with an app update and an updated effective date. For questions, contact fehmi@kaizokuoni.com.

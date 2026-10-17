@@ -1,0 +1,32 @@
+Ripple Grove - Canlı Halkalar
+Gizlilik Politikası
+
+Yürürlük tarihi: 17 Ekim 2026
+Geliştirici: Fehmi Çitiloğlu
+İletişim: fehmi@kaizokuoni.com
+
+Bu politika, com.ripplegrove.livingrings paket adlı reklamsız Android uygulaması için geçerlidir.
+
+Oyun çevrimdışı çalışır. Hesap sistemi, reklam SDK'sı, analiz hizmeti, takip veya uygulama içi satın alma içermez. Uygulama kişisel veri toplamaz, iletmez, satmaz veya paylaşmaz. Reklam kimliklerine erişmez ve internet izni istemez.
+---
+Yerel ilerleme ve tercihler
+
+Tamamlanan bölümler, yıldızlar, ipuçları, yapraklar, bahçe öğeleri, kozmetik seçimler, günlük bulmacalar ve ayarlar cihazınızdaki uygulamaya özel alanda saklanır. Bu dosyalar yalnızca ilerlemenizi ve tercihlerinizi korumak için kullanılır.
+
+Uygulama bu dosyaları geliştiriciye veya üçüncü taraflara yüklemez. Android otomatik bulut yedeklemesi bu uygulama için kapalıdır. Yerel performans bilgileri yalnızca geçerli oturumda kullanılır ve iletilmez.
+---
+İzinler ve çocukların gizliliği
+
+Oyun, isteğe bağlı dokunsal geri bildirim için titreşim izni ister. Titreşimi Ayarlar'dan kapatabilirsiniz. Rehberinize, kameranıza, mikrofonunuza, konumunuza, fotoğraflarınıza veya ortak dosyalarınıza erişim istemez.
+
+Uygulama çocuklar dahil hiç kimseden bilerek kişisel bilgi toplamaz. Tüm bulmacalar ve ilerleme; reklam, hesap veya ağ bağlantısı gerektirmeden çalışır.
+
+Uygulama sizin adınıza harici site açmaz veya mesaj göndermez.
+---
+Yerel verileri silme
+
+İlerleme ve tercihleri silmek için Android Ayarlar > Uygulamalar > Ripple Grove > Depolama > Verileri sil yolunu izleyin veya uygulamayı kaldırın. Bu işlem yerel ilerlemenizi siler. Veriler sunucuda tutulmadığından geliştirici bunları geri getiremez.
+
+Bize e-posta gönderirseniz, e-posta sağlayıcınız mesajı kendi politikasına göre işler. Gönüllü olarak gönderdiğiniz bilgileri yalnızca talebinizi yanıtlamak için kullanırız.
+
+Bu politika değişirse güncel metin ve yürürlük tarihi uygulama güncellemesiyle sunulur. Sorularınız için: fehmi@kaizokuoni.com.

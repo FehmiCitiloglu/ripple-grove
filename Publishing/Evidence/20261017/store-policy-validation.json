@@ -1,0 +1,17 @@
+{
+  "valid": true,
+  "languages": [
+    "en",
+    "tr"
+  ],
+  "htmlH1Count": 1,
+  "duplicateIds": false,
+  "scripts": 0,
+  "externalResourceTags": [],
+  "allPolicyParagraphsMatchMarkdown": true,
+  "publicPrivacySource": "docs/privacy/index.html",
+  "privacyUrl": "https://fehmicitiloglu.github.io/ripple-grove-privacy/",
+  "screenshotsRequiredPerLocale": 2,
+  "screenshotsPresent": 0,
+  "screenshotValidationComplete": false
+}

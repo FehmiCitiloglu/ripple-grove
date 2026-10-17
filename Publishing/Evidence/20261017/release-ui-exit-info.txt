@@ -1,0 +1,8 @@
+ACTIVITY MANAGER PROCESS EXIT INFO (dumpsys activity exit-info)
+Last Timestamp of Persistence Into Persistent Storage: 2026-10-17 15:03:52.507
+  package: com.ripplegrove.livingrings
+    Historical Process Exit for uid=10213
+        ApplicationExitInfo #0:
+          timestamp=2026-10-17 14:03:23.344 pid=7349 realUid=10213 packageUid=10213 definingUid=10213 user=0
+          process=com.ripplegrove.livingrings reason=16 (PACKAGE UPDATED) subreason=0 (UNKNOWN) status=0
+          importance=100 pss=0.00 rss=0.00 description=stop com.ripplegrove.livingrings due to installPackageLI state=empty trace=null

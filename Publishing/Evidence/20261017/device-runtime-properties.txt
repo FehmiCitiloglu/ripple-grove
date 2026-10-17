@@ -1,0 +1,6 @@
+Observed via adb -s emulator-5554 on 2026-10-17:
+ro.build.version.sdk=35
+ro.build.version.release=15
+ro.product.model=Pixel Tablet
+wm size: Physical size:1200x1920; Override size:1080x1920
+Project targetSdk36 is separate from device API35.

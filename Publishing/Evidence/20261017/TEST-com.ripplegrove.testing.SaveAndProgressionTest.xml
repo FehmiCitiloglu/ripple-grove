@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.ripplegrove.testing.SaveAndProgressionTest" tests="6" skipped="0" failures="0" errors="0" timestamp="2026-10-17T10:51:17.628Z" hostname="MacBookPro.home" time="0.045">
+  <properties/>
+  <testcase name="schema migration upgrades v1 and v2 save data to current schema cleanly" classname="com.ripplegrove.testing.SaveAndProgressionTest" time="0.0"/>
+  <testcase name="cosmetics can be unlocked and equipped with earned gameplay petals without watching ads" classname="com.ripplegrove.testing.SaveAndProgressionTest" time="0.007"/>
+  <testcase name="save manager persists atomically to disk and recovers from backup if primary is corrupted" classname="com.ripplegrove.testing.SaveAndProgressionTest" time="0.036"/>
+  <testcase name="graphics quality, high contrast mode, and sanctuary layout variant persist accurately" classname="com.ripplegrove.testing.SaveAndProgressionTest" time="0.0"/>
+  <testcase name="level completion separates base petals from achievement bonus and caps replay farming" classname="com.ripplegrove.testing.SaveAndProgressionTest" time="0.001"/>
+  <testcase name="completing levels unlocks regions, sanctuary elements, journal species, hint tokens, and achievements" classname="com.ripplegrove.testing.SaveAndProgressionTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -1,0 +1,50 @@
+{
+  "valid": true,
+  "details": {
+    "localeCount": 2,
+    "locales": {
+      "en-US": {
+        "valid": true,
+        "title": {
+          "present": true,
+          "length": 26,
+          "maxLength": 30,
+          "valid": true
+        },
+        "shortDescription": {
+          "present": true,
+          "length": 74,
+          "maxLength": 80,
+          "valid": true
+        },
+        "fullDescription": {
+          "present": true,
+          "length": 1555,
+          "maxLength": 4000,
+          "valid": true
+        }
+      },
+      "tr-TR": {
+        "valid": true,
+        "title": {
+          "present": true,
+          "length": 28,
+          "maxLength": 30,
+          "valid": true
+        },
+        "shortDescription": {
+          "present": true,
+          "length": 70,
+          "maxLength": 80,
+          "valid": true
+        },
+        "fullDescription": {
+          "present": true,
+          "length": 1593,
+          "maxLength": 4000,
+          "valid": true
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,17 @@
+--------- beginning of crash
+10-17 13:07:40.208  2472  2502 E AndroidRuntime: FATAL EXCEPTION: Thread-2
+10-17 13:07:40.208  2472  2502 E AndroidRuntime: Process: com.android.hotwordenrollment.okgoogle, PID: 2472
+10-17 13:07:40.208  2472  2502 E AndroidRuntime: java.lang.NoClassDefFoundError: Failed resolution of: Lcom/android/hotwordenrollment/common/EnrollmentUtil;
+10-17 13:07:40.208  2472  2502 E AndroidRuntime: 	at com.android.hotwordenrollment.common.StartupReceiver.updateSoundModel(StartupReceiver.java:56)
+10-17 13:07:40.208  2472  2502 E AndroidRuntime: 	at com.android.hotwordenrollment.common.StartupReceiver.-$$Nest$smupdateSoundModel(StartupReceiver.java:0)
+10-17 13:07:40.208  2472  2502 E AndroidRuntime: 	at com.android.hotwordenrollment.common.StartupReceiver$1.run(StartupReceiver.java:48)
+10-17 13:07:40.208  2472  2502 E AndroidRuntime: Caused by: java.lang.ClassNotFoundException: com.android.hotwordenrollment.common.EnrollmentUtil
+10-17 13:07:40.208  2472  2502 E AndroidRuntime: 	... 3 more
+10-17 13:07:40.886  2545  2560 E AndroidRuntime: FATAL EXCEPTION: Thread-2
+10-17 13:07:40.886  2545  2560 E AndroidRuntime: Process: com.android.hotwordenrollment.xgoogle, PID: 2545
+10-17 13:07:40.886  2545  2560 E AndroidRuntime: java.lang.NoClassDefFoundError: Failed resolution of: Lcom/android/hotwordenrollment/common/EnrollmentUtil;
+10-17 13:07:40.886  2545  2560 E AndroidRuntime: 	at com.android.hotwordenrollment.common.StartupReceiver.updateSoundModel(StartupReceiver.java:56)
+10-17 13:07:40.886  2545  2560 E AndroidRuntime: 	at com.android.hotwordenrollment.common.StartupReceiver.-$$Nest$smupdateSoundModel(StartupReceiver.java:0)
+10-17 13:07:40.886  2545  2560 E AndroidRuntime: 	at com.android.hotwordenrollment.common.StartupReceiver$1.run(StartupReceiver.java:48)
+10-17 13:07:40.886  2545  2560 E AndroidRuntime: Caused by: java.lang.ClassNotFoundException: com.android.hotwordenrollment.common.EnrollmentUtil
+10-17 13:07:40.886  2545  2560 E AndroidRuntime: 	... 3 more

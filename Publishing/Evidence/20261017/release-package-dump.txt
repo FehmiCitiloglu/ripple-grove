@@ -1,0 +1,142 @@
+Activity Resolver Table:
+  Non-Data Actions:
+      android.intent.action.MAIN:
+        76784d5 com.ripplegrove.livingrings/com.ripplegrove.android.MainActivity filter 34aa4ea
+          Action: "android.intent.action.MAIN"
+          Category: "android.intent.category.LAUNCHER"
+
+Receiver Resolver Table:
+  Non-Data Actions:
+      androidx.profileinstaller.action.SAVE_PROFILE:
+        c03b3db com.ripplegrove.livingrings/androidx.profileinstaller.ProfileInstallReceiver filter fa625b6
+          Action: "androidx.profileinstaller.action.SAVE_PROFILE"
+      androidx.profileinstaller.action.INSTALL_PROFILE:
+        c03b3db com.ripplegrove.livingrings/androidx.profileinstaller.ProfileInstallReceiver filter 4c27e78
+          Action: "androidx.profileinstaller.action.INSTALL_PROFILE"
+      androidx.profileinstaller.action.SKIP_FILE:
+        c03b3db com.ripplegrove.livingrings/androidx.profileinstaller.ProfileInstallReceiver filter 2289951
+          Action: "androidx.profileinstaller.action.SKIP_FILE"
+      androidx.profileinstaller.action.BENCHMARK_OPERATION:
+        c03b3db com.ripplegrove.livingrings/androidx.profileinstaller.ProfileInstallReceiver filter 9ffb2b7
+          Action: "androidx.profileinstaller.action.BENCHMARK_OPERATION"
+
+Domain verification status:
+
+Permissions:
+  Permission [com.ripplegrove.livingrings.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION] (1d1ef13):
+    sourcePackage=com.ripplegrove.livingrings
+    uid=10213 gids=[] type=0 prot=signature
+    perm=PermissionInfo{8ecc550 com.ripplegrove.livingrings.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION}
+    flags=0x0
+
+Registered ContentProviders:
+  com.ripplegrove.livingrings/androidx.startup.InitializationProvider:
+    Provider{cce9349 com.ripplegrove.livingrings/androidx.startup.InitializationProvider}
+
+ContentProvider Authorities:
+  [com.ripplegrove.livingrings.androidx-startup]:
+    Provider{cce9349 com.ripplegrove.livingrings/androidx.startup.InitializationProvider}
+      applicationInfo=ApplicationInfo{84b244e com.ripplegrove.livingrings}
+
+Key Set Manager:
+  [com.ripplegrove.livingrings]
+      Signing KeySets: 66
+
+Packages:
+  Package [com.ripplegrove.livingrings] (f62696f):
+    appId=10213
+    pkg=Package{3e0e67c com.ripplegrove.livingrings}
+    codePath=/data/app/~~eM6KIW_jNEohMjcx7FtWsQ==/com.ripplegrove.livingrings-I2uq0blXm1UWoi_ni96QaA==
+    resourcePath=/data/app/~~eM6KIW_jNEohMjcx7FtWsQ==/com.ripplegrove.livingrings-I2uq0blXm1UWoi_ni96QaA==
+    legacyNativeLibraryDir=/data/app/~~eM6KIW_jNEohMjcx7FtWsQ==/com.ripplegrove.livingrings-I2uq0blXm1UWoi_ni96QaA==/lib
+    extractNativeLibs=false
+    primaryCpuAbi=arm64-v8a
+    secondaryCpuAbi=null
+    cpuAbiOverride=null
+    versionCode=1 minSdk=26 targetSdk=36
+    minExtensionVersions=[]
+    versionName=1.0.0
+    hiddenApiEnforcementPolicy=2
+    usesNonSdkApi=false
+    splits=[base]
+    apkSigningVersion=2
+    flags=[ HAS_CODE ALLOW_CLEAR_USER_DATA ]
+    privateFlags=[ PRIVATE_FLAG_ACTIVITIES_RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION ALLOW_AUDIO_PLAYBACK_CAPTURE PRIVATE_FLAG_ALLOW_NATIVE_HEAP_POINTER_TAGGING ]
+    forceQueryable=false
+    scannedAsStoppedSystemApp=false
+    supportsScreens=[small, medium, large, xlarge, resizeable, anyDensity]
+    timeStamp=2026-10-17 13:54:54
+    lastUpdateTime=2026-10-17 13:54:54
+    installerPackageName=null
+    installerPackageUid=-1
+    initiatingPackageName=com.android.shell
+    originatingPackageName=null
+    packageSource=1
+    appMetadataFilePath=null
+    appMetadataSource=0
+    signatures=PackageSignatures{ce41b05 version:2, signatures:[3a3c6849], past signatures:[]}
+    installPermissionsFixed=false
+    pkgFlags=[ HAS_CODE ALLOW_CLEAR_USER_DATA ]
+    privatePkgFlags=[ PRIVATE_FLAG_ACTIVITIES_RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION ALLOW_AUDIO_PLAYBACK_CAPTURE PRIVATE_FLAG_ALLOW_NATIVE_HEAP_POINTER_TAGGING ]
+    apexModuleName=null
+    declared permissions:
+      com.ripplegrove.livingrings.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: prot=signature
+    requested permissions:
+      android.permission.VIBRATE
+      com.ripplegrove.livingrings.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+    install permissions:
+      android.permission.VIBRATE: granted=true
+      com.ripplegrove.livingrings.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: granted=true
+    User 0: ceDataInode=549472 deDataInode=393794 installed=true hidden=false suspended=false distractionFlags=0 stopped=false notLaunched=false enabled=0 instant=false virtual=false quarantined=false
+      installReason=0
+      dataDir=/data/user/0/com.ripplegrove.livingrings
+      firstInstallTime=2026-10-17 13:54:54
+      uninstallReason=0
+      overlay paths:
+        /product/overlay/NavigationBarModeGestural/NavigationBarModeGesturalOverlay.apk
+        /data/resource-cache/com.android.systemui-neutral-qxOA.frro
+        /data/resource-cache/com.android.systemui-accent-Tb7h.frro
+        /data/resource-cache/com.android.systemui-dynamic-b7PI.frro
+      legacy overlay paths:
+        /product/overlay/NavigationBarModeGestural/NavigationBarModeGesturalOverlay.apk
+      runtime permissions:
+
+Queries:
+  system apps queryable: false
+  queries via forceQueryable:
+  queries via package name:
+  queries via component:
+    com.google.android.as:
+      com.ripplegrove.livingrings
+    com.google.android.settings.intelligence:
+      com.ripplegrove.livingrings
+  queryable via interaction:
+    User 0:
+      [com.android.dynsystem,android,com.android.server.telecom,com.android.emulator.multidisplay,com.android.localtransport,com.android.keychain,com.android.providers.settings,com.android.DeviceAsWebcam,com.android.inputdevices,com.android.location.fused,com.android.settings]:
+        com.ripplegrove.livingrings
+      [com.google.android.gms,com.google.android.gsf]:
+        com.ripplegrove.livingrings
+      com.google.android.inputmethod.latin:
+        com.ripplegrove.livingrings
+      com.google.android.providers.media.module:
+        com.ripplegrove.livingrings
+  queryable via uses-library:
+
+Dexopt state:
+  [com.ripplegrove.livingrings]
+    path: /data/app/~~eM6KIW_jNEohMjcx7FtWsQ==/com.ripplegrove.livingrings-I2uq0blXm1UWoi_ni96QaA==/base.apk
+      arm64: [status=verify] [reason=install] [primary-abi]
+        [location is /data/app/~~eM6KIW_jNEohMjcx7FtWsQ==/com.ripplegrove.livingrings-I2uq0blXm1UWoi_ni96QaA==/oat/arm64/base.odex]
+    known secondary dex files:
+      /data/user/0/com.ripplegrove.livingrings/cache/1762298034389.jar (removed)
+        arm64: [status=error] [reason=error] [primary-abi]
+          [location is Failed to create OatFileAssistant: Failed to load class loader context files for '/data/user/0/com.ripplegrove.livingrings/cache/1762298034389.jar' with context 'PCL[];PCL[/data/app/~~x4Sh6ZTEaD5fy-DTRxnD-A==/com.ripplegrove.livingrings-76a7whhHTLedF-iVOuLlPg==/base.apk]']
+        class loader context: PCL[];PCL[/data/app/~~x4Sh6ZTEaD5fy-DTRxnD-A==/com.ripplegrove.livingrings-76a7whhHTLedF-iVOuLlPg==/base.apk]
+      /data/user/0/com.ripplegrove.livingrings/cache/1787936389793.jar (removed)
+        arm64: [status=error] [reason=error] [primary-abi]
+          [location is Failed to create OatFileAssistant: Failed to load class loader context files for '/data/user/0/com.ripplegrove.livingrings/cache/1787936389793.jar' with context 'PCL[];PCL[/data/app/~~x4Sh6ZTEaD5fy-DTRxnD-A==/com.ripplegrove.livingrings-76a7whhHTLedF-iVOuLlPg==/base.apk]']
+        class loader context: PCL[];PCL[/data/app/~~x4Sh6ZTEaD5fy-DTRxnD-A==/com.ripplegrove.livingrings-76a7whhHTLedF-iVOuLlPg==/base.apk]
+
+Compiler stats:
+  [com.ripplegrove.livingrings]
+     base.apk - 1448

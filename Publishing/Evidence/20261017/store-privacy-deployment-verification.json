@@ -1,0 +1,25 @@
+{
+  "verifiedAtUtc": "2026-10-17T10:56:48.055354+00:00",
+  "url": "https://fehmicitiloglu.github.io/ripple-grove-privacy/",
+  "httpStatus": 200,
+  "title": "Ripple Grove — Privacy Policy / Gizlilik Politikası",
+  "package": "com.ripplegrove.livingrings",
+  "contact": "fehmi@kaizokuoni.com",
+  "liveMatchesSourceExactly": true,
+  "sha256": "34e3e4b7992beb9b84b7bdc2e72b8dd42c34065eea411ebf2cf474ffdff33a64",
+  "externalResourceTags": [],
+  "repository": "https://github.com/FehmiCitiloglu/ripple-grove-privacy",
+  "publicRepositoryFiles": [
+    ".nojekyll",
+    "index.html"
+  ],
+  "buildStatus": "built",
+  "commit": "afccad818a98baff44c66985b7858f519ea64506",
+  "httpsEnforced": true,
+  "source": {
+    "branch": "main",
+    "path": "/"
+  },
+  "applicationSourcePublished": false,
+  "browserVisualReviewPerformed": false
+}

@@ -1,0 +1,21 @@
+{
+  "valid": true,
+  "details": {
+    "locales": {
+      "en-US": {
+        "phoneScreenshots": {
+          "count": 0,
+          "maxCount": 8,
+          "valid": true
+        }
+      },
+      "tr-TR": {
+        "phoneScreenshots": {
+          "count": 0,
+          "maxCount": 8,
+          "valid": true
+        }
+      }
+    }
+  }
+}

@@ -6,10 +6,6 @@ plugins {
 val gdxVersion = "1.14.2"
 val natives by configurations.creating
 
-val adEnvModeProp = (project.findProperty("ripplegrove.adEnvMode") as? String) ?: "DEVELOPMENT"
-val prodAuthorizedProp = ((project.findProperty("ripplegrove.productionAdsAuthorized") as? String)?.toBoolean()) ?: false
-val interstitialEnabledProp = ((project.findProperty("ripplegrove.interstitialAdsEnabled") as? String)?.toBoolean()) ?: false
-
 android {
     namespace = "com.ripplegrove.android"
     compileSdk = 36
@@ -24,21 +20,6 @@ android {
         ndk {
             abiFilters += listOf("arm64-v8a", "armeabi-v7a", "x86", "x86_64")
         }
-
-        // Official Google Mobile Ads sample/test App ID for safe development & internal testing
-        manifestPlaceholders["admobAppId"] = "ca-app-pub-3940256099942544~3347511713"
-
-        buildConfigField("String", "AD_ENV_MODE", "\"$adEnvModeProp\"")
-        buildConfigField("boolean", "PRODUCTION_ADS_AUTHORIZED", prodAuthorizedProp.toString())
-        buildConfigField("boolean", "INTERSTITIAL_ADS_ENABLED", interstitialEnabledProp.toString())
-        buildConfigField("String", "TEST_REWARDED_AD_UNIT_ID", "\"ca-app-pub-3940256099942544/5224354917\"")
-        buildConfigField("String", "TEST_INTERSTITIAL_AD_UNIT_ID", "\"ca-app-pub-3940256099942544/1033173712\"")
-        buildConfigField("String", "PROD_REWARDED_AD_UNIT_ID", "\"\"")
-        buildConfigField("String", "PROD_INTERSTITIAL_AD_UNIT_ID", "\"\"")
-    }
-
-    buildFeatures {
-        buildConfig = true
     }
 
     val signingDirCandidates = listOf(
@@ -68,27 +49,25 @@ android {
     buildTypes {
         getByName("debug") {
             isMinifyEnabled = false
-            buildConfigField("String", "AD_ENV_MODE", "\"DEVELOPMENT\"")
-            buildConfigField("boolean", "PRODUCTION_ADS_AUTHORIZED", "false")
-            buildConfigField("boolean", "INTERSTITIAL_ADS_ENABLED", "false")
         }
         create("internalTest") {
             initWith(getByName("debug"))
             matchingFallbacks += listOf("debug")
-            buildConfigField("String", "AD_ENV_MODE", "\"INTERNAL_TEST\"")
-            buildConfigField("boolean", "PRODUCTION_ADS_AUTHORIZED", "false")
-            buildConfigField("boolean", "INTERSTITIAL_ADS_ENABLED", "false")
         }
         getByName("release") {
             isMinifyEnabled = false
-            signingConfig = if (activeSigningDir != null) {
-                signingConfigs.getByName("upload")
-            } else {
-                signingConfigs.getByName("debug")
+            signingConfig = signingConfigs.findByName("upload")
+        }
+    }
+
+    // Never produce a release signed with the development key or an unsigned release.
+    tasks.matching {
+        it.name in setOf("preReleaseBuild", "packageRelease", "packageReleaseBundle", "signReleaseBundle")
+    }.configureEach {
+        doFirst {
+            check(activeSigningDir != null) {
+                "Release requires RippleGrove-upload.keystore and recovery.json in keystore/ or the iCloud Android Signing directory."
             }
-            buildConfigField("String", "AD_ENV_MODE", "\"PRODUCTION\"")
-            buildConfigField("boolean", "PRODUCTION_ADS_AUTHORIZED", prodAuthorizedProp.toString())
-            buildConfigField("boolean", "INTERSTITIAL_ADS_ENABLED", "false")
         }
     }
 
@@ -133,9 +112,6 @@ dependencies {
 
     implementation("androidx.core:core-ktx:1.16.0")
     implementation("androidx.appcompat:appcompat:1.7.1")
-    implementation("com.google.android.gms:play-services-ads:24.9.0")
-    implementation("com.google.android.ump:user-messaging-platform:3.2.0")
-
     testImplementation("junit:junit:4.13.2")
 }
 

@@ -1,89 +1,85 @@
-# Google Play Store Listing Copy (English & Turkish) — Ripple Grove
+# Ripple Grove — Google Play mağaza metinleri
 
----
+Bu metinler 17 Ekim 2026 tarihli reklamsız Android sürümündeki özelliklere göre hazırlanmıştır. Yayımlanabilir dosyalar `Publishing/GooglePlay/metadata/` altında tutulur. Uygulama ücretsiz yayımlanacaksa fiyat Play Console'da ayrıca ayarlanır; metinlerde bir fiyat sözü verilmez.
 
-## 1. English (`en-US`) Store Listing
+## English — `en-US`
 
-- **App Title (30 chars max):**
-  `Ripple Grove: Living Rings` (26 chars)
+**Title:** Ripple Grove: Living Rings
 
-- **Short Description (80 chars max):**
-  `Rotate living rings, guide pure spring water, and restore cozy island nature!` (77 chars)
+**Short description:** Rotate rings, connect water channels, and bring miniature islands to life.
 
-- **Full Description (4000 chars max):**
-  ```text
-  Restore miniature living islands to vibrant bloom in Ripple Grove — Living Rings, a relaxing botanical puzzle game designed for calm, satisfying play.
+**Full description:**
 
-  At the heart of every dormant island lies a crystal water spring. By gently rotating concentric stone and moss rings with one finger, you align carved channels and guide life-giving water outward to thirsty pines, lotus blossoms, sakura trees, and glowing woodland mushrooms.
+Restore miniature islands in Ripple Grove: Living Rings, an offline nature puzzle game.
 
-  As water flows through your connected network:
-  • Dry earth transforms into lush emerald grass
-  • Dormant trees and water lotuses bloom sequentially
-  • Butterflies and woodland creatures return to the grove
-  • Gentle water ripples and soothing harmonic chimes respond to every connection
+Rotate concentric rings to connect water channels from a central spring to the plants around each island. Follow the flow, try a new alignment, and watch the grove bloom when every plant receives water.
 
-  EXPLORE 6 DISTINCT BIOME REGIONS
-  • First Spring — Sunlit glades introducing intuitive concentric ring alignment
-  • Moss Gardens — Branched waterways and move-efficiency mastery
-  • Crystal Streams — Resonant crystal junctions and conditional gates
-  • Wind Meadows — Breezy highlands with golden pollination currents
-  • Moonlit Forest — Bioluminescent nocturnal conduits and advanced routing
-  • Living Sanctuary — Multi-stage master puzzles uniting every mechanic
+A JOURNEY THROUGH SIX REGIONS
+Play 60 campaign puzzles across First Spring, Moss Gardens, Crystal Streams, Wind Meadows, Moonlit Forest, and Living Sanctuary. Early islands introduce the controls, while later puzzles add more rings and branching routes. Replay islands to improve your move count and earn stars.
 
-  GROW YOUR PERSISTENT SANCTUARY GARDEN
-  Every puzzle you complete brings permanent life to your personal Sanctuary island. Unlock emerald pine groves, blooming lotus lagoons, mossy stepping stones, golden butterflies, and the ancient Sanctuary World Tree.
+MORE ISLANDS TO EXPLORE
+Try the Daily Island, generated on your device using the date, or play additional puzzles in Endless Procedural Grove. Both modes work offline.
 
-  FEATURES DESIGNED WITH RESPECT FOR PLAYERS
-  • 60 verified campaign levels plus an Endless Procedural Grove generator
-  • Offline Daily Challenge — play a fresh deterministic puzzle every day with no internet required and no streak penalties
-  • Complete Flora & Fauna Discovery Journal
-  • Custom ring materials and water shimmer cosmetics unlockable through normal gameplay
-  • One-finger Drag-to-Rotate or accessible Tap-to-Rotate controls
-  • Reduced Motion mode, adjustable sound/music, and gentle haptic feedback
-  • Full English and Turkish language support
-  • No mandatory ads, no pay-to-win mechanics, and no account registration required
-  ```
+GROW YOUR SANCTUARY
+Earn flower petals through play, unlock garden elements, and change your Sanctuary layout. Discover plants and creatures in the journal, collect achievements, and unlock ring and water color themes with petals earned in the game.
 
----
+PLAY AT YOUR OWN PACE
+• Drag rings or choose tap-to-rotate controls
+• Use earned hint tokens when you need a nudge
+• Adjust sound effects, ambient audio, vibration, and graphics quality
+• Choose reduced motion or high contrast settings
+• Switch between English and Turkish
 
-## 2. Turkish (`tr-TR`) Store Listing
+NO ADS OR IN-APP PURCHASES
+Play without advertisements, paid items, account registration, or an internet connection. Progress and settings are saved on your device. There is no cloud save; clearing app data or uninstalling the game removes local progress.
 
-- **Uygulama Adı (En fazla 30 karakter):**
-  `Ripple Grove: Canlı Halkalar` (28 karakter)
+## Türkçe — `tr-TR`
 
-- **Kısa Açıklama (En fazla 80 karakter):**
-  `Canlı halkaları çevirin, pınar suyunu yönlendirin ve huzurlu adaları yeşertin!` (78 karakter)
+**Başlık:** Ripple Grove: Canlı Halkalar
 
-- **Tam Açıklama (En fazla 4000 karakter):**
-  ```text
-  Huzurlu ve tatmin edici bir doğa bulmacası olan Ripple Grove — Canlı Halkalar ile minyatür adaları yeniden hayata döndürün.
+**Kısa açıklama:** Halkaları çevir, su yollarını birleştir ve minyatür adalara hayat ver.
 
-  Uyuyan her adanın kalbinde berrak bir su pınarı yer alır. Eş merkezli taş ve yosun halkaları tek parmağınızla nazikçe çevirerek su kanallarını hizalayın; çam ağaçlarına, su nilüferlerine, sakura ağaçlarına ve parlayan orman mantarlarına can suyu ulaştırın.
+**Tam açıklama:**
 
-  Su, bağladığınız kanallardan akarken:
-  • Kurak topraklar canlı zümrüt yeşili çimenlere dönüşür
-  • Uyuyan ağaçlar ve nilüferler sırayla çiçek açar
-  • Kelebekler ve orman canlıları koruya geri döner
-  • Her doğru bağlantıda huzurlu su sesleri ve melodik tınılar duyulur
+Çevrimdışı doğa bulmacası Ripple Grove: Canlı Halkalar ile minyatür adaları yeniden yeşert.
 
-  6 FARKLI DOĞA BÖLGESİNİ KEŞFEDİN
-  • İlk Pınar — Güneşli açıklıklarda sezgisel halka hizalama
-  • Yosun Bahçeleri — Çok dallı su yolları ve hamle verimliliği hedefleri
-  • Kristal Dereler — Kristal rezonatörler ve koşullu kapılar
-  • Rüzgar Çayırları — Altın polen akıntılarıyla esintili yaylalar
-  • Ayışığı Ormanı — Karanlıkta parlayan biyolüminesan gece kanalları
-  • Canlı Sığınak — Tüm mekanikleri birleştiren usta ekosistem bulmacaları
+Eş merkezli halkaları çevirerek adanın ortasındaki pınardan bitkilere uzanan su yollarını birleştir. Suyun izini takip et, farklı hizalamaları dene ve tüm bitkiler suya kavuştuğunda korunun canlanmasını izle.
 
-  KİŞİSEL SIĞINAK BAHÇENİZİ BÜYÜTÜN
-  Tamamladığınız her bulmaca, kalıcı Sığınak adanıza yeni ağaçlar, açan nilüfer göletleri, yosunlu taşlar, altın kelebekler ve kadim Sığınak Dünya Ağacı kazandırır.
+ALTI BÖLGEDE BİR YOLCULUK
+İlk Pınar, Yosun Bahçeleri, Kristal Dereler, Rüzgar Çayırları, Ayışığı Ormanı ve Canlı Sığınak boyunca 60 macera bulmacasını çöz. İlk adalarda kontrolleri öğren; ilerleyen bulmacalarda daha fazla halka ve dallanan su yollarıyla karşılaş. Hamle sayını iyileştirmek ve yıldız kazanmak için adaları yeniden oyna.
 
-  OYUNCU DOSTU ÖZELLİKLER
-  • 60 doğrulanmış macera bölümü ve Sonsuz Prosedürel Koru üreticisi
-  • Çevrimdışı Günlük Bulmaca — internet bağlantısı gerektirmeden her gün yeni bir bulmaca
-  • Flora ve Fauna Keşif Günlüğü
-  • Normal oyun ilerlemesiyle açılabilen halka ve su kozmetikleri
-  • Tek parmakla Sürükle-Çevir veya erişilebilir Dokun-Çevir kontrol seçenekleri
-  • Azaltılmış Hareket modu, ses/müzik ayarı ve nazik dokunsal titreşim
-  • Tam Türkçe ve İngilizce dil desteği
-  • Zorunlu reklam yok, kazanmak için ödeme (pay-to-win) yok, hesap kaydı gerekmez
-  ```
+KEŞFEDECEK DAHA FAZLA ADA
+Cihazındaki tarihe göre oluşturulan Günlük Ada'yı dene veya Sonsuz Prosedürel Koru'da ek bulmacalar oyna. Her iki mod da çevrimdışı çalışır.
+
+SIĞINAK BAHÇENİ BÜYÜT
+Oynayarak çiçek yaprakları kazan, bahçe öğelerini aç ve Sığınak düzenini değiştir. Günlükte bitkileri ve canlıları keşfet, başarımları topla ve oyun içinde kazandığın yapraklarla halka ve su renklerini özelleştir.
+
+KENDİ TEMPONDA OYNA
+• Halkaları sürükle veya dokunarak çevirme kontrolünü seç
+• Gerektiğinde kazandığın ipucu haklarını kullan
+• Ses efektlerini, ortam seslerini, titreşimi ve grafik kalitesini ayarla
+• Azaltılmış hareket veya yüksek kontrast ayarlarını seç
+• Türkçe ve İngilizce arasında geçiş yap
+
+REKLAM VE UYGULAMA İÇİ SATIN ALMA YOK
+Reklam, ücretli öğe, hesap kaydı veya internet bağlantısı olmadan oyna. İlerlemen ve ayarların cihazında saklanır. Bulut kaydı yoktur; uygulama verilerini temizlemek veya oyunu kaldırmak yerel ilerlemeyi siler.
+
+## Ortak yayın bilgileri
+
+| Alan | Değer |
+| --- | --- |
+| Paket | `com.ripplegrove.livingrings` |
+| Sürüm | `1.0.0` — versionCode `1` |
+| Tür / kategori | Oyun / Bulmaca |
+| Varsayılan dil | English — `en-US` |
+| Ek dil | Türkçe — `tr-TR` |
+| Destek e-postası | `fehmi@kaizokuoni.com` |
+| Geliştirici | Fehmi Çitiloğlu |
+| Gizlilik politikası | https://fehmicitiloglu.github.io/ripple-grove-privacy/ |
+| Reklam içerir | Hayır |
+| Uygulama içi satın alma | Yok |
+| Uygulama erişimi | Hesap veya özel erişim gerekmez |
+
+Ekran görüntüleri son reklamsız sürümden alınmalıdır. `store_assets/` altındaki eski görüntülerde reklam düğmeleri bulunabileceği için bunlar yayın paketine otomatik alınmaz. Güncel görüntüler hazırlanırken her dil için en az iki gerçek telefon görüntüsü kullanılmalı; gösterilen ilerleme ve oyun özellikleri uygulamayı doğru temsil etmelidir.
+
+Mağaza metin sınırları: başlık 30, kısa açıklama 80, tam açıklama 4000 karakter. Doğrulama: `gplay validate listing --dir Publishing/GooglePlay/metadata --output table`. Görseller eklendikten sonra: `gplay validate screenshots --dir Publishing/GooglePlay/metadata --output table`.

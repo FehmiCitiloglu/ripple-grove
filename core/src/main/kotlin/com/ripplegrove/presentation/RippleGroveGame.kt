@@ -39,7 +39,8 @@ enum class ScreenId {
     DISCOVERY_JOURNAL,
     COSMETICS,
     DAILY_CHALLENGE,
-    SETTINGS_PRIVACY
+    SETTINGS_PRIVACY,
+    PRIVACY_POLICY
 }
 
 enum class ButtonStyle {
@@ -48,7 +49,8 @@ enum class ButtonStyle {
     COMPACT_CARD,
     HUD_PILL,
     SECONDARY_PILL,
-    LEVEL_NODE
+    LEVEL_NODE,
+    JOURNAL_CARD
 }
 
 data class UiButton(
@@ -118,9 +120,9 @@ class RippleGroveGame(
         private set
 
     private var lastCompletionOutcome: LevelCompletionOutcome? = null
-    private var bonusPetalsClaimedThisLevel: Boolean = false
-    private var discoveryBonusClaimedThisLevel: Boolean = false
     private var proceduralPoolCounter: Int = 1
+    private var privacyPolicyPages: List<String> = emptyList()
+    private var privacyPolicyPage: Int = 0
     private val plantBurstTriggered = BooleanArray(8)
 
     private var stateTime: Float = 0f
@@ -175,7 +177,6 @@ class RippleGroveGame(
 
         assets.loadAll()
         haptics.isEnabled = saveManager.state.settings.hapticsEnabled
-        adCoordinator.adService.preloadRewardedAd()
         analytics.logEvent("session_start")
 
         Gdx.input.setCatchKey(Input.Keys.BACK, true)
@@ -219,8 +220,6 @@ class RippleGroveGame(
         selectedRegion = level.region
         activeSession = PuzzleSession(level)
         lastCompletionOutcome = null
-        bonusPetalsClaimedThisLevel = false
-        discoveryBonusClaimedThisLevel = false
         for (i in plantBurstTriggered.indices) plantBurstTriggered[i] = false
         navigateTo(ScreenId.PLAY)
         analytics.logEvent("level_attempt", mapOf("levelId" to level.id.toString(), "region" to level.region.id))
@@ -229,8 +228,6 @@ class RippleGroveGame(
     private fun resetCurrentLevel(session: PuzzleSession) {
         session.reset()
         lastCompletionOutcome = null
-        bonusPetalsClaimedThisLevel = false
-        discoveryBonusClaimedThisLevel = false
         for (i in plantBurstTriggered.indices) plantBurstTriggered[i] = false
     }
 
@@ -317,6 +314,7 @@ class RippleGroveGame(
             ScreenId.COSMETICS -> renderCosmeticsScreen()
             ScreenId.DAILY_CHALLENGE -> renderDailyChallengeScreen()
             ScreenId.SETTINGS_PRIVACY -> renderSettingsScreen()
+            ScreenId.PRIVACY_POLICY -> renderPrivacyPolicyScreen()
         }
 
         renderButtonsAndToast()
@@ -1390,35 +1388,21 @@ class RippleGroveGame(
                     analytics.logEvent("hint_used", mapOf("levelId" to session.level.id.toString(), "source" to "token"))
                 }
             }
-        } else if (adCoordinator.canOfferRewardedAd(RewardPlacement.PUZZLE_HINT)) {
+        } else {
             addButton(
-                id = "btn_ad_hint",
+                id = "btn_hint_empty",
                 x = 32f,
                 y = bottomY,
                 w = hintW,
                 h = 68f,
-                label = tr("ad_btn_hint"),
-                bgColor = Color(0.36f, 0.30f, 0.54f, 1f),
-                accentColor = DesignTokens.softLavender,
+                label = tr("hint_empty"),
+                subLabel = tr("hint_earn_info"),
+                bgColor = DesignTokens.forestCard,
+                accentColor = DesignTokens.warmSand,
+                enabled = false,
                 style = ButtonStyle.FEATURE_CARD,
                 iconPath = "sprites/icon_hint.png"
-            ) {
-                adCoordinator.requestOptInRewardedAd(RewardPlacement.PUZZLE_HINT) { outcome ->
-                    when (outcome) {
-                        is AdOutcome.RewardEarned -> {
-                            assets.playPetalReward(saveManager.state.settings)
-                            val solved = PuzzleSolver.solve(session.level, session.currentRotations)
-                            if (solved.optimalRotations != null && saveManager.consumeHintToken()) {
-                                val rotOut = applyHintToSession(session, solved.optimalRotations)
-                                handleRotationFeedback(rotOut)
-                            }
-                            showToast(tr("ad_reward_granted_toast"))
-                        }
-                        is AdOutcome.ClosedWithoutReward -> showToast(tr("ad_closed_no_reward_toast"))
-                        else -> showToast(tr("ad_unavailable_toast"))
-                    }
-                }
-            }
+            ) {}
         }
 
         // Right compact Accessibility Control Style toggle pill (Drag vs Tap)
@@ -1515,32 +1499,6 @@ class RippleGroveGame(
             } else {
                 val nextId = (session.level.id + 1).coerceAtMost(LevelRepository.TOTAL_CAMPAIGN_LEVELS)
                 startLevel(LevelRepository.getCampaignLevel(nextId))
-            }
-        }
-
-        // Secondary Optional Rewarded Ad Pill (+25 Bonus Petals)
-        if (!bonusPetalsClaimedThisLevel && adCoordinator.canOfferRewardedAd(RewardPlacement.BONUS_FLOWERS)) {
-            addButton(
-                id = "btn_ad_bonus_flowers",
-                x = 44f,
-                y = cardBottomY + 70f,
-                w = w - 88f,
-                h = 52f,
-                label = tr("ad_btn_bonus_petals"),
-                bgColor = Color(0.32f, 0.28f, 0.48f, 0.95f),
-                accentColor = DesignTokens.softLavender,
-                style = ButtonStyle.SECONDARY_PILL,
-                iconPath = "sprites/icon_petal.png"
-            ) {
-                adCoordinator.requestOptInRewardedAd(RewardPlacement.BONUS_FLOWERS) { adOut ->
-                    if (adOut is AdOutcome.RewardEarned) {
-                        bonusPetalsClaimedThisLevel = true
-                        assets.playPetalReward(saveManager.state.settings)
-                        showToast(tr("ad_reward_granted_toast"))
-                    } else if (adOut is AdOutcome.ClosedWithoutReward) {
-                        showToast(tr("ad_closed_no_reward_toast"))
-                    }
-                }
             }
         }
 
@@ -1647,7 +1605,9 @@ class RippleGroveGame(
             val isOwned = elem.id in unlockedIds
             val label = tr(elem.titleKey)
             val sub = if (isOwned) "${tr("journal_unlocked")} ✓"
-            else "Restore ${elem.requiredCompletedLevels} islands OR unlock for ${elem.optionalPetalUnlockCost} ${tr("hud_petals")}"
+            else tr("sanc_unlock_requirement")
+                .replace("{levels}", elem.requiredCompletedLevels.toString())
+                .replace("{petals}", elem.optionalPetalUnlockCost.toString())
 
             addButton(
                 id = "sanc_${elem.id}",
@@ -1671,28 +1631,6 @@ class RippleGroveGame(
             listY -= 82f
         }
 
-        // Optional Rewarded Ad Opportunity C: Garden Decoration Bonus (+30 Sanctuary Petals)
-        if (adCoordinator.canOfferRewardedAd(RewardPlacement.GARDEN_DECORATION)) {
-            addButton(
-                id = "btn_ad_sanctuary",
-                x = 32f,
-                y = safeBottomInsetVirtual + 14f,
-                w = w - 64f,
-                h = 58f,
-                label = tr("ad_btn_garden_bonus"),
-                bgColor = Color(0.32f, 0.28f, 0.48f, 0.95f),
-                accentColor = DesignTokens.softLavender,
-                style = ButtonStyle.SECONDARY_PILL,
-                iconPath = "sprites/icon_petal.png"
-            ) {
-                adCoordinator.requestOptInRewardedAd(RewardPlacement.GARDEN_DECORATION) { adOut ->
-                    if (adOut is AdOutcome.RewardEarned) {
-                        assets.playPetalReward(saveManager.state.settings)
-                        showToast(tr("ad_reward_granted_toast"))
-                    }
-                }
-            }
-        }
     }
 
     private fun renderJournalScreen() {
@@ -1700,7 +1638,7 @@ class RippleGroveGame(
         val headerBottomY = renderHeaderBar(tr("journal_title")) { navigateTo(ScreenId.MAIN_MENU) }
 
         val discovered = saveManager.state.discoveredSpeciesIds
-        var y = headerBottomY - 110f
+        var y = headerBottomY - 140f
 
         for (flora in PlantSpecies.entries) {
             val isUnlocked = flora.id in discovered
@@ -1712,15 +1650,15 @@ class RippleGroveGame(
                 x = 32f,
                 y = y,
                 w = w - 64f,
-                h = 98f,
+                h = 128f,
                 label = name,
-                subLabel = desc.take(64) + if (desc.length > 64) "..." else "",
+                subLabel = desc,
                 bgColor = if (isUnlocked) DesignTokens.forestSurface else DesignTokens.forestCard,
                 accentColor = if (isUnlocked) DesignTokens.freshGrass else DesignTokens.warmSand,
-                style = ButtonStyle.FEATURE_CARD,
+                style = ButtonStyle.JOURNAL_CARD,
                 iconPath = if (isUnlocked) flora.bloomSprite else flora.dormantSprite
             ) {}
-            y -= 112f
+            y -= 140f
         }
 
         // Achievements progress summary at bottom
@@ -1729,7 +1667,7 @@ class RippleGroveGame(
         batch.begin()
         drawCenteredText(
             bodyFont,
-            "Achievements: $achCount / $totalAch   •   Species: ${discovered.size} / ${PlantSpecies.entries.size + CreatureSpecies.entries.size}",
+            "${tr("journal_achievements")}: $achCount / $totalAch   •   ${tr("journal_species")}: ${discovered.size} / ${PlantSpecies.entries.size + CreatureSpecies.entries.size}",
             w * 0.5f,
             safeBottomInsetVirtual + 42f,
             DesignTokens.goldAccent
@@ -1893,17 +1831,15 @@ class RippleGroveGame(
         }
         y -= step
 
-        if (adCoordinator.adService.isPrivacyOptionsRequired()) {
-            addButton("set_privacy_ump", 32f, y, w - 64f, btnH, tr("setting_privacy_btn"), Color(0.26f, 0.36f, 0.52f, 1f)) {
-                adCoordinator.adService.showPrivacyOptionsForm {}
-            }
+        addButton("set_privacy_policy", 32f, y, w - 64f, btnH, tr("setting_privacy_btn"), DesignTokens.forestElevated) {
+            openPrivacyPolicy()
         }
 
         batch.begin()
         captionFont.color = DesignTokens.creamSubtle
         captionFont.draw(
             batch,
-            "${tr("privacy_summary")}\nAd Mode: ${adCoordinator.adService.environmentMode} • Consent: ${adCoordinator.adService.consentState} • FPS: ${perfMonitor.avgFps.toInt()}",
+            tr("privacy_summary"),
             36f,
             safeBottomInsetVirtual + 64f,
             w - 72f,
@@ -1911,6 +1847,64 @@ class RippleGroveGame(
             true
         )
         batch.end()
+    }
+
+    private fun openPrivacyPolicy() {
+        val lang = if (saveManager.state.settings.languageCode.startsWith("tr")) "tr" else "en"
+        privacyPolicyPages = Gdx.files.internal("privacy/privacy-policy-$lang.txt")
+            .readString("UTF-8")
+            .split("\n---\n")
+            .map { it.trim() }
+        privacyPolicyPage = 0
+        navigateTo(ScreenId.PRIVACY_POLICY)
+    }
+
+    private fun renderPrivacyPolicyScreen() {
+        val w = viewport.worldWidth
+        val headerBottomY = renderHeaderBar(tr("privacy_policy_title")) {
+            navigateTo(ScreenId.SETTINGS_PRIVACY)
+        }
+        val cardBottom = safeBottomInsetVirtual + 112f
+        batch.begin()
+        assets.cardNinePatch?.let { card ->
+            batch.setColor(DesignTokens.forestSurface)
+            card.draw(batch, 24f, cardBottom, w - 48f, headerBottomY - cardBottom - 12f)
+        }
+        batch.setColor(Color.WHITE)
+        bodyFont.color = DesignTokens.creamText
+        bodyFont.draw(
+            batch,
+            privacyPolicyPages.getOrElse(privacyPolicyPage) { "" },
+            48f,
+            headerBottomY - 42f,
+            w - 96f,
+            Align.left,
+            true
+        )
+        drawCenteredText(
+            captionFont,
+            "${privacyPolicyPage + 1} / ${privacyPolicyPages.size}",
+            w * 0.5f,
+            safeBottomInsetVirtual + 98f,
+            DesignTokens.creamSubtle
+        )
+        batch.end()
+
+        val buttonWidth = (w - 80f) * 0.5f
+        addButton(
+            "privacy_previous", 32f, safeBottomInsetVirtual + 18f, buttonWidth, 58f,
+            tr("privacy_previous"), DesignTokens.forestCard,
+            enabled = privacyPolicyPage > 0, style = ButtonStyle.SECONDARY_PILL
+        ) {
+            privacyPolicyPage--
+        }
+        addButton(
+            "privacy_next", 48f + buttonWidth, safeBottomInsetVirtual + 18f, buttonWidth, 58f,
+            tr("privacy_next"), DesignTokens.forestElevated,
+            enabled = privacyPolicyPage < privacyPolicyPages.lastIndex, style = ButtonStyle.SECONDARY_PILL
+        ) {
+            privacyPolicyPage++
+        }
     }
 
     // =========================================================================
@@ -2069,6 +2063,19 @@ class RippleGroveGame(
                 }
             }
 
+            if (btn.style == ButtonStyle.JOURNAL_CARD) {
+                val textX = r.x + 96f
+                val textWidth = r.width - 112f
+                sectionFont.color = DesignTokens.creamText
+                sectionFont.draw(batch, btn.label, textX, r.y + r.height - 20f)
+                captionFont.color = DesignTokens.goldAccent
+                captionFont.draw(
+                    batch, btn.subLabel.orEmpty(), textX, r.y + r.height - 50f,
+                    textWidth, Align.left, true
+                )
+                continue
+            }
+
             val mainFont = when (btn.style) {
                 ButtonStyle.PRIMARY_HERO -> titleFont
                 ButtonStyle.FEATURE_CARD -> sectionFont
@@ -2185,6 +2192,7 @@ class RippleGroveGame(
                     ScreenId.MAIN_MENU -> Gdx.app.exit()
                     ScreenId.PLAY -> navigateTo(ScreenId.LEVEL_SELECT)
                     ScreenId.LEVEL_SELECT -> navigateTo(ScreenId.REGION_MAP)
+                    ScreenId.PRIVACY_POLICY -> navigateTo(ScreenId.SETTINGS_PRIVACY)
                     else -> navigateTo(ScreenId.MAIN_MENU)
                 }
                 return true

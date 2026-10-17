@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.ripplegrove.testing.MonetizationComplianceTest" tests="13" skipped="0" failures="0" errors="0" timestamp="2026-10-17T10:51:17.608Z" hostname="MacBookPro.home" time="0.018">
+  <properties/>
+  <testcase name="english and turkish localizations exist for all key UI and ad labels" classname="com.ripplegrove.testing.MonetizationComplianceTest" time="0.005"/>
+  <testcase name="6 - ad load failure prevents offering ad and does not grant reward" classname="com.ripplegrove.testing.MonetizationComplianceTest" time="0.001"/>
+  <testcase name="10 - consent unavailable blocks ad requests" classname="com.ripplegrove.testing.MonetizationComplianceTest" time="0.0"/>
+  <testcase name="interstitial policy guard is disabled in v1_0 and enforces conservative caps when tested" classname="com.ripplegrove.testing.MonetizationComplianceTest" time="0.0"/>
+  <testcase name="5 - ad closed without reward grants zero reward" classname="com.ripplegrove.testing.MonetizationComplianceTest" time="0.006"/>
+  <testcase name="8 - activity interruption before reward callback grants zero reward" classname="com.ripplegrove.testing.MonetizationComplianceTest" time="0.0"/>
+  <testcase name="7 - ad display failure reports FailedToShow and grants zero reward" classname="com.ripplegrove.testing.MonetizationComplianceTest" time="0.001"/>
+  <testcase name="1 - ads unavailable handled gracefully without crashing or granting reward" classname="com.ripplegrove.testing.MonetizationComplianceTest" time="0.0"/>
+  <testcase name="9 &amp; 12 - duplicate reward callback and repeated requestId are strictly idempotent" classname="com.ripplegrove.testing.MonetizationComplianceTest" time="0.003"/>
+  <testcase name="11 - ads disabled by configuration blocks ad requests" classname="com.ripplegrove.testing.MonetizationComplianceTest" time="0.001"/>
+  <testcase name="2 - no internet blocks ad request gracefully" classname="com.ripplegrove.testing.MonetizationComplianceTest" time="0.0"/>
+  <testcase name="4 - reward successfully earned grants exact disclosed amount" classname="com.ripplegrove.testing.MonetizationComplianceTest" time="0.0"/>
+  <testcase name="3 - user declines ads does not display ad or alter state" classname="com.ripplegrove.testing.MonetizationComplianceTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

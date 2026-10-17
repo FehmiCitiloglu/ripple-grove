@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.ripplegrove.testing.GameplayAndSolverTest" tests="7" skipped="0" failures="0" errors="0" timestamp="2026-10-17T10:51:13.111Z" hostname="MacBookPro.home" time="4.495">
+  <properties/>
+  <testcase name="all 60 campaign levels across 6 regions are verified solvable and start unsolved" classname="com.ripplegrove.testing.GameplayAndSolverTest" time="4.295"/>
+  <testcase name="procedural generator is deterministic by seed and produces valid solvable puzzles" classname="com.ripplegrove.testing.GameplayAndSolverTest" time="0.193"/>
+  <testcase name="ring rotation wraps cleanly and respects locked rings" classname="com.ripplegrove.testing.GameplayAndSolverTest" time="0.004"/>
+  <testcase name="single ring hint aligns one ring without auto solving multi-ring puzzle" classname="com.ripplegrove.testing.GameplayAndSolverTest" time="0.0"/>
+  <testcase name="lateral channel connectivity and branching propagate water accurately" classname="com.ripplegrove.testing.GameplayAndSolverTest" time="0.0"/>
+  <testcase name="drag and snap normalizes angles and commits rotation" classname="com.ripplegrove.testing.GameplayAndSolverTest" time="0.001"/>
+  <testcase name="conditional crystal resonator gate opens only when resonator receives water" classname="com.ripplegrove.testing.GameplayAndSolverTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -1,0 +1,5 @@
+BUNDLE-METADATA/com.android.tools.build.gradle/app-metadata.properties
+appMetadataVersion=1.1
+androidGradlePluginVersion=8.13.0
+
+This is standard AGP-generated App Bundle metadata, not a source asset, credential, or signing key. The preflight scanner flags its .properties filename heuristically. bundletool validate passes.

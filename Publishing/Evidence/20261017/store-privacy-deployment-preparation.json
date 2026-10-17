@@ -1,0 +1,13 @@
+{
+  "workingDirectory": "/private/tmp/ripple-grove-privacy-afzcd_o9",
+  "repository": "FehmiCitiloglu/ripple-grove-privacy",
+  "sourceFiles": [
+    "index.html",
+    ".nojekyll"
+  ],
+  "policySource": "docs/privacy/index.html",
+  "policySha256": "34e3e4b7992beb9b84b7bdc2e72b8dd42c34065eea411ebf2cf474ffdff33a64",
+  "policyBytes": 10581,
+  "privacyUrl": "https://fehmicitiloglu.github.io/ripple-grove-privacy/",
+  "sourceAppRepositoryPublished": false
+}

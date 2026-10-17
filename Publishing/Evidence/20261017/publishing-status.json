@@ -1,0 +1,48 @@
+{
+  "verified_at_utc": "2026-10-17T13:08:54.809522+00:00",
+  "play_account": "fehmi@kaizokuoni.com",
+  "developer_id": "7538126037693507706",
+  "app_id": "4974984155318984080",
+  "package": "com.ripplegrove.livingrings",
+  "version_name": "1.0.0",
+  "version_code": 1,
+  "release_name": "1.0.0 (1) — Ad-free launch",
+  "track": "production",
+  "changes_submitted": 12,
+  "console_status": "Changes in review",
+  "quick_checks": "running; up to 12 minutes remaining at final verification",
+  "review_submission_queued": true,
+  "review_decision": "pending",
+  "public_availability_verified": false,
+  "managed_publishing": false,
+  "publish_after_approval": "automatic",
+  "distribution": {
+    "scope": "all Google Play countries/regions authorized by user",
+    "named_countries_regions": 177,
+    "rest_of_world": true,
+    "total_selection_entries": 178
+  },
+  "admob_enabled": false,
+  "ads_sdk_in_bundle": false,
+  "advertising_id_declaration": "No",
+  "data_safety": "No data collected or shared",
+  "target_age": "all ages including children",
+  "privacy_policy": "https://fehmicitiloglu.github.io/ripple-grove-privacy/",
+  "google_play_games_pc": "opted out",
+  "android_xr": "default shared mobile track; not runtime tested",
+  "aab_path": "android/build/outputs/bundle/release/android-release.aab",
+  "aab_sha256": "4d66001a1860aaf4c2e85828bf08c546eb7dd1f3dc042641c5b4da8ea895f0e0",
+  "play_warnings": [
+    "No deobfuscation mapping file; release minification disabled",
+    "No native debug symbols for prebuilt libGDX library"
+  ],
+  "evidence": [
+    "play-changes-in-review.png",
+    "play-changes-in-review.txt",
+    "play-advertising-id-no.png",
+    "play-pc-opted-out.png",
+    "release-validation.json",
+    "release-ui-qa.json"
+  ],
+  "next_action": "No publisher action currently requested; Google will advance the accepted submission after successful automated checks, then publish automatically after approval."
+}

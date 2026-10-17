@@ -1,0 +1,7 @@
+Starting: Intent { cmp=com.ripplegrove.livingrings/com.ripplegrove.android.MainActivity }
+Status: ok
+LaunchState: COLD
+Activity: com.ripplegrove.livingrings/com.ripplegrove.android.MainActivity
+TotalTime: 1261
+WaitTime: 1265
+Complete

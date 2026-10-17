@@ -1,0 +1,231 @@
+{
+  "verified_at_utc": "2026-10-17T12:57:00.477784+00:00",
+  "package": "com.ripplegrove.livingrings",
+  "version_code": 1,
+  "version_name": "1.0.0",
+  "min_sdk": 26,
+  "target_sdk": 36,
+  "build_commands": [
+    {
+      "command": "./gradlew :core:test :android:testDebugUnitTest :android:assembleDebug :android:assembleRelease :android:bundleRelease :android:lintRelease --offline --no-daemon",
+      "exit_code": 0,
+      "duration_seconds": 24
+    },
+    {
+      "command": "./gradlew :android:assembleDebug :android:assembleRelease :android:bundleRelease :android:lintRelease --offline --no-daemon",
+      "exit_code": 0,
+      "duration_seconds": 19,
+      "reason": "Explicit backup/transfer exclusion manifest and XML"
+    },
+    {
+      "command": "./gradlew :android:assembleDebug :android:assembleRelease :android:bundleRelease :android:lintRelease --offline --no-daemon",
+      "exit_code": 0,
+      "duration_seconds": 16,
+      "reason": "Journal wrap and EN/TR footer/Sanctuary localization fix; existing core tests not repeated for presentation-only edits"
+    }
+  ],
+  "test_suites": [
+    {
+      "name": "com.ripplegrove.testing.AdFreeReleaseTest",
+      "tests": "2",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "timestamp": "2026-10-17T10:51:13.073Z",
+      "time": "0.037"
+    },
+    {
+      "name": "com.ripplegrove.testing.GameplayAndSolverTest",
+      "tests": "7",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "timestamp": "2026-10-17T10:51:13.111Z",
+      "time": "4.495"
+    },
+    {
+      "name": "com.ripplegrove.testing.MonetizationComplianceTest",
+      "tests": "13",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "timestamp": "2026-10-17T10:51:17.608Z",
+      "time": "0.018"
+    },
+    {
+      "name": "com.ripplegrove.testing.SaveAndProgressionTest",
+      "tests": "6",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "timestamp": "2026-10-17T10:51:17.628Z",
+      "time": "0.045"
+    }
+  ],
+  "android_unit_test_status": "NO-SOURCE",
+  "lint_counts": {
+    "Error": 0,
+    "Fatal": 0,
+    "Warning": 20,
+    "Information": 0
+  },
+  "manifest_permissions": [
+    "android.permission.VIBRATE",
+    "com.ripplegrove.livingrings.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+  ],
+  "advertising_sdk_or_id_hits": [],
+  "native_pt_load_alignments": {
+    "base/lib/arm64-v8a/libgdx.so": [
+      16384,
+      16384,
+      16384
+    ],
+    "base/lib/armeabi-v7a/libgdx.so": [
+      16384,
+      16384,
+      16384
+    ],
+    "base/lib/x86/libgdx.so": [
+      16384,
+      16384,
+      16384
+    ],
+    "base/lib/x86_64/libgdx.so": [
+      16384,
+      16384,
+      16384
+    ]
+  },
+  "validation_commands": {
+    "bundletool-validation.txt": {
+      "exit_code": 0
+    },
+    "release-manifest.xml": {
+      "exit_code": 0
+    },
+    "aab-certificate.txt": {
+      "exit_code": 0
+    },
+    "apk-signature.txt": {
+      "exit_code": 0
+    },
+    "apk-zipalign.txt": {
+      "exit_code": 0
+    },
+    "aab-jarsigner-verify.txt": {
+      "exit_code": 0
+    },
+    "preflight.json": {
+      "exit_code": 0
+    }
+  },
+  "artifacts": [
+    {
+      "path": "android/build/outputs/bundle/release/android-release.aab",
+      "size_bytes": 6153254,
+      "sha256": "4d66001a1860aaf4c2e85828bf08c546eb7dd1f3dc042641c5b4da8ea895f0e0"
+    },
+    {
+      "path": "android/build/outputs/apk/release/android-release.apk",
+      "size_bytes": 6774492,
+      "sha256": "dfe4159f07f74df3697d0b6e4d9a76e8f8033d2c64a950a475b5d302b44f97a6"
+    },
+    {
+      "path": "android/build/outputs/apk/debug/android-debug.apk",
+      "size_bytes": 8298183,
+      "sha256": "b7702351c409db3b5cd55642be296e0c586b511c7a5b31410e5dd35d00e81ff7"
+    }
+  ],
+  "release_signing_guard_missing_key_test": {
+    "exit_code": 1,
+    "task": ":android:preReleaseBuild",
+    "outcome": "Expected failure in isolated project without local or iCloud signing keys; original credentials untouched"
+  },
+  "installed_debug_smoke": {
+    "device": "emulator-5554",
+    "model": "Pixel Tablet",
+    "device_api": 35,
+    "install": "Success",
+    "cold_launch": "Status: ok",
+    "launch_total_time_ms": 1807
+  },
+  "release_device_smoke": {
+    "device": "emulator-5554",
+    "model": "Pixel Tablet",
+    "device_api": 35,
+    "install": "Success",
+    "launch_output": "Starting: Intent { cmp=com.ripplegrove.livingrings/com.ripplegrove.android.MainActivity }\nStatus: ok\nLaunchState: COLD\nActivity: com.ripplegrove.livingrings/com.ripplegrove.android.MainActivity\nTotalTime: 1177\nWaitTime: 1178\nComplete\n",
+    "display_override": "1080x1920",
+    "screenshot": "Publishing/Evidence/20261017/release-intro.png",
+    "screenshot_dimensions": [
+      1080,
+      1920
+    ],
+    "debuggable_flag_present": false,
+    "test_only_flag_present": false,
+    "debug_save_backup": "/private/tmp/ripplegrove-debug-save-before-release.json",
+    "ui_review": "passed; see release-ui-qa.json for full flow and final changed-screen scope",
+    "restore_display_pending": false,
+    "screenshot_scene": "Intro screen awaiting touch",
+    "runtime_logcat_exit_code": 0,
+    "runtime_fatal_markers": [],
+    "final_corrected_release": {
+      "update_install": "adb install -r: Success; QA save retained",
+      "launch_status": "ok",
+      "cold_launch_time_ms": 900,
+      "launch_evidence": "Publishing/Evidence/20261017/release-ui-fix-launch.txt",
+      "ui_qa": "passed; Journal and Sanctuary EN/TR; same-key install-r retained QA save"
+    },
+    "android_release": "15",
+    "runtime_log_evidence": "Publishing/Evidence/20261017/release-ui-app-logcat.txt",
+    "process_exit_evidence": "Publishing/Evidence/20261017/release-ui-exit-info.txt",
+    "live_device_properties_evidence": "Publishing/Evidence/20261017/device-runtime-properties.txt",
+    "debug_save_restored": true
+  },
+  "final_ui_fix_qa": "passed on final signed release; Journal wrap and Sanctuary localization verified in EN/TR",
+  "preflight_summary": {
+    "errors": 0,
+    "warnings": 1,
+    "infos": 0
+  },
+  "final_preflight": {
+    "exit_code": 0,
+    "metadata_directory": "Publishing/GooglePlay/metadata",
+    "phone_screenshot_counts": {
+      "en-US": 5,
+      "tr-TR": 4
+    },
+    "all_phone_screenshot_dimensions": [
+      1080,
+      1920
+    ],
+    "scanners_skipped": [],
+    "evidence": "Publishing/Evidence/20261017/preflight.json"
+  },
+  "ui_qa_report": "Publishing/Evidence/20261017/release-ui-qa.json",
+  "ui_qa_scope": "Full ad-free gameplay and bilingual policy checks preceded the final Journal-only fix; changed Journal and Sanctuary screens were then verified in both languages on the rebuilt final signed release installed with -r. No unchanged flow was unnecessarily repeated.",
+  "debug_save_backup_exists": true,
+  "emulator_restoration": {
+    "restored_at_utc": "2026-10-17T12:59:29.121755+00:00",
+    "device": "emulator-5554",
+    "installed_variant": "latest debug APK",
+    "original_save_backup": "/private/tmp/ripplegrove-debug-save-before-release.json",
+    "original_save_bytes": 3178,
+    "original_save_sha256": "098b3505771c68972b955ded7b13e30c4762f2269de2f0c476ff094632af1567",
+    "restored_save_sha256": "098b3505771c68972b955ded7b13e30c4762f2269de2f0c476ff094632af1567",
+    "byte_exact_save_match_before_launch": true,
+    "byte_exact_save_match_after_launch": true,
+    "display_state": "Physical size: 1200x1920",
+    "display_override_reset": true,
+    "launch_status": "ok",
+    "process_running": true,
+    "release_qa_save_preserved": false,
+    "release_qa_save_note": "The non-debuggable release denied run-as; ADB exec-out surfaced this as output despite host exit0. Invalid error-text backup removed. Generated QA-only state discarded as authorized; original debug save restored byte for byte.",
+    "final_distribution_artifacts_unchanged": true,
+    "final_distribution_artifact_hashes": {
+      "android/build/outputs/bundle/release/android-release.aab": "4d66001a1860aaf4c2e85828bf08c546eb7dd1f3dc042641c5b4da8ea895f0e0",
+      "android/build/outputs/apk/release/android-release.apk": "dfe4159f07f74df3697d0b6e4d9a76e8f8033d2c64a950a475b5d302b44f97a6"
+    },
+    "release_qa_backup_read_result": "run-as: package not debuggable: com.ripplegrove.livingrings"
+  }
+}

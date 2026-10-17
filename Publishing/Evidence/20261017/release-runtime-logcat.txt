@@ -1,0 +1,570 @@
+--------- beginning of main
+10-17 13:54:56.756  7349  7349 I ove.livingrings: Using CollectorTypeCMC GC.
+10-17 13:54:56.759  7349  7349 E ove.livingrings: Not starting debugger since process cannot load the jdwp agent.
+10-17 13:54:56.761  7349  7349 D nativeloader: Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+10-17 13:54:56.869  7349  7349 D nativeloader: Configuring clns-7 for other apk /data/app/~~eM6KIW_jNEohMjcx7FtWsQ==/com.ripplegrove.livingrings-I2uq0blXm1UWoi_ni96QaA==/base.apk. target_sdk_version=36, uses_libraries=, library_path=/data/app/~~eM6KIW_jNEohMjcx7FtWsQ==/com.ripplegrove.livingrings-I2uq0blXm1UWoi_ni96QaA==/lib/arm64:/data/app/~~eM6KIW_jNEohMjcx7FtWsQ==/com.ripplegrove.livingrings-I2uq0blXm1UWoi_ni96QaA==/base.apk!/lib/arm64-v8a, permitted_path=/data:/mnt/expand:/data/user/0/com.ripplegrove.livingrings
+10-17 13:54:56.875  7349  7349 V GraphicsEnvironment: Currently set values for:
+10-17 13:54:56.876  7349  7349 V GraphicsEnvironment:   angle_gl_driver_selection_pkgs=[]
+10-17 13:54:56.876  7349  7349 V GraphicsEnvironment:   angle_gl_driver_selection_values=[]
+10-17 13:54:56.876  7349  7349 V GraphicsEnvironment: Global.Settings values are invalid: number of packages: 0, number of values: 0
+10-17 13:54:56.876  7349  7349 V GraphicsEnvironment: Neither updatable production driver nor prerelease driver is supported.
+10-17 13:54:56.958  7349  7349 D nativeloader: Load /data/app/~~eM6KIW_jNEohMjcx7FtWsQ==/com.ripplegrove.livingrings-I2uq0blXm1UWoi_ni96QaA==/base.apk!/lib/arm64-v8a/libgdx.so using ns clns-7 from class loader (caller=/data/app/~~eM6KIW_jNEohMjcx7FtWsQ==/com.ripplegrove.livingrings-I2uq0blXm1UWoi_ni96QaA==/base.apk): ok
+10-17 13:54:56.967  7349  7349 I EGL_emulation: Opening libGLESv1_CM_emulation.so
+10-17 13:54:56.978  7349  7349 I EGL_emulation: Opening libGLESv2_emulation.so
+10-17 13:54:57.198  7349  7349 I AndroidInput: sensor listener setup
+10-17 13:54:57.250  7349  7349 W HWUI    : Unknown dataspace 0
+10-17 13:54:57.396  7349  7364 I EGL_emulation: Opening libGLESv1_CM_emulation.so
+10-17 13:54:57.396  7349  7364 I EGL_emulation: Opening libGLESv2_emulation.so
+10-17 13:54:57.425  7349  7364 W HWUI    : Failed to choose config with EGL_SWAP_BEHAVIOR_PRESERVED, retrying without...
+10-17 13:54:57.427  7349  7364 W HWUI    : Failed to initialize 101010-2 format, error = EGL_SUCCESS
+10-17 13:54:57.588  7349  7367 W GL2JNIView: creating OpenGL ES 2.0 context
+10-17 13:54:57.588  7349  7367 W GL2JNIView: Returning a GLES 2 context
+10-17 13:54:57.591  7349  7367 I Gralloc4: mapper 4.x is not supported
+10-17 13:54:57.623  7349  7367 I AndroidGraphics: OGL renderer: Android Emulator OpenGL ES Translator (ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (LLVM 10.0.0) (0x0000C0DE)), SwiftShader driver-5.0.0))
+10-17 13:54:57.623  7349  7367 I AndroidGraphics: OGL vendor: Google (Google Inc. (Google))
+10-17 13:54:57.623  7349  7367 I AndroidGraphics: OGL version: OpenGL ES 3.1 (OpenGL ES 3.1.0 (ANGLE 2.1.1 git hash: fbf66f49c7cc))
+10-17 13:54:57.623  7349  7367 I AndroidGraphics: OGL extensions: GL_EXT_debug_marker GL_EXT_robustness GL_OES_EGL_sync GL_OES_EGL_image GL_OES_EGL_image_external GL_OES_depth24 GL_OES_depth32 GL_OES_element_index_uint GL_OES_texture_float GL_OES_texture_float_linear GL_OES_compressed_paletted_texture GL_OES_compressed_ETC1_RGB8_texture GL_OES_depth_texture GL_OES_texture_half_float GL_OES_texture_half_float_linear GL_OES_packed_depth_stencil GL_OES_vertex_half_float GL_OES_standard_derivatives GL_OES_texture_npot GL_OES_rgb8_rgba8 GL_OVR_multiview2 GL_EXT_color_buffer_float GL_EXT_color_buffer_half_float GL_EXT_texture_format_BGRA8888 GL_APPLE_texture_format_BGRA8888 GL_EXT_draw_buffers_indexed GL_EXT_clip_cull_distance ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_vulkan_queue_submit_with_commands ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_multi_configs ANDROID_EMU_hwc_color_transform GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_1 
+10-17 13:54:57.623  7349  7367 I AndroidGraphics: framebuffer: (8, 8, 8, 8)
+10-17 13:54:57.623  7349  7367 I AndroidGraphics: depthbuffer: (24)
+10-17 13:54:57.623  7349  7367 I AndroidGraphics: stencilbuffer: (8)
+10-17 13:54:57.623  7349  7367 I AndroidGraphics: samples: (0)
+10-17 13:54:57.623  7349  7367 I AndroidGraphics: coverage sampling: (false)
+10-17 13:54:57.626  7349  7367 I AndroidGraphics: Managed meshes/app: { }
+10-17 13:54:57.626  7349  7367 I AndroidGraphics: Managed textures/app: { }
+10-17 13:54:57.626  7349  7367 I AndroidGraphics: Managed cubemap/app: { }
+10-17 13:54:57.626  7349  7367 I AndroidGraphics: Managed shaders/app: { }
+10-17 13:54:57.626  7349  7367 I AndroidGraphics: Managed buffers/app: { }
+10-17 13:54:58.097  7349  7379 W InteractionJankMonitor: Initializing without READ_DEVICE_CONFIG permission. enabled=false, interval=1, missedFrameThreshold=3, frameTimeThreshold=64, package=com.ripplegrove.livingrings
+10-17 13:54:58.316  7349  7383 D MediaCodecList: codecHandlesFormat: no format, so no extra checks
+10-17 13:54:58.316  7349  7384 D MediaCodecList: codecHandlesFormat: no format, so no extra checks
+10-17 13:54:58.318  7349  7386 D CCodec  : allocate(c2.android.raw.decoder)
+10-17 13:54:58.319  7349  7387 D CCodec  : allocate(c2.android.raw.decoder)
+10-17 13:54:58.321  7349  7386 I Codec2Client: Available Codec2 services: "default" "software"
+10-17 13:54:58.324  7349  7386 I CCodec  : setting up 'default' as default (vendor) store
+10-17 13:54:58.325  7349  7387 I CCodec  : setting up 'default' as default (vendor) store
+10-17 13:54:58.332  7349  7386 I CCodec  : Created component [c2.android.raw.decoder]
+10-17 13:54:58.332  7349  7386 D CCodecConfig: read media type: audio/raw
+10-17 13:54:58.333  7349  7386 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.max-count.values
+10-17 13:54:58.333  7349  7386 D ReflectedParamUpdater: extent() != 1 for single value type: output.subscribed-indices.values
+10-17 13:54:58.333  7349  7386 D ReflectedParamUpdater: extent() != 1 for single value type: input.buffers.allocator-ids.values
+10-17 13:54:58.333  7349  7386 D ReflectedParamUpdater: extent() != 1 for single value type: output.buffers.allocator-ids.values
+10-17 13:54:58.333  7349  7386 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.allocator-ids.values
+10-17 13:54:58.333  7349  7386 D ReflectedParamUpdater: extent() != 1 for single value type: output.buffers.pool-ids.values
+10-17 13:54:58.333  7349  7386 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.pool-ids.values
+10-17 13:54:58.333  7349  7386 I CCodecConfig: query failed after returning 9 values (BAD_INDEX)
+10-17 13:54:58.333  7349  7386 D CCodecConfig: c2 config diff is Dict {
+10-17 13:54:58.333  7349  7386 D CCodecConfig:   c2::u32 coded.bitrate.value = 64000
+10-17 13:54:58.333  7349  7386 D CCodecConfig:   c2::u32 input.buffers.max-size.value = 65536
+10-17 13:54:58.333  7349  7386 D CCodecConfig:   c2::u32 input.delay.value = 0
+10-17 13:54:58.333  7349  7386 D CCodecConfig:   string input.media-type.value = "audio/raw"
+10-17 13:54:58.333  7349  7386 D CCodecConfig:   c2::u32 output.large-frame.max-size = 0
+10-17 13:54:58.333  7349  7386 D CCodecConfig:   c2::u32 output.large-frame.threshold-size = 0
+10-17 13:54:58.333  7349  7386 D CCodecConfig:   string output.media-type.value = "audio/raw"
+10-17 13:54:58.333  7349  7386 D CCodecConfig:   c2::u32 raw.channel-count.value = 2
+10-17 13:54:58.333  7349  7386 D CCodecConfig:   c2::u32 raw.pcm-encoding.value = 0
+10-17 13:54:58.333  7349  7386 D CCodecConfig:   c2::u32 raw.sample-rate.value = 44100
+10-17 13:54:58.333  7349  7386 D CCodecConfig: }
+10-17 13:54:58.334  7349  7386 D CCodec  : [c2.android.raw.decoder] buffers are bound to CCodec for this session
+10-17 13:54:58.334  7349  7386 D CCodecConfig: no c2 equivalents for durationUs
+10-17 13:54:58.334  7349  7386 D CCodecConfig: no c2 equivalents for track-id
+10-17 13:54:58.334  7349  7386 D CCodecConfig: no c2 equivalents for bits-per-sample
+10-17 13:54:58.334  7349  7386 D CCodecConfig: no c2 equivalents for flags
+10-17 13:54:58.335  7349  7386 D CCodecConfig: c2 config diff is   c2::u32 raw.channel-count.value = 1
+10-17 13:54:58.335  7349  7386 W Codec2Client: query -- param skipped: index = 1107298332.
+10-17 13:54:58.335  7349  7386 D CCodec  : encoding statistics level = 0
+10-17 13:54:58.335  7349  7386 D CCodec  : setup formats input: AMessage(what = 0x00000000) = {
+10-17 13:54:58.335  7349  7386 D CCodec  :   int32_t android._codec-pcm-encoding = 2
+10-17 13:54:58.335  7349  7386 D CCodec  :   int32_t bitrate = 64000
+10-17 13:54:58.335  7349  7386 D CCodec  :   int32_t channel-count = 1
+10-17 13:54:58.335  7349  7386 D CCodec  :   int32_t max-input-size = 65536
+10-17 13:54:58.335  7349  7386 D CCodec  :   string mime = "audio/raw"
+10-17 13:54:58.335  7349  7386 D CCodec  :   int32_t pcm-encoding = 2
+10-17 13:54:58.335  7349  7386 D CCodec  :   int32_t sample-rate = 44100
+10-17 13:54:58.335  7349  7386 D CCodec  : }
+10-17 13:54:58.335  7349  7386 D CCodec  : setup formats output: AMessage(what = 0x00000000) = {
+10-17 13:54:58.335  7349  7386 D CCodec  :   int32_t android._codec-pcm-encoding = 2
+10-17 13:54:58.335  7349  7386 D CCodec  :   int32_t buffer-batch-max-output-size = 0
+10-17 13:54:58.335  7349  7386 D CCodec  :   int32_t buffer-batch-threshold-output-size = 0
+10-17 13:54:58.335  7349  7386 D CCodec  :   int32_t channel-count = 1
+10-17 13:54:58.335  7349  7386 D CCodec  :   string mime = "audio/raw"
+10-17 13:54:58.335  7349  7386 D CCodec  :   int32_t pcm-encoding = 2
+10-17 13:54:58.335  7349  7386 D CCodec  :   int32_t sample-rate = 44100
+10-17 13:54:58.335  7349  7386 D CCodec  :   int32_t channel-mask = 0
+10-17 13:54:58.335  7349  7386 D CCodec  :   int32_t android._config-pcm-encoding = 2
+10-17 13:54:58.335  7349  7386 D CCodec  : }
+10-17 13:54:58.335  7349  7386 I CCodecConfig: query failed after returning 9 values (BAD_INDEX)
+10-17 13:54:58.342  7349  7387 I CCodec  : Created component [c2.android.raw.decoder]
+10-17 13:54:58.342  7349  7386 W Codec2Client: query -- param skipped: index = 1342179345.
+10-17 13:54:58.342  7349  7386 W Codec2Client: query -- param skipped: index = 2415921170.
+10-17 13:54:58.342  7349  7386 D C2Store : Using DMABUF Heaps
+10-17 13:54:58.342  7349  7387 D CCodecConfig: read media type: audio/raw
+10-17 13:54:58.343  7349  7386 D CCodecBufferChannel: [c2.android.raw.decoder#388] Created input block pool with allocatorID 16 => poolID 17 - OK (0)
+10-17 13:54:58.345  7349  7386 I CCodecBufferChannel: [c2.android.raw.decoder#388] Created output block pool with allocatorID 16 => poolID 83 - OK
+10-17 13:54:58.346  7349  7386 D CCodecBufferChannel: [c2.android.raw.decoder#388] Configured output block pool ids 83 => OK
+10-17 13:54:58.346  7349  7387 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.max-count.values
+10-17 13:54:58.349  7349  7386 I DMABUFHEAPS: Using DMA-BUF heap named: system
+10-17 13:54:58.349  7349  7387 D ReflectedParamUpdater: extent() != 1 for single value type: output.subscribed-indices.values
+10-17 13:54:58.349  7349  7387 D ReflectedParamUpdater: extent() != 1 for single value type: input.buffers.allocator-ids.values
+10-17 13:54:58.350  7349  7387 D ReflectedParamUpdater: extent() != 1 for single value type: output.buffers.allocator-ids.values
+10-17 13:54:58.351  7349  7387 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.allocator-ids.values
+10-17 13:54:58.351  7349  7387 D ReflectedParamUpdater: extent() != 1 for single value type: output.buffers.pool-ids.values
+10-17 13:54:58.351  7349  7387 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.pool-ids.values
+10-17 13:54:58.355  7349  7387 I CCodecConfig: query failed after returning 9 values (BAD_INDEX)
+10-17 13:54:58.355  7349  7387 D CCodecConfig: c2 config diff is Dict {
+10-17 13:54:58.355  7349  7387 D CCodecConfig:   c2::u32 coded.bitrate.value = 64000
+10-17 13:54:58.355  7349  7387 D CCodecConfig:   c2::u32 input.buffers.max-size.value = 65536
+10-17 13:54:58.355  7349  7387 D CCodecConfig:   c2::u32 input.delay.value = 0
+10-17 13:54:58.355  7349  7387 D CCodecConfig:   string input.media-type.value = "audio/raw"
+10-17 13:54:58.355  7349  7387 D CCodecConfig:   c2::u32 output.large-frame.max-size = 0
+10-17 13:54:58.355  7349  7387 D CCodecConfig:   c2::u32 output.large-frame.threshold-size = 0
+10-17 13:54:58.355  7349  7387 D CCodecConfig:   string output.media-type.value = "audio/raw"
+10-17 13:54:58.355  7349  7387 D CCodecConfig:   c2::u32 raw.channel-count.value = 2
+10-17 13:54:58.355  7349  7387 D CCodecConfig:   c2::u32 raw.pcm-encoding.value = 0
+10-17 13:54:58.355  7349  7387 D CCodecConfig:   c2::u32 raw.sample-rate.value = 44100
+10-17 13:54:58.355  7349  7387 D CCodecConfig: }
+10-17 13:54:58.356  7349  7386 D CCodecBufferChannel: [c2.android.raw.decoder#388] MediaCodec discarded an unknown buffer
+10-17 13:54:58.356  7349  7386 D CCodecBufferChannel: [c2.android.raw.decoder#388] MediaCodec discarded an unknown buffer
+10-17 13:54:58.356  7349  7387 D CCodec  : [c2.android.raw.decoder] buffers are bound to CCodec for this session
+10-17 13:54:58.356  7349  7387 D CCodecConfig: no c2 equivalents for durationUs
+10-17 13:54:58.356  7349  7387 D CCodecConfig: no c2 equivalents for track-id
+10-17 13:54:58.356  7349  7387 D CCodecConfig: no c2 equivalents for bits-per-sample
+10-17 13:54:58.356  7349  7387 D CCodecConfig: no c2 equivalents for flags
+10-17 13:54:58.357  7349  7387 D CCodecConfig: c2 config diff is   c2::u32 raw.channel-count.value = 1
+10-17 13:54:58.357  7349  7387 W Codec2Client: query -- param skipped: index = 1107298332.
+10-17 13:54:58.357  7349  7387 D CCodec  : encoding statistics level = 0
+10-17 13:54:58.357  7349  7387 D CCodec  : setup formats input: AMessage(what = 0x00000000) = {
+10-17 13:54:58.357  7349  7387 D CCodec  :   int32_t android._codec-pcm-encoding = 2
+10-17 13:54:58.357  7349  7387 D CCodec  :   int32_t bitrate = 64000
+10-17 13:54:58.357  7349  7387 D CCodec  :   int32_t channel-count = 1
+10-17 13:54:58.357  7349  7387 D CCodec  :   int32_t max-input-size = 65536
+10-17 13:54:58.357  7349  7387 D CCodec  :   string mime = "audio/raw"
+10-17 13:54:58.357  7349  7387 D CCodec  :   int32_t pcm-encoding = 2
+10-17 13:54:58.357  7349  7387 D CCodec  :   int32_t sample-rate = 44100
+10-17 13:54:58.357  7349  7387 D CCodec  : }
+10-17 13:54:58.357  7349  7387 D CCodec  : setup formats output: AMessage(what = 0x00000000) = {
+10-17 13:54:58.357  7349  7387 D CCodec  :   int32_t android._codec-pcm-encoding = 2
+10-17 13:54:58.357  7349  7387 D CCodec  :   int32_t buffer-batch-max-output-size = 0
+10-17 13:54:58.357  7349  7387 D CCodec  :   int32_t buffer-batch-threshold-output-size = 0
+10-17 13:54:58.357  7349  7387 D CCodec  :   int32_t channel-count = 1
+10-17 13:54:58.357  7349  7387 D CCodec  :   string mime = "audio/raw"
+10-17 13:54:58.357  7349  7387 D CCodec  :   int32_t pcm-encoding = 2
+10-17 13:54:58.357  7349  7387 D CCodec  :   int32_t sample-rate = 44100
+10-17 13:54:58.357  7349  7387 D CCodec  :   int32_t channel-mask = 0
+10-17 13:54:58.357  7349  7387 D CCodec  :   int32_t android._config-pcm-encoding = 2
+10-17 13:54:58.357  7349  7387 D CCodec  : }
+10-17 13:54:58.357  7349  7387 I CCodecConfig: query failed after returning 9 values (BAD_INDEX)
+10-17 13:54:58.357  7349  7387 W Codec2Client: query -- param skipped: index = 1342179345.
+10-17 13:54:58.357  7349  7387 W Codec2Client: query -- param skipped: index = 2415921170.
+10-17 13:54:58.357  7349  7386 I hw-BpHwBinder: onLastStrongRef automatically unlinking death recipients
+10-17 13:54:58.358  7349  7387 D CCodecBufferChannel: [c2.android.raw.decoder#129] Created input block pool with allocatorID 16 => poolID 18 - OK (0)
+10-17 13:54:58.359  7349  7387 I CCodecBufferChannel: [c2.android.raw.decoder#129] Created output block pool with allocatorID 16 => poolID 84 - OK
+10-17 13:54:58.359  7349  7387 D CCodecBufferChannel: [c2.android.raw.decoder#129] Configured output block pool ids 84 => OK
+10-17 13:54:58.373  7349  7384 D MediaCodecList: codecHandlesFormat: no format, so no extra checks
+10-17 13:54:58.379  7349  7400 D CCodec  : allocate(c2.android.raw.decoder)
+10-17 13:54:58.388  7349  7400 I CCodec  : setting up 'default' as default (vendor) store
+10-17 13:54:58.391  7349  7400 I CCodec  : Created component [c2.android.raw.decoder]
+10-17 13:54:58.391  7349  7387 D CCodecBufferChannel: [c2.android.raw.decoder#129] MediaCodec discarded an unknown buffer
+10-17 13:54:58.392  7349  7387 D CCodecBufferChannel: [c2.android.raw.decoder#129] MediaCodec discarded an unknown buffer
+10-17 13:54:58.392  7349  7400 D CCodecConfig: read media type: audio/raw
+10-17 13:54:58.394  7349  7400 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.max-count.values
+10-17 13:54:58.394  7349  7400 D ReflectedParamUpdater: extent() != 1 for single value type: output.subscribed-indices.values
+10-17 13:54:58.394  7349  7400 D ReflectedParamUpdater: extent() != 1 for single value type: input.buffers.allocator-ids.values
+10-17 13:54:58.394  7349  7400 D ReflectedParamUpdater: extent() != 1 for single value type: output.buffers.allocator-ids.values
+10-17 13:54:58.394  7349  7400 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.allocator-ids.values
+10-17 13:54:58.394  7349  7400 D ReflectedParamUpdater: extent() != 1 for single value type: output.buffers.pool-ids.values
+10-17 13:54:58.394  7349  7400 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.pool-ids.values
+10-17 13:54:58.398  7349  7387 I hw-BpHwBinder: onLastStrongRef automatically unlinking death recipients
+10-17 13:54:58.399  7349  7400 I CCodecConfig: query failed after returning 9 values (BAD_INDEX)
+10-17 13:54:58.399  7349  7400 D CCodecConfig: c2 config diff is Dict {
+10-17 13:54:58.399  7349  7400 D CCodecConfig:   c2::u32 coded.bitrate.value = 64000
+10-17 13:54:58.399  7349  7400 D CCodecConfig:   c2::u32 input.buffers.max-size.value = 65536
+10-17 13:54:58.399  7349  7400 D CCodecConfig:   c2::u32 input.delay.value = 0
+10-17 13:54:58.399  7349  7400 D CCodecConfig:   string input.media-type.value = "audio/raw"
+10-17 13:54:58.399  7349  7400 D CCodecConfig:   c2::u32 output.large-frame.max-size = 0
+10-17 13:54:58.399  7349  7400 D CCodecConfig:   c2::u32 output.large-frame.threshold-size = 0
+10-17 13:54:58.399  7349  7400 D CCodecConfig:   string output.media-type.value = "audio/raw"
+10-17 13:54:58.399  7349  7400 D CCodecConfig:   c2::u32 raw.channel-count.value = 2
+10-17 13:54:58.399  7349  7400 D CCodecConfig:   c2::u32 raw.pcm-encoding.value = 0
+10-17 13:54:58.399  7349  7400 D CCodecConfig:   c2::u32 raw.sample-rate.value = 44100
+10-17 13:54:58.399  7349  7400 D CCodecConfig: }
+10-17 13:54:58.400  7349  7400 D CCodec  : [c2.android.raw.decoder] buffers are bound to CCodec for this session
+10-17 13:54:58.400  7349  7400 D CCodecConfig: no c2 equivalents for durationUs
+10-17 13:54:58.400  7349  7400 D CCodecConfig: no c2 equivalents for track-id
+10-17 13:54:58.400  7349  7400 D CCodecConfig: no c2 equivalents for bits-per-sample
+10-17 13:54:58.400  7349  7400 D CCodecConfig: no c2 equivalents for flags
+10-17 13:54:58.401  7349  7400 D CCodecConfig: c2 config diff is   c2::u32 raw.channel-count.value = 1
+10-17 13:54:58.401  7349  7367 W WindowOnBackDispatcher: OnBackInvokedCallback is not enabled for the application.
+10-17 13:54:58.401  7349  7367 W WindowOnBackDispatcher: Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+10-17 13:54:58.404  7349  7400 W Codec2Client: query -- param skipped: index = 1107298332.
+10-17 13:54:58.405  7349  7400 D CCodec  : encoding statistics level = 0
+10-17 13:54:58.405  7349  7400 D CCodec  : setup formats input: AMessage(what = 0x00000000) = {
+10-17 13:54:58.405  7349  7400 D CCodec  :   int32_t android._codec-pcm-encoding = 2
+10-17 13:54:58.405  7349  7400 D CCodec  :   int32_t bitrate = 64000
+10-17 13:54:58.405  7349  7400 D CCodec  :   int32_t channel-count = 1
+10-17 13:54:58.405  7349  7400 D CCodec  :   int32_t max-input-size = 65536
+10-17 13:54:58.405  7349  7400 D CCodec  :   string mime = "audio/raw"
+10-17 13:54:58.405  7349  7400 D CCodec  :   int32_t pcm-encoding = 2
+10-17 13:54:58.405  7349  7400 D CCodec  :   int32_t sample-rate = 44100
+10-17 13:54:58.405  7349  7400 D CCodec  : }
+10-17 13:54:58.405  7349  7400 D CCodec  : setup formats output: AMessage(what = 0x00000000) = {
+10-17 13:54:58.405  7349  7400 D CCodec  :   int32_t android._codec-pcm-encoding = 2
+10-17 13:54:58.405  7349  7400 D CCodec  :   int32_t buffer-batch-max-output-size = 0
+10-17 13:54:58.405  7349  7400 D CCodec  :   int32_t buffer-batch-threshold-output-size = 0
+10-17 13:54:58.405  7349  7400 D CCodec  :   int32_t channel-count = 1
+10-17 13:54:58.405  7349  7400 D CCodec  :   string mime = "audio/raw"
+10-17 13:54:58.405  7349  7400 D CCodec  :   int32_t pcm-encoding = 2
+10-17 13:54:58.405  7349  7400 D CCodec  :   int32_t sample-rate = 44100
+10-17 13:54:58.405  7349  7400 D CCodec  :   int32_t channel-mask = 0
+10-17 13:54:58.405  7349  7400 D CCodec  :   int32_t android._config-pcm-encoding = 2
+10-17 13:54:58.405  7349  7400 D CCodec  : }
+10-17 13:54:58.405  7349  7400 I CCodecConfig: query failed after returning 9 values (BAD_INDEX)
+10-17 13:54:58.406  7349  7400 W Codec2Client: query -- param skipped: index = 1342179345.
+10-17 13:54:58.406  7349  7400 W Codec2Client: query -- param skipped: index = 2415921170.
+10-17 13:54:58.407  7349  7400 D CCodecBufferChannel: [c2.android.raw.decoder#388] Created input block pool with allocatorID 16 => poolID 19 - OK (0)
+10-17 13:54:58.408  7349  7400 I CCodecBufferChannel: [c2.android.raw.decoder#388] Created output block pool with allocatorID 16 => poolID 86 - OK
+10-17 13:54:58.409  7349  7400 D CCodecBufferChannel: [c2.android.raw.decoder#388] Configured output block pool ids 86 => OK
+10-17 13:54:58.411  7349  7383 D MediaCodecList: codecHandlesFormat: no format, so no extra checks
+10-17 13:54:58.412  7349  7407 D CCodec  : allocate(c2.android.raw.decoder)
+10-17 13:54:58.415  7349  7407 I CCodec  : setting up 'default' as default (vendor) store
+10-17 13:54:58.416  7349  7407 I CCodec  : Created component [c2.android.raw.decoder]
+10-17 13:54:58.416  7349  7407 D CCodecConfig: read media type: audio/raw
+10-17 13:54:58.420  7349  7400 D CCodecBufferChannel: [c2.android.raw.decoder#388] MediaCodec discarded an unknown buffer
+10-17 13:54:58.420  7349  7400 D CCodecBufferChannel: [c2.android.raw.decoder#388] MediaCodec discarded an unknown buffer
+10-17 13:54:58.420  7349  7400 D CCodecBufferChannel: [c2.android.raw.decoder#388] MediaCodec discarded an unknown buffer
+10-17 13:54:58.421  7349  7409 I hw-BpHwBinder: onLastStrongRef automatically unlinking death recipients
+10-17 13:54:58.436  7349  7407 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.max-count.values
+10-17 13:54:58.441  7349  7407 D ReflectedParamUpdater: extent() != 1 for single value type: output.subscribed-indices.values
+10-17 13:54:58.441  7349  7407 D ReflectedParamUpdater: extent() != 1 for single value type: input.buffers.allocator-ids.values
+10-17 13:54:58.441  7349  7407 D ReflectedParamUpdater: extent() != 1 for single value type: output.buffers.allocator-ids.values
+10-17 13:54:58.442  7349  7407 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.allocator-ids.values
+10-17 13:54:58.442  7349  7407 D ReflectedParamUpdater: extent() != 1 for single value type: output.buffers.pool-ids.values
+10-17 13:54:58.443  7349  7407 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.pool-ids.values
+10-17 13:54:58.457  7349  7384 D MediaCodecList: codecHandlesFormat: no format, so no extra checks
+10-17 13:54:58.463  7349  7407 I CCodecConfig: query failed after returning 9 values (BAD_INDEX)
+10-17 13:54:58.463  7349  7407 D CCodecConfig: c2 config diff is Dict {
+10-17 13:54:58.463  7349  7407 D CCodecConfig:   c2::u32 coded.bitrate.value = 64000
+10-17 13:54:58.463  7349  7407 D CCodecConfig:   c2::u32 input.buffers.max-size.value = 65536
+10-17 13:54:58.463  7349  7407 D CCodecConfig:   c2::u32 input.delay.value = 0
+10-17 13:54:58.463  7349  7407 D CCodecConfig:   string input.media-type.value = "audio/raw"
+10-17 13:54:58.463  7349  7407 D CCodecConfig:   c2::u32 output.large-frame.max-size = 0
+10-17 13:54:58.463  7349  7407 D CCodecConfig:   c2::u32 output.large-frame.threshold-size = 0
+10-17 13:54:58.463  7349  7407 D CCodecConfig:   string output.media-type.value = "audio/raw"
+10-17 13:54:58.463  7349  7407 D CCodecConfig:   c2::u32 raw.channel-count.value = 2
+10-17 13:54:58.463  7349  7407 D CCodecConfig:   c2::u32 raw.pcm-encoding.value = 0
+10-17 13:54:58.463  7349  7407 D CCodecConfig:   c2::u32 raw.sample-rate.value = 44100
+10-17 13:54:58.463  7349  7407 D CCodecConfig: }
+10-17 13:54:58.470  7349  7410 D CCodec  : allocate(c2.android.raw.decoder)
+10-17 13:54:58.470  7349  7407 D CCodec  : [c2.android.raw.decoder] buffers are bound to CCodec for this session
+10-17 13:54:58.470  7349  7407 D CCodecConfig: no c2 equivalents for durationUs
+10-17 13:54:58.470  7349  7407 D CCodecConfig: no c2 equivalents for track-id
+10-17 13:54:58.470  7349  7407 D CCodecConfig: no c2 equivalents for bits-per-sample
+10-17 13:54:58.470  7349  7407 D CCodecConfig: no c2 equivalents for flags
+10-17 13:54:58.473  7349  7407 D CCodecConfig: c2 config diff is   c2::u32 raw.channel-count.value = 1
+10-17 13:54:58.473  7349  7407 W Codec2Client: query -- param skipped: index = 1107298332.
+10-17 13:54:58.473  7349  7407 D CCodec  : encoding statistics level = 0
+10-17 13:54:58.473  7349  7407 D CCodec  : setup formats input: AMessage(what = 0x00000000) = {
+10-17 13:54:58.473  7349  7407 D CCodec  :   int32_t android._codec-pcm-encoding = 2
+10-17 13:54:58.473  7349  7407 D CCodec  :   int32_t bitrate = 64000
+10-17 13:54:58.473  7349  7407 D CCodec  :   int32_t channel-count = 1
+10-17 13:54:58.473  7349  7407 D CCodec  :   int32_t max-input-size = 65536
+10-17 13:54:58.473  7349  7407 D CCodec  :   string mime = "audio/raw"
+10-17 13:54:58.473  7349  7407 D CCodec  :   int32_t pcm-encoding = 2
+10-17 13:54:58.473  7349  7407 D CCodec  :   int32_t sample-rate = 44100
+10-17 13:54:58.473  7349  7407 D CCodec  : }
+10-17 13:54:58.473  7349  7407 D CCodec  : setup formats output: AMessage(what = 0x00000000) = {
+10-17 13:54:58.473  7349  7407 D CCodec  :   int32_t android._codec-pcm-encoding = 2
+10-17 13:54:58.473  7349  7407 D CCodec  :   int32_t buffer-batch-max-output-size = 0
+10-17 13:54:58.473  7349  7407 D CCodec  :   int32_t buffer-batch-threshold-output-size = 0
+10-17 13:54:58.473  7349  7407 D CCodec  :   int32_t channel-count = 1
+10-17 13:54:58.473  7349  7407 D CCodec  :   string mime = "audio/raw"
+10-17 13:54:58.473  7349  7407 D CCodec  :   int32_t pcm-encoding = 2
+10-17 13:54:58.473  7349  7407 D CCodec  :   int32_t sample-rate = 44100
+10-17 13:54:58.473  7349  7407 D CCodec  :   int32_t channel-mask = 0
+10-17 13:54:58.473  7349  7407 D CCodec  :   int32_t android._config-pcm-encoding = 2
+10-17 13:54:58.473  7349  7407 D CCodec  : }
+10-17 13:54:58.474  7349  7410 I CCodec  : setting up 'default' as default (vendor) store
+10-17 13:54:58.474  7349  7407 I CCodecConfig: query failed after returning 9 values (BAD_INDEX)
+10-17 13:54:58.475  7349  7407 W Codec2Client: query -- param skipped: index = 1342179345.
+10-17 13:54:58.475  7349  7407 W Codec2Client: query -- param skipped: index = 2415921170.
+10-17 13:54:58.475  7349  7410 I CCodec  : Created component [c2.android.raw.decoder]
+10-17 13:54:58.476  7349  7410 D CCodecConfig: read media type: audio/raw
+10-17 13:54:58.476  7349  7407 D CCodecBufferChannel: [c2.android.raw.decoder#69] Created input block pool with allocatorID 16 => poolID 20 - OK (0)
+10-17 13:54:58.477  7349  7407 I CCodecBufferChannel: [c2.android.raw.decoder#69] Created output block pool with allocatorID 16 => poolID 89 - OK
+10-17 13:54:58.478  7349  7407 D CCodecBufferChannel: [c2.android.raw.decoder#69] Configured output block pool ids 89 => OK
+10-17 13:54:58.505  7349  7410 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.max-count.values
+10-17 13:54:58.506  7349  7410 D ReflectedParamUpdater: extent() != 1 for single value type: output.subscribed-indices.values
+10-17 13:54:58.506  7349  7410 D ReflectedParamUpdater: extent() != 1 for single value type: input.buffers.allocator-ids.values
+10-17 13:54:58.507  7349  7410 D ReflectedParamUpdater: extent() != 1 for single value type: output.buffers.allocator-ids.values
+10-17 13:54:58.507  7349  7410 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.allocator-ids.values
+10-17 13:54:58.508  7349  7410 D ReflectedParamUpdater: extent() != 1 for single value type: output.buffers.pool-ids.values
+10-17 13:54:58.509  7349  7410 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.pool-ids.values
+10-17 13:54:58.519  7349  7407 D CCodecBufferChannel: [c2.android.raw.decoder#69] MediaCodec discarded an unknown buffer
+10-17 13:54:58.519  7349  7407 D CCodecBufferChannel: [c2.android.raw.decoder#69] MediaCodec discarded an unknown buffer
+10-17 13:54:58.528  7349  7407 I hw-BpHwBinder: onLastStrongRef automatically unlinking death recipients
+10-17 13:54:58.544  7349  7410 I CCodecConfig: query failed after returning 9 values (BAD_INDEX)
+10-17 13:54:58.546  7349  7410 D CCodecConfig: c2 config diff is Dict {
+10-17 13:54:58.546  7349  7410 D CCodecConfig:   c2::u32 coded.bitrate.value = 64000
+10-17 13:54:58.546  7349  7410 D CCodecConfig:   c2::u32 input.buffers.max-size.value = 65536
+10-17 13:54:58.546  7349  7410 D CCodecConfig:   c2::u32 input.delay.value = 0
+10-17 13:54:58.546  7349  7410 D CCodecConfig:   string input.media-type.value = "audio/raw"
+10-17 13:54:58.546  7349  7410 D CCodecConfig:   c2::u32 output.large-frame.max-size = 0
+10-17 13:54:58.546  7349  7410 D CCodecConfig:   c2::u32 output.large-frame.threshold-size = 0
+10-17 13:54:58.546  7349  7410 D CCodecConfig:   string output.media-type.value = "audio/raw"
+10-17 13:54:58.546  7349  7410 D CCodecConfig:   c2::u32 raw.channel-count.value = 2
+10-17 13:54:58.546  7349  7410 D CCodecConfig:   c2::u32 raw.pcm-encoding.value = 0
+10-17 13:54:58.546  7349  7410 D CCodecConfig:   c2::u32 raw.sample-rate.value = 44100
+10-17 13:54:58.546  7349  7410 D CCodecConfig: }
+10-17 13:54:58.549  7349  7410 D CCodec  : [c2.android.raw.decoder] buffers are bound to CCodec for this session
+10-17 13:54:58.549  7349  7410 D CCodecConfig: no c2 equivalents for durationUs
+10-17 13:54:58.549  7349  7410 D CCodecConfig: no c2 equivalents for track-id
+10-17 13:54:58.549  7349  7410 D CCodecConfig: no c2 equivalents for bits-per-sample
+10-17 13:54:58.549  7349  7410 D CCodecConfig: no c2 equivalents for flags
+10-17 13:54:58.549  7349  7410 D CCodecConfig: c2 config diff is   c2::u32 raw.channel-count.value = 1
+10-17 13:54:58.549  7349  7410 W Codec2Client: query -- param skipped: index = 1107298332.
+10-17 13:54:58.549  7349  7410 D CCodec  : encoding statistics level = 0
+10-17 13:54:58.549  7349  7410 D CCodec  : setup formats input: AMessage(what = 0x00000000) = {
+10-17 13:54:58.549  7349  7410 D CCodec  :   int32_t android._codec-pcm-encoding = 2
+10-17 13:54:58.549  7349  7410 D CCodec  :   int32_t bitrate = 64000
+10-17 13:54:58.549  7349  7410 D CCodec  :   int32_t channel-count = 1
+10-17 13:54:58.549  7349  7410 D CCodec  :   int32_t max-input-size = 65536
+10-17 13:54:58.549  7349  7410 D CCodec  :   string mime = "audio/raw"
+10-17 13:54:58.549  7349  7410 D CCodec  :   int32_t pcm-encoding = 2
+10-17 13:54:58.549  7349  7410 D CCodec  :   int32_t sample-rate = 44100
+10-17 13:54:58.549  7349  7410 D CCodec  : }
+10-17 13:54:58.550  7349  7410 D CCodec  : setup formats output: AMessage(what = 0x00000000) = {
+10-17 13:54:58.550  7349  7410 D CCodec  :   int32_t android._codec-pcm-encoding = 2
+10-17 13:54:58.550  7349  7410 D CCodec  :   int32_t buffer-batch-max-output-size = 0
+10-17 13:54:58.550  7349  7410 D CCodec  :   int32_t buffer-batch-threshold-output-size = 0
+10-17 13:54:58.550  7349  7410 D CCodec  :   int32_t channel-count = 1
+10-17 13:54:58.550  7349  7410 D CCodec  :   string mime = "audio/raw"
+10-17 13:54:58.550  7349  7410 D CCodec  :   int32_t pcm-encoding = 2
+10-17 13:54:58.550  7349  7410 D CCodec  :   int32_t sample-rate = 44100
+10-17 13:54:58.550  7349  7410 D CCodec  :   int32_t channel-mask = 0
+10-17 13:54:58.550  7349  7410 D CCodec  :   int32_t android._config-pcm-encoding = 2
+10-17 13:54:58.550  7349  7410 D CCodec  : }
+10-17 13:54:58.550  7349  7410 I CCodecConfig: query failed after returning 9 values (BAD_INDEX)
+10-17 13:54:58.551  7349  7410 W Codec2Client: query -- param skipped: index = 1342179345.
+10-17 13:54:58.551  7349  7410 W Codec2Client: query -- param skipped: index = 2415921170.
+10-17 13:54:58.552  7349  7383 D MediaCodecList: codecHandlesFormat: no format, so no extra checks
+10-17 13:54:58.555  7349  7410 D CCodecBufferChannel: [c2.android.raw.decoder#120] Created input block pool with allocatorID 16 => poolID 21 - OK (0)
+10-17 13:54:58.555  7349  7415 D CCodec  : allocate(c2.android.raw.decoder)
+10-17 13:54:58.556  7349  7410 I CCodecBufferChannel: [c2.android.raw.decoder#120] Created output block pool with allocatorID 16 => poolID 90 - OK
+10-17 13:54:58.558  7349  7410 D CCodecBufferChannel: [c2.android.raw.decoder#120] Configured output block pool ids 90 => OK
+10-17 13:54:58.564  7349  7415 I CCodec  : setting up 'default' as default (vendor) store
+10-17 13:54:58.570  7349  7415 I CCodec  : Created component [c2.android.raw.decoder]
+10-17 13:54:58.570  7349  7415 D CCodecConfig: read media type: audio/raw
+10-17 13:54:58.577  7349  7415 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.max-count.values
+10-17 13:54:58.585  7349  7415 D ReflectedParamUpdater: extent() != 1 for single value type: output.subscribed-indices.values
+10-17 13:54:58.586  7349  7415 D ReflectedParamUpdater: extent() != 1 for single value type: input.buffers.allocator-ids.values
+10-17 13:54:58.586  7349  7415 D ReflectedParamUpdater: extent() != 1 for single value type: output.buffers.allocator-ids.values
+10-17 13:54:58.586  7349  7415 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.allocator-ids.values
+10-17 13:54:58.586  7349  7415 D ReflectedParamUpdater: extent() != 1 for single value type: output.buffers.pool-ids.values
+10-17 13:54:58.586  7349  7415 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.pool-ids.values
+10-17 13:54:58.589  7349  7415 I CCodecConfig: query failed after returning 9 values (BAD_INDEX)
+10-17 13:54:58.589  7349  7415 D CCodecConfig: c2 config diff is Dict {
+10-17 13:54:58.589  7349  7415 D CCodecConfig:   c2::u32 coded.bitrate.value = 64000
+10-17 13:54:58.589  7349  7415 D CCodecConfig:   c2::u32 input.buffers.max-size.value = 65536
+10-17 13:54:58.589  7349  7415 D CCodecConfig:   c2::u32 input.delay.value = 0
+10-17 13:54:58.589  7349  7415 D CCodecConfig:   string input.media-type.value = "audio/raw"
+10-17 13:54:58.589  7349  7415 D CCodecConfig:   c2::u32 output.large-frame.max-size = 0
+10-17 13:54:58.589  7349  7415 D CCodecConfig:   c2::u32 output.large-frame.threshold-size = 0
+10-17 13:54:58.589  7349  7415 D CCodecConfig:   string output.media-type.value = "audio/raw"
+10-17 13:54:58.589  7349  7415 D CCodecConfig:   c2::u32 raw.channel-count.value = 2
+10-17 13:54:58.589  7349  7415 D CCodecConfig:   c2::u32 raw.pcm-encoding.value = 0
+10-17 13:54:58.589  7349  7415 D CCodecConfig:   c2::u32 raw.sample-rate.value = 44100
+10-17 13:54:58.589  7349  7415 D CCodecConfig: }
+10-17 13:54:58.592  7349  7415 D CCodec  : [c2.android.raw.decoder] buffers are bound to CCodec for this session
+10-17 13:54:58.592  7349  7415 D CCodecConfig: no c2 equivalents for durationUs
+10-17 13:54:58.592  7349  7415 D CCodecConfig: no c2 equivalents for track-id
+10-17 13:54:58.592  7349  7415 D CCodecConfig: no c2 equivalents for bits-per-sample
+10-17 13:54:58.592  7349  7415 D CCodecConfig: no c2 equivalents for flags
+10-17 13:54:58.593  7349  7410 D CCodecBufferChannel: [c2.android.raw.decoder#120] MediaCodec discarded an unknown buffer
+10-17 13:54:58.593  7349  7410 D CCodecBufferChannel: [c2.android.raw.decoder#120] MediaCodec discarded an unknown buffer
+10-17 13:54:58.593  7349  7410 D CCodecBufferChannel: [c2.android.raw.decoder#120] MediaCodec discarded an unknown buffer
+10-17 13:54:58.599  7349  7415 D CCodecConfig: c2 config diff is   c2::u32 raw.channel-count.value = 1
+10-17 13:54:58.600  7349  7415 W Codec2Client: query -- param skipped: index = 1107298332.
+10-17 13:54:58.600  7349  7415 D CCodec  : encoding statistics level = 0
+10-17 13:54:58.600  7349  7415 D CCodec  : setup formats input: AMessage(what = 0x00000000) = {
+10-17 13:54:58.600  7349  7415 D CCodec  :   int32_t android._codec-pcm-encoding = 2
+10-17 13:54:58.600  7349  7415 D CCodec  :   int32_t bitrate = 64000
+10-17 13:54:58.600  7349  7415 D CCodec  :   int32_t channel-count = 1
+10-17 13:54:58.600  7349  7415 D CCodec  :   int32_t max-input-size = 65536
+10-17 13:54:58.600  7349  7415 D CCodec  :   string mime = "audio/raw"
+10-17 13:54:58.600  7349  7415 D CCodec  :   int32_t pcm-encoding = 2
+10-17 13:54:58.600  7349  7415 D CCodec  :   int32_t sample-rate = 44100
+10-17 13:54:58.600  7349  7415 D CCodec  : }
+10-17 13:54:58.600  7349  7415 D CCodec  : setup formats output: AMessage(what = 0x00000000) = {
+10-17 13:54:58.600  7349  7415 D CCodec  :   int32_t android._codec-pcm-encoding = 2
+10-17 13:54:58.600  7349  7415 D CCodec  :   int32_t buffer-batch-max-output-size = 0
+10-17 13:54:58.600  7349  7415 D CCodec  :   int32_t buffer-batch-threshold-output-size = 0
+10-17 13:54:58.600  7349  7415 D CCodec  :   int32_t channel-count = 1
+10-17 13:54:58.600  7349  7415 D CCodec  :   string mime = "audio/raw"
+10-17 13:54:58.600  7349  7415 D CCodec  :   int32_t pcm-encoding = 2
+10-17 13:54:58.600  7349  7415 D CCodec  :   int32_t sample-rate = 44100
+10-17 13:54:58.600  7349  7415 D CCodec  :   int32_t channel-mask = 0
+10-17 13:54:58.600  7349  7415 D CCodec  :   int32_t android._config-pcm-encoding = 2
+10-17 13:54:58.600  7349  7415 D CCodec  : }
+10-17 13:54:58.600  7349  7415 I CCodecConfig: query failed after returning 9 values (BAD_INDEX)
+10-17 13:54:58.600  7349  7415 W Codec2Client: query -- param skipped: index = 1342179345.
+10-17 13:54:58.600  7349  7415 W Codec2Client: query -- param skipped: index = 2415921170.
+10-17 13:54:58.601  7349  7415 D CCodecBufferChannel: [c2.android.raw.decoder#451] Created input block pool with allocatorID 16 => poolID 22 - OK (0)
+10-17 13:54:58.602  7349  7410 I hw-BpHwBinder: onLastStrongRef automatically unlinking death recipients
+10-17 13:54:58.602  7349  7415 I CCodecBufferChannel: [c2.android.raw.decoder#451] Created output block pool with allocatorID 16 => poolID 92 - OK
+10-17 13:54:58.602  7349  7415 D CCodecBufferChannel: [c2.android.raw.decoder#451] Configured output block pool ids 92 => OK
+10-17 13:54:58.677  7349  7415 D CCodecBufferChannel: [c2.android.raw.decoder#451] MediaCodec discarded an unknown buffer
+10-17 13:54:58.678  7349  7415 D CCodecBufferChannel: [c2.android.raw.decoder#451] MediaCodec discarded an unknown buffer
+10-17 13:54:58.678  7349  7415 D CCodecBufferChannel: [c2.android.raw.decoder#451] MediaCodec discarded an unknown buffer
+10-17 13:54:58.685  7349  7415 I hw-BpHwBinder: onLastStrongRef automatically unlinking death recipients
+10-17 13:54:59.511  7349  7367 D EGL_emulation: app_time_stats: avg=23.04ms min=9.82ms max=37.95ms count=33
+10-17 13:55:01.742  7349  7367 D EGL_emulation: app_time_stats: avg=128.28ms min=11.39ms max=1736.27ms count=16
+10-17 13:55:02.677  7349  7438 D ProfileInstaller: Installing profile for com.ripplegrove.livingrings
+10-17 13:55:02.753  7349  7367 D EGL_emulation: app_time_stats: avg=27.06ms min=16.01ms max=41.20ms count=28
+10-17 13:55:02.786  7349  7367 I RipplePerf: screen=MAIN_MENU fps=22.6 p50=36.6ms p95=53.1ms p99=250.0ms heapKb=8522 quality=LOW
+10-17 13:55:03.353  7349  7393 D BufferPoolAccessor2.0: bufferpool2 0xb4000079f453cc68 : 0(0 size) total buffers - 0(0 size) used buffers - 0/5 (recycle/alloc) - 1/2 (fetch/transfer)
+10-17 13:55:03.353  7349  7393 D BufferPoolAccessor2.0: evictor expired: 1, evicted: 1
+10-17 13:55:03.762  7349  7367 D EGL_emulation: app_time_stats: avg=28.86ms min=19.29ms max=41.92ms count=28
+10-17 13:55:04.353  7349  7393 D BufferPoolAccessor2.0: bufferpool2 0xb4000079f4538ba8 : 0(0 size) total buffers - 0(0 size) used buffers - 0/5 (recycle/alloc) - 1/2 (fetch/transfer)
+10-17 13:55:04.353  7349  7393 D BufferPoolAccessor2.0: bufferpool2 0xb4000079f4538958 : 0(0 size) total buffers - 0(0 size) used buffers - 0/5 (recycle/alloc) - 2/4 (fetch/transfer)
+10-17 13:55:04.353  7349  7393 D BufferPoolAccessor2.0: bufferpool2 0xb4000079f453b2f8 : 0(0 size) total buffers - 0(0 size) used buffers - 0/5 (recycle/alloc) - 2/4 (fetch/transfer)
+10-17 13:55:04.353  7349  7393 D BufferPoolAccessor2.0: bufferpool2 0xb4000079f453d7f8 : 0(0 size) total buffers - 0(0 size) used buffers - 0/5 (recycle/alloc) - 1/2 (fetch/transfer)
+10-17 13:55:04.353  7349  7393 D BufferPoolAccessor2.0: bufferpool2 0xb4000079f453ca18 : 0(0 size) total buffers - 0(0 size) used buffers - 0/5 (recycle/alloc) - 4/10 (fetch/transfer)
+10-17 13:55:04.353  7349  7393 D BufferPoolAccessor2.0: evictor expired: 5, evicted: 5
+10-17 13:55:04.765  7349  7367 D EGL_emulation: app_time_stats: avg=27.19ms min=13.95ms max=50.77ms count=28
+10-17 13:55:05.319  7349  7367 I RipplePerf: screen=MAIN_MENU fps=26.4 p50=34.6ms p95=52.0ms p99=78.4ms heapKb=8586 quality=MEDIUM
+10-17 13:55:05.783  7349  7367 D EGL_emulation: app_time_stats: avg=26.39ms min=13.06ms max=36.26ms count=30
+10-17 13:55:06.792  7349  7367 D EGL_emulation: app_time_stats: avg=23.24ms min=13.81ms max=33.19ms count=29
+10-17 13:55:07.809  7349  7367 D EGL_emulation: app_time_stats: avg=26.71ms min=14.49ms max=35.68ms count=30
+10-17 13:55:07.827  7349  7367 I RipplePerf: screen=MAIN_MENU fps=28.8 p50=33.6ms p95=51.0ms p99=56.2ms heapKb=8682 quality=MEDIUM
+10-17 13:55:08.828  7349  7367 D EGL_emulation: app_time_stats: avg=26.25ms min=13.89ms max=49.30ms count=28
+10-17 13:55:09.832  7349  7367 D EGL_emulation: app_time_stats: avg=28.39ms min=16.21ms max=36.99ms count=29
+10-17 13:55:10.350  7349  7367 I RipplePerf: screen=MAIN_MENU fps=28.6 p50=34.0ms p95=49.4ms p99=53.5ms heapKb=8746 quality=MEDIUM
+10-17 13:55:10.850  7349  7367 D EGL_emulation: app_time_stats: avg=25.14ms min=18.24ms max=37.54ms count=30
+10-17 13:55:11.872  7349  7367 D EGL_emulation: app_time_stats: avg=26.09ms min=13.84ms max=42.22ms count=30
+10-17 13:55:12.877  7349  7367 I RipplePerf: screen=MAIN_MENU fps=29.2 p50=33.7ms p95=46.3ms p99=49.4ms heapKb=8906 quality=MEDIUM
+10-17 13:55:12.891  7349  7367 D EGL_emulation: app_time_stats: avg=22.90ms min=13.43ms max=38.41ms count=30
+10-17 13:55:13.919  7349  7367 D EGL_emulation: app_time_stats: avg=25.61ms min=13.46ms max=39.84ms count=30
+10-17 13:55:14.935  7349  7367 D EGL_emulation: app_time_stats: avg=27.12ms min=15.17ms max=36.52ms count=29
+10-17 13:55:15.404  7349  7367 I RipplePerf: screen=MAIN_MENU fps=29.1 p50=33.9ms p95=46.7ms p99=48.9ms heapKb=8970 quality=MEDIUM
+10-17 13:55:15.967  7349  7367 D EGL_emulation: app_time_stats: avg=24.16ms min=12.36ms max=47.20ms count=29
+10-17 13:55:16.982  7349  7367 D EGL_emulation: app_time_stats: avg=25.98ms min=14.04ms max=38.40ms count=30
+10-17 13:55:17.911  7349  7367 I RipplePerf: screen=MAIN_MENU fps=27.8 p50=34.4ms p95=47.6ms p99=84.3ms heapKb=9130 quality=MEDIUM
+10-17 13:55:17.992  7349  7367 D EGL_emulation: app_time_stats: avg=33.28ms min=18.33ms max=96.93ms count=23
+10-17 13:55:19.038  7349  7367 D EGL_emulation: app_time_stats: avg=75.82ms min=31.25ms max=264.28ms count=11
+10-17 13:55:20.059  7349  7367 D EGL_emulation: app_time_stats: avg=36.15ms min=14.07ms max=73.44ms count=22
+10-17 13:55:20.426  7349  7367 I RipplePerf: screen=MAIN_MENU fps=22.8 p50=36.6ms p95=93.7ms p99=167.3ms heapKb=9162 quality=LOW
+10-17 13:55:21.079  7349  7367 D EGL_emulation: app_time_stats: avg=25.64ms min=12.66ms max=43.85ms count=31
+10-17 13:55:22.089  7349  7367 D EGL_emulation: app_time_stats: avg=22.32ms min=12.01ms max=35.89ms count=31
+10-17 13:55:22.928  7349  7367 I RipplePerf: screen=MAIN_MENU fps=26.1 p50=33.1ms p95=73.4ms p99=95.9ms heapKb=9258 quality=MEDIUM
+10-17 13:55:23.127  7349  7367 D EGL_emulation: app_time_stats: avg=25.77ms min=13.76ms max=34.30ms count=32
+10-17 13:55:24.147  7349  7367 D EGL_emulation: app_time_stats: avg=32.97ms min=15.50ms max=58.87ms count=24
+10-17 13:55:25.169  7349  7367 D EGL_emulation: app_time_stats: avg=38.09ms min=13.50ms max=157.66ms count=22
+10-17 13:55:25.440  7349  7367 I RipplePerf: screen=MAIN_MENU fps=26.7 p50=33.6ms p95=62.2ms p99=91.6ms heapKb=9354 quality=MEDIUM
+10-17 13:55:26.183  7349  7367 D EGL_emulation: app_time_stats: avg=25.95ms min=14.50ms max=42.26ms count=28
+10-17 13:55:27.194  7349  7367 D EGL_emulation: app_time_stats: avg=26.93ms min=14.81ms max=52.29ms count=26
+10-17 13:55:27.940  7349  7367 I RipplePerf: screen=MAIN_MENU fps=24.7 p50=38.2ms p95=63.7ms p99=91.6ms heapKb=9418 quality=LOW
+10-17 13:55:28.229  7349  7367 D EGL_emulation: app_time_stats: avg=26.97ms min=14.12ms max=47.47ms count=27
+10-17 13:55:29.270  7349  7367 D EGL_emulation: app_time_stats: avg=27.14ms min=15.69ms max=44.21ms count=28
+10-17 13:55:30.279  7349  7367 D EGL_emulation: app_time_stats: avg=28.28ms min=13.80ms max=46.68ms count=28
+10-17 13:55:30.454  7349  7367 I RipplePerf: screen=MAIN_MENU fps=26.7 p50=36.5ms p95=50.2ms p99=55.1ms heapKb=9482 quality=LOW
+10-17 13:55:31.309  7349  7367 D EGL_emulation: app_time_stats: avg=24.23ms min=13.77ms max=42.19ms count=30
+10-17 13:55:32.321  7349  7367 D EGL_emulation: app_time_stats: avg=25.48ms min=13.56ms max=35.59ms count=31
+10-17 13:55:32.975  7349  7367 I RipplePerf: screen=MAIN_MENU fps=29.3 p50=33.1ms p95=46.6ms p99=50.6ms heapKb=9578 quality=MEDIUM
+10-17 13:55:33.342  7349  7367 D EGL_emulation: app_time_stats: avg=27.76ms min=17.10ms max=36.32ms count=32
+10-17 13:55:34.378  7349  7367 D EGL_emulation: app_time_stats: avg=25.90ms min=18.15ms max=38.29ms count=31
+10-17 13:55:35.410  7349  7367 D EGL_emulation: app_time_stats: avg=28.04ms min=15.09ms max=51.43ms count=29
+10-17 13:55:35.480  7349  7367 I RipplePerf: screen=MAIN_MENU fps=30.1 p50=32.5ms p95=44.9ms p99=51.1ms heapKb=9642 quality=MEDIUM
+10-17 13:55:36.444  7349  7367 D EGL_emulation: app_time_stats: avg=25.15ms min=12.70ms max=40.52ms count=30
+10-17 13:55:37.471  7349  7367 D EGL_emulation: app_time_stats: avg=25.77ms min=16.43ms max=35.42ms count=32
+10-17 13:55:38.010  7349  7367 I RipplePerf: screen=MAIN_MENU fps=29.1 p50=33.8ms p95=47.9ms p99=55.1ms heapKb=9738 quality=MEDIUM
+10-17 13:55:38.474  7349  7367 D EGL_emulation: app_time_stats: avg=26.58ms min=13.61ms max=49.91ms count=28
+10-17 13:55:39.475  7349  7367 D EGL_emulation: app_time_stats: avg=27.70ms min=16.16ms max=43.67ms count=29
+10-17 13:55:40.476  7349  7367 D EGL_emulation: app_time_stats: avg=26.37ms min=18.59ms max=35.78ms count=29
+10-17 13:55:40.511  7349  7367 I RipplePerf: screen=MAIN_MENU fps=29.3 p50=33.5ms p95=49.0ms p99=60.1ms heapKb=9802 quality=MEDIUM
+10-17 13:55:41.512  7349  7367 D EGL_emulation: app_time_stats: avg=23.79ms min=13.90ms max=35.13ms count=32
+10-17 13:55:42.555  7349  7367 D EGL_emulation: app_time_stats: avg=30.13ms min=14.26ms max=78.50ms count=25
+10-17 13:55:43.046  7349  7367 I RipplePerf: screen=MAIN_MENU fps=28.6 p50=33.5ms p95=49.8ms p99=78.4ms heapKb=9930 quality=MEDIUM
+10-17 13:55:43.576  7349  7367 D EGL_emulation: app_time_stats: avg=23.00ms min=12.99ms max=33.37ms count=32
+10-17 13:55:44.580  7349  7367 D EGL_emulation: app_time_stats: avg=27.00ms min=11.76ms max=36.91ms count=30
+10-17 13:55:45.579  7349  7367 I RipplePerf: screen=MAIN_MENU fps=28.7 p50=33.3ms p95=46.8ms p99=78.4ms heapKb=9994 quality=MEDIUM
+10-17 13:55:45.607  7349  7367 D EGL_emulation: app_time_stats: avg=25.95ms min=13.98ms max=35.16ms count=31
+10-17 13:55:46.610  7349  7367 D EGL_emulation: app_time_stats: avg=29.48ms min=18.12ms max=36.74ms count=29
+10-17 13:55:47.627  7349  7367 D EGL_emulation: app_time_stats: avg=34.26ms min=7.36ms max=145.76ms count=23
+10-17 13:55:48.083  7349  7367 I RipplePerf: screen=MAIN_MENU fps=28.7 p50=33.1ms p95=57.5ms p99=82.4ms heapKb=10122 quality=MEDIUM
+10-17 13:55:48.635  7349  7367 D EGL_emulation: app_time_stats: avg=15.28ms min=5.81ms max=40.77ms count=39
+10-17 13:55:49.653  7349  7367 D EGL_emulation: app_time_stats: avg=13.44ms min=4.68ms max=19.07ms count=43
+10-17 13:55:50.589  7349  7367 I RipplePerf: screen=MAIN_MENU fps=40.8 p50=23.8ms p95=35.4ms p99=40.6ms heapKb=10218 quality=MEDIUM
+10-17 13:55:50.654  7349  7367 D EGL_emulation: app_time_stats: avg=14.19ms min=5.47ms max=23.67ms count=42
+10-17 13:55:51.662  7349  7367 D EGL_emulation: app_time_stats: avg=14.61ms min=5.59ms max=33.95ms count=40
+10-17 13:55:52.688  7349  7367 D EGL_emulation: app_time_stats: avg=15.07ms min=5.04ms max=26.34ms count=40
+10-17 13:55:53.090  7349  7367 I RipplePerf: screen=MAIN_MENU fps=40.3 p50=24.2ms p95=37.2ms p99=41.7ms heapKb=10346 quality=MEDIUM
+10-17 13:55:53.692  7349  7367 D EGL_emulation: app_time_stats: avg=14.72ms min=5.99ms max=29.74ms count=41
+10-17 13:55:54.693  7349  7367 D EGL_emulation: app_time_stats: avg=15.15ms min=5.19ms max=32.98ms count=39
+10-17 13:55:55.621  7349  7367 I RipplePerf: screen=MAIN_MENU fps=40.0 p50=25.0ms p95=37.3ms p99=38.8ms heapKb=10442 quality=MEDIUM
+10-17 13:55:55.705  7349  7367 D EGL_emulation: app_time_stats: avg=15.10ms min=6.74ms max=20.07ms count=41
+10-17 13:55:56.710  7349  7367 D EGL_emulation: app_time_stats: avg=14.45ms min=5.29ms max=24.75ms count=42
+10-17 13:55:57.735  7349  7367 D EGL_emulation: app_time_stats: avg=14.54ms min=5.37ms max=20.19ms count=43
+10-17 13:55:58.136  7349  7367 I RipplePerf: screen=MAIN_MENU fps=41.1 p50=23.9ms p95=35.9ms p99=48.6ms heapKb=10570 quality=MEDIUM
+10-17 13:55:58.742  7349  7367 D EGL_emulation: app_time_stats: avg=15.31ms min=5.23ms max=26.75ms count=39
+10-17 13:55:59.770  7349  7367 D EGL_emulation: app_time_stats: avg=15.60ms min=5.21ms max=28.11ms count=41
+10-17 13:56:00.645  7349  7367 I RipplePerf: screen=MAIN_MENU fps=39.4 p50=25.4ms p95=38.2ms p99=48.6ms heapKb=10698 quality=MEDIUM
+10-17 13:56:00.774  7349  7367 D EGL_emulation: app_time_stats: avg=15.34ms min=4.64ms max=33.35ms count=40
+10-17 13:56:01.788  7349  7367 D EGL_emulation: app_time_stats: avg=15.52ms min=4.48ms max=63.59ms count=38
+10-17 13:56:02.791  7349  7367 D EGL_emulation: app_time_stats: avg=15.70ms min=5.36ms max=20.28ms count=40
+10-17 13:56:03.156  7349  7367 I RipplePerf: screen=MAIN_MENU fps=39.1 p50=25.0ms p95=38.4ms p99=39.3ms heapKb=10794 quality=MEDIUM
+10-17 13:56:03.805  7349  7367 D EGL_emulation: app_time_stats: avg=13.98ms min=5.47ms max=19.91ms count=42
+10-17 13:56:04.836  7349  7367 D EGL_emulation: app_time_stats: avg=15.14ms min=5.64ms max=31.50ms count=41
+10-17 13:56:05.671  7349  7367 I RipplePerf: screen=MAIN_MENU fps=38.0 p50=25.8ms p95=41.5ms p99=54.8ms heapKb=10890 quality=MEDIUM
+10-17 13:56:05.855  7349  7367 D EGL_emulation: app_time_stats: avg=21.06ms min=5.48ms max=107.25ms count=32
+10-17 13:56:06.870  7349  7367 D EGL_emulation: app_time_stats: avg=15.45ms min=6.21ms max=28.80ms count=41
+10-17 13:56:07.888  7349  7367 D EGL_emulation: app_time_stats: avg=16.11ms min=5.89ms max=31.52ms count=40
+10-17 13:56:08.184  7349  7367 I RipplePerf: screen=MAIN_MENU fps=37.3 p50=26.3ms p95=43.6ms p99=54.8ms heapKb=11018 quality=MEDIUM
+10-17 13:56:08.891  7349  7367 D EGL_emulation: app_time_stats: avg=16.34ms min=8.26ms max=32.26ms count=40
+10-17 13:56:09.904  7349  7367 D EGL_emulation: app_time_stats: avg=14.82ms min=7.30ms max=19.03ms count=42
+10-17 13:56:10.689  7349  7367 I RipplePerf: screen=MAIN_MENU fps=39.5 p50=25.8ms p95=38.3ms p99=48.4ms heapKb=11146 quality=MEDIUM
+10-17 13:56:10.908  7349  7367 D EGL_emulation: app_time_stats: avg=16.48ms min=4.75ms max=30.46ms count=38
+10-17 13:56:11.909  7349  7367 D EGL_emulation: app_time_stats: avg=15.97ms min=5.45ms max=30.48ms count=38
+10-17 13:56:12.921  7349  7367 D EGL_emulation: app_time_stats: avg=20.20ms min=6.32ms max=54.05ms count=33
+10-17 13:56:13.216  7349  7367 I RipplePerf: screen=MAIN_MENU fps=36.0 p50=27.1ms p95=51.1ms p99=60.3ms heapKb=11242 quality=MEDIUM
+10-17 13:56:13.932  7349  7367 D EGL_emulation: app_time_stats: avg=15.17ms min=6.17ms max=29.84ms count=39
+10-17 13:56:14.939  7349  7367 D EGL_emulation: app_time_stats: avg=16.41ms min=4.39ms max=31.04ms count=40
+10-17 13:56:15.735  7349  7367 I RipplePerf: screen=MAIN_MENU fps=39.3 p50=25.1ms p95=36.7ms p99=40.8ms heapKb=11402 quality=MEDIUM
+10-17 13:56:15.942  7349  7367 D EGL_emulation: app_time_stats: avg=15.12ms min=6.23ms max=34.76ms count=40
+10-17 13:56:16.957  7349  7367 D EGL_emulation: app_time_stats: avg=17.43ms min=5.50ms max=49.50ms count=35
+10-17 13:56:17.967  7349  7367 D EGL_emulation: app_time_stats: avg=18.07ms min=4.43ms max=43.03ms count=37
+10-17 13:56:18.238  7349  7367 I RipplePerf: screen=MAIN_MENU fps=37.2 p50=26.7ms p95=41.6ms p99=62.9ms heapKb=11498 quality=MEDIUM
+10-17 13:56:18.987  7349  7367 D EGL_emulation: app_time_stats: avg=15.05ms min=6.54ms max=20.96ms count=42
+10-17 13:56:20.005  7349  7367 D EGL_emulation: app_time_stats: avg=16.49ms min=6.08ms max=23.27ms count=39
+10-17 13:56:20.742  7349  7367 I RipplePerf: screen=MAIN_MENU fps=39.7 p50=24.8ms p95=37.6ms p99=42.5ms heapKb=11594 quality=MEDIUM
+10-17 13:56:21.024  7349  7367 D EGL_emulation: app_time_stats: avg=15.03ms min=5.93ms max=24.81ms count=40
+10-17 13:56:22.034  7349  7367 D EGL_emulation: app_time_stats: avg=15.99ms min=5.97ms max=27.56ms count=40
+10-17 13:56:23.044  7349  7367 D EGL_emulation: app_time_stats: avg=15.51ms min=4.24ms max=24.56ms count=41
+10-17 13:56:23.259  7349  7367 I RipplePerf: screen=MAIN_MENU fps=40.0 p50=25.3ms p95=36.8ms p99=39.5ms heapKb=11690 quality=MEDIUM
+10-17 13:56:24.053  7349  7367 D EGL_emulation: app_time_stats: avg=14.23ms min=4.66ms max=26.88ms count=40
+10-17 13:56:25.075  7349  7367 D EGL_emulation: app_time_stats: avg=20.93ms min=8.98ms max=34.26ms count=34
+10-17 13:56:25.760  7349  7367 I RipplePerf: screen=MAIN_MENU fps=37.2 p50=26.7ms p95=44.5ms p99=59.5ms heapKb=11786 quality=MEDIUM
+10-17 13:56:26.099  7349  7367 D EGL_emulation: app_time_stats: avg=14.86ms min=5.61ms max=26.18ms count=39
+10-17 13:56:27.118  7349  7367 D EGL_emulation: app_time_stats: avg=13.96ms min=4.94ms max=20.16ms count=42
+10-17 13:56:28.142  7349  7367 D EGL_emulation: app_time_stats: avg=18.26ms min=4.99ms max=107.97ms count=34
+10-17 13:56:28.271  7349  7367 I RipplePerf: screen=MAIN_MENU fps=37.1 p50=24.7ms p95=43.1ms p99=55.8ms heapKb=11914 quality=MEDIUM
+10-17 13:56:29.142  7349  7367 D EGL_emulation: app_time_stats: avg=15.76ms min=5.45ms max=28.26ms count=37
+10-17 13:56:30.143  7349  7367 D EGL_emulation: app_time_stats: avg=15.27ms min=5.91ms max=28.66ms count=38
+10-17 13:56:30.774  7349  7367 I RipplePerf: screen=MAIN_MENU fps=36.6 p50=26.5ms p95=43.4ms p99=49.9ms heapKb=12010 quality=MEDIUM
+10-17 13:56:31.172  7349  7367 D EGL_emulation: app_time_stats: avg=14.56ms min=5.23ms max=27.22ms count=42
+10-17 13:56:32.195  7349  7367 D EGL_emulation: app_time_stats: avg=14.77ms min=5.53ms max=19.92ms count=43
+10-17 13:56:33.203  7349  7367 D EGL_emulation: app_time_stats: avg=14.29ms min=4.44ms max=32.04ms count=40
+10-17 13:56:33.294  7349  7367 I RipplePerf: screen=MAIN_MENU fps=40.9 p50=24.9ms p95=36.3ms p99=37.2ms heapKb=12106 quality=MEDIUM
+10-17 13:56:34.220  7349  7367 D EGL_emulation: app_time_stats: avg=14.62ms min=6.46ms max=33.92ms count=39
+10-17 13:56:35.223  7349  7367 D EGL_emulation: app_time_stats: avg=15.86ms min=5.66ms max=31.61ms count=40
+10-17 13:56:35.807  7349  7367 I RipplePerf: screen=MAIN_MENU fps=39.8 p50=25.7ms p95=36.0ms p99=40.4ms heapKb=12266 quality=MEDIUM
+10-17 13:56:36.253  7349  7367 D EGL_emulation: app_time_stats: avg=14.50ms min=4.91ms max=29.26ms count=43
+10-17 13:56:37.253  7349  7367 D EGL_emulation: app_time_stats: avg=14.37ms min=5.88ms max=29.21ms count=37
+10-17 13:56:38.269  7349  7367 D EGL_emulation: app_time_stats: avg=12.88ms min=4.92ms max=18.06ms count=43
+10-17 13:56:38.320  7349  7367 I RipplePerf: screen=MAIN_MENU fps=40.2 p50=25.3ms p95=37.6ms p99=45.6ms heapKb=12362 quality=MEDIUM
+10-17 13:56:39.275  7349  7367 D EGL_emulation: app_time_stats: avg=13.56ms min=4.63ms max=20.52ms count=42
+10-17 13:56:40.294  7349  7367 D EGL_emulation: app_time_stats: avg=16.38ms min=6.17ms max=42.91ms count=38
+10-17 13:56:40.838  7349  7367 I RipplePerf: screen=MAIN_MENU fps=39.6 p50=25.4ms p95=39.4ms p99=44.8ms heapKb=12458 quality=MEDIUM
+10-17 13:56:41.306  7349  7367 D EGL_emulation: app_time_stats: avg=15.67ms min=6.54ms max=29.16ms count=39
+10-17 13:56:42.308  7349  7367 D EGL_emulation: app_time_stats: avg=14.98ms min=5.24ms max=25.23ms count=41
+10-17 13:56:43.322  7349  7367 D EGL_emulation: app_time_stats: avg=14.93ms min=4.19ms max=19.14ms count=42
+10-17 13:56:43.355  7349  7367 I RipplePerf: screen=MAIN_MENU fps=40.5 p50=24.9ms p95=37.1ms p99=40.4ms heapKb=12586 quality=MEDIUM
+10-17 13:56:44.335  7349  7367 D EGL_emulation: app_time_stats: avg=14.02ms min=4.83ms max=44.54ms count=41

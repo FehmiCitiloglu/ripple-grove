@@ -1,0 +1,4 @@
+Signer #1 certificate DN: CN=Ripple Grove, OU=Android Upload, O=Fehmi Citiloglu, C=TR
+Signer #1 certificate SHA-256 digest: cc128dbc5e3b93015ea331a4295f27533f9945b6cf5580aecf7ed056f173903e
+Signer #1 certificate SHA-1 digest: 2a6313ec30207e6a9804f6f805118b6317837902
+Signer #1 certificate MD5 digest: a0be74c049f58a9a7a0339e3e46d4d9d

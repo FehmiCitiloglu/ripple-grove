@@ -1,0 +1,117 @@
+{
+  "date": "2026-10-17",
+  "package": "com.ripplegrove.livingrings",
+  "device": "emulator-5554, Pixel Tablet, Android 15 API 35, 1080x1920 override",
+  "authorization": "User explicitly authorized emulator-only ADB testing",
+  "final_aab_sha256": "4d66001a1860aaf4c2e85828bf08c546eb7dd1f3dc042641c5b4da8ea895f0e0",
+  "scope": "Full ad-free gameplay and bilingual policy checks preceded the final Journal-only fix; changed Journal and Sanctuary screens were then verified in both languages on the rebuilt final signed release installed with -r. No unchanged flow was unnecessarily repeated.",
+  "checks": {
+    "main_menu_en_tr": "passed; no ads, consent prompt, or debug status shown",
+    "settings_en_tr": "passed; privacy entry always available",
+    "privacy_en_tr": "passed all 4 pages per language; readable, no clipping or missing glyphs; Android Back returns to Settings",
+    "level_1_normal_completion": "passed with actual ring tap: initial petals20 became87, +27 level and +40 achievements; 3 stars",
+    "next_island": "passed; level2 opens directly without an ad or wait",
+    "normal_hint_use": "passed; 3 hints decreased to2 then1, and level2 completed with +27 petals (87 to114)",
+    "zero_hint_state": "passed in level3; disabled localized message directs to Daily Island; no ad offer",
+    "sanctuary_en_tr_final": "passed; localized unlock requirements; no ad offer",
+    "journal_en_tr_final": "passed; full untruncated descriptions wrap within cards; six cards and footer fit",
+    "saved_progress_after_release_reinstall": "passed; unlocked levels2/3,114petals,0hints and garden unlocks retained across same-key install-r",
+    "final_process_pid": "7979",
+    "final_process_crash_or_anr": "none found in per-process logcat; exit-info has only PACKAGE UPDATED",
+    "system_crash_buffer": "two older hotwordenrollment system-process crashes, neither is Ripple Grove",
+    "network_disconnection_test": "not performed; no INTERNET or network-state permissions in final manifest, verified separately by signing audit"
+  },
+  "fixed_live_bug": "Journal descriptions previously overflowed their cards. Added constrained wrapping and preserved full text. Localized Journal footer and Sanctuary unlock requirements.",
+  "evidence": [
+    "release-settings-en.png",
+    "release-settings-tr.png",
+    "release-privacy-en-1.png",
+    "release-privacy-en-2.png",
+    "release-privacy-en-3.png",
+    "release-privacy-en-4.png",
+    "release-privacy-tr-1.png",
+    "release-privacy-tr-2.png",
+    "release-privacy-tr-3.png",
+    "release-privacy-tr-4.png",
+    "release-level1-victory-en.png",
+    "release-next-level-en.png",
+    "release-hint-used-en.png",
+    "release-level2-victory-en.png",
+    "release-hints-empty-en.png",
+    "release-journal-en-final.png",
+    "release-journal-tr-final.png",
+    "release-ui-crash-buffer.txt",
+    "release-ui-app-logcat.txt",
+    "release-ui-exit-info.txt"
+  ],
+  "screenshots": [
+    {
+      "path": "Publishing/GooglePlay/metadata/en-US/images/phoneScreenshots/01-main-menu.png",
+      "width": 1080,
+      "height": 1920,
+      "bytes": 481021,
+      "source": "unmodified adb exec-out screencap -p from actual signed release"
+    },
+    {
+      "path": "Publishing/GooglePlay/metadata/en-US/images/phoneScreenshots/02-gameplay.png",
+      "width": 1080,
+      "height": 1920,
+      "bytes": 284799,
+      "source": "unmodified adb exec-out screencap -p from actual signed release"
+    },
+    {
+      "path": "Publishing/GooglePlay/metadata/en-US/images/phoneScreenshots/03-victory.png",
+      "width": 1080,
+      "height": 1920,
+      "bytes": 291585,
+      "source": "unmodified adb exec-out screencap -p from actual signed release"
+    },
+    {
+      "path": "Publishing/GooglePlay/metadata/en-US/images/phoneScreenshots/04-sanctuary.png",
+      "width": 1080,
+      "height": 1920,
+      "bytes": 404527,
+      "source": "unmodified adb exec-out screencap -p from actual signed release"
+    },
+    {
+      "path": "Publishing/GooglePlay/metadata/en-US/images/phoneScreenshots/05-journal.png",
+      "width": 1080,
+      "height": 1920,
+      "bytes": 288349,
+      "source": "unmodified adb exec-out screencap -p from actual signed release"
+    },
+    {
+      "path": "Publishing/GooglePlay/metadata/tr-TR/images/phoneScreenshots/01-main-menu.png",
+      "width": 1080,
+      "height": 1920,
+      "bytes": 464320,
+      "source": "unmodified adb exec-out screencap -p from actual signed release"
+    },
+    {
+      "path": "Publishing/GooglePlay/metadata/tr-TR/images/phoneScreenshots/02-gameplay.png",
+      "width": 1080,
+      "height": 1920,
+      "bytes": 289700,
+      "source": "unmodified adb exec-out screencap -p from actual signed release"
+    },
+    {
+      "path": "Publishing/GooglePlay/metadata/tr-TR/images/phoneScreenshots/03-sanctuary.png",
+      "width": 1080,
+      "height": 1920,
+      "bytes": 391497,
+      "source": "unmodified adb exec-out screencap -p from actual signed release"
+    },
+    {
+      "path": "Publishing/GooglePlay/metadata/tr-TR/images/phoneScreenshots/04-journal.png",
+      "width": 1080,
+      "height": 1920,
+      "bytes": 280709,
+      "source": "unmodified adb exec-out screencap -p from actual signed release"
+    }
+  ],
+  "limitations": [
+    "Single emulator; no physical-device or broad device-matrix QA.",
+    "Debug save backup remains with signing agent; display override and final release retained pending root instruction."
+  ],
+  "device_properties_evidence": "Publishing/Evidence/20261017/device-runtime-properties.txt"
+}

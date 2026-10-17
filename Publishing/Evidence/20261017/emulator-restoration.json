@@ -1,0 +1,23 @@
+{
+  "restored_at_utc": "2026-10-17T12:59:29.121755+00:00",
+  "device": "emulator-5554",
+  "installed_variant": "latest debug APK",
+  "original_save_backup": "/private/tmp/ripplegrove-debug-save-before-release.json",
+  "original_save_bytes": 3178,
+  "original_save_sha256": "098b3505771c68972b955ded7b13e30c4762f2269de2f0c476ff094632af1567",
+  "restored_save_sha256": "098b3505771c68972b955ded7b13e30c4762f2269de2f0c476ff094632af1567",
+  "byte_exact_save_match_before_launch": true,
+  "byte_exact_save_match_after_launch": true,
+  "display_state": "Physical size: 1200x1920",
+  "display_override_reset": true,
+  "launch_status": "ok",
+  "process_running": true,
+  "release_qa_save_preserved": false,
+  "release_qa_save_note": "The non-debuggable release denied run-as; ADB exec-out surfaced this as output despite host exit0. Invalid error-text backup removed. Generated QA-only state discarded as authorized; original debug save restored byte for byte.",
+  "final_distribution_artifacts_unchanged": true,
+  "final_distribution_artifact_hashes": {
+    "android/build/outputs/bundle/release/android-release.aab": "4d66001a1860aaf4c2e85828bf08c546eb7dd1f3dc042641c5b4da8ea895f0e0",
+    "android/build/outputs/apk/release/android-release.apk": "dfe4159f07f74df3697d0b6e4d9a76e8f8033d2c64a950a475b5d302b44f97a6"
+  },
+  "release_qa_backup_read_result": "run-as: package not debuggable: com.ripplegrove.livingrings"
+}

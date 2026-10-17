@@ -1,3 +1,19 @@
+# 17 Ekim 2026 — Reklamsız yayın doğrulaması
+
+Bu bölüm güncel sürümü açıklar; aşağıdaki önceki rapor tarihsel kayıttır.
+
+- Paket: `com.ripplegrove.livingrings`, sürüm `1.0.0`, versionCode `1`, minimum API 26, hedef API 36.
+- Kullanıcının kararıyla reklamlar kaldırıldı. Android paketinde AdMob/UMP SDK, reklam kimliği, INTERNET veya AD_ID izni yok. Yerel tanılama kapalı.
+- Türkçe/İngilizce uygulama içi tam gizlilik politikası eklendi. Bulut yedekleme ve cihaz aktarımı kapalı.
+- Mevcut Android yükleme anahtarının yerel ve iCloud kopyaları eşleşiyor; yayın imzası doğrulandı. Anahtar yoksa release derlemesi duruyor.
+- 28 core testi geçti; Android unit test görevi `NO-SOURCE`. Lint: 0 hata, 20 uyarı. AAB bundletool, APK imza ve 16 KB hizalama kontrolleri geçti.
+- Gerçek imzalı release API 35 emülatörde çalıştırıldı. Gerçek cihaz/API 26 ve API 36 çalışma zamanı henüz doğrulanmadı.
+- Canlı testte bulunan Keşif Günlüğü metin taşması düzeltildi ve EN/TR doğrulandı; son AAB hash ve doğrulama kanıtları `Publishing/Evidence/20261017/release-validation.json` dosyasında tutulur.
+- Gizlilik adresi: https://fehmicitiloglu.github.io/ripple-grove-privacy/ (HTTPS 200 doğrulandı).
+- Play Console: `fehmi@kaizokuoni.com`, uygulama kimliği `4974984155318984080`; hesap karıştırılmadan yeni oyun oluşturuldu. Production 1.0.0 (1) ve 12 değişiklik gönderildi; konsolda “Changes in review” görünüyor. Google otomatik ön kontrolleri sürüyor. 177 ülke/bölge + dünyanın geri kalanı seçildi; Google onayından sonra otomatik yayınlanacak. Henüz kamuya açık yayın doğrulanmadı. Son durum: `Publishing/Evidence/20261017/publishing-status.json`.
+
+---
+
 # Ripple Grove 2.0 — Living Rings: Release Readiness & Performance Report
 
 ## 1. Executive Summary

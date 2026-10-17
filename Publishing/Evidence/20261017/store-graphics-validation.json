@@ -1,0 +1,45 @@
+{
+  "checkedAt": "2026-10-17T10:56:19.390074+00:00",
+  "graphics": [
+    {
+      "file": "Publishing/GooglePlay/metadata/en-US/images/featureGraphic.jpg",
+      "bytes": 83455,
+      "format": "JPEG",
+      "hasAlpha": false,
+      "expectedWidth": 1024,
+      "expectedHeight": 500
+    },
+    {
+      "file": "Publishing/GooglePlay/metadata/en-US/images/icon.png",
+      "bytes": 313983,
+      "width": 512,
+      "height": 512,
+      "bitDepth": 8,
+      "colorType": 6,
+      "validIcon": true
+    },
+    {
+      "file": "Publishing/GooglePlay/metadata/tr-TR/images/featureGraphic.jpg",
+      "bytes": 83455,
+      "format": "JPEG",
+      "hasAlpha": false,
+      "expectedWidth": 1024,
+      "expectedHeight": 500
+    },
+    {
+      "file": "Publishing/GooglePlay/metadata/tr-TR/images/icon.png",
+      "bytes": 313983,
+      "width": 512,
+      "height": 512,
+      "bitDepth": 8,
+      "colorType": 6,
+      "validIcon": true
+    }
+  ],
+  "phoneScreenshots": {
+    "tr-TR": 0,
+    "en-US": 0
+  },
+  "listingValidation": "store-listing-validation.json",
+  "note": "Phone screenshots remain required even if legacy screenshot validator reports valid for zero files."
+}

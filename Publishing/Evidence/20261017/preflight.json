@@ -1,0 +1,78 @@
+{
+  "path": "/Users/alien/.gemini/antigravity/scratch/ripple-grove/android/build/outputs/bundle/release/android-release.aab",
+  "format": "aab",
+  "package": "com.ripplegrove.livingrings",
+  "version_code": 1,
+  "version_name": "1.0.0",
+  "min_sdk": 26,
+  "target_sdk": 36,
+  "target_sdk_policy": {
+    "app_type": "mobile",
+    "minimum": 36,
+    "effective_date": "2026-08-31",
+    "source": "https://developer.android.com/google/play/requirements/target-sdk"
+  },
+  "findings": [
+    {
+      "scanner": "secrets",
+      "check": "misplaced_files",
+      "severity": "warning",
+      "message": "build contains a developer-environment artifact",
+      "entry": "BUNDLE-METADATA/com.android.tools.build.gradle/app-metadata.properties",
+      "hint": "exclude it from your assets/resources source sets"
+    }
+  ],
+  "infos": 0,
+  "warnings": 1,
+  "errors": 0,
+  "scanners": [
+    {
+      "id": "manifest",
+      "findings": 0
+    },
+    {
+      "id": "permissions",
+      "findings": 0
+    },
+    {
+      "id": "native_libs",
+      "findings": 0
+    },
+    {
+      "id": "metadata",
+      "findings": 0
+    },
+    {
+      "id": "secrets",
+      "findings": 1
+    },
+    {
+      "id": "billing",
+      "findings": 0
+    },
+    {
+      "id": "privacy",
+      "findings": 0
+    },
+    {
+      "id": "policy",
+      "findings": 0
+    },
+    {
+      "id": "size",
+      "findings": 0
+    }
+  ],
+  "checks_run": [
+    "manifest",
+    "permissions",
+    "native_libs",
+    "metadata",
+    "secrets",
+    "billing",
+    "privacy",
+    "policy",
+    "size"
+  ],
+  "total_size_bytes": 6067764
+}

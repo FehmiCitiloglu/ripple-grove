@@ -5,6 +5,7 @@ import android.os.Bundle
 import android.view.WindowInsets
 import com.badlogic.gdx.backends.android.AndroidApplication
 import com.badlogic.gdx.backends.android.AndroidApplicationConfiguration
+import com.ripplegrove.monetization.DisabledAdService
 import com.ripplegrove.monetization.LocalDiagnosticsAnalytics
 import com.ripplegrove.monetization.RewardedAdCoordinator
 import com.ripplegrove.presentation.DesignTokens
@@ -14,13 +15,12 @@ import java.io.File
 
 /**
  * Android launcher Activity hosting the libGDX OpenGL game view and wiring platform services
- * (AdMob, UMP Privacy Consent, Android Haptics, Safe-Area WindowInsets, and Local Save Persistence).
+ * (Android Haptics, Safe-Area WindowInsets, and Local Save Persistence).
+ * This release contains no advertising or consent SDK and performs no network requests.
  */
 class MainActivity : AndroidApplication() {
 
     private lateinit var saveManager: SaveManager
-    private lateinit var umpConsentManager: UmpConsentManager
-    private lateinit var adMobService: AdMobAdService
     private lateinit var game: RippleGroveGame
 
     override fun onCreate(savedInstanceState: Bundle?) {
@@ -33,15 +33,10 @@ class MainActivity : AndroidApplication() {
             isEnabled = saveManager.state.settings.hapticsEnabled
         }
 
-        umpConsentManager = UmpConsentManager(this)
-        adMobService = AdMobAdService(this, umpConsentManager)
-
-        val analytics = LocalDiagnosticsAnalytics {
-            saveManager.state.settings.analyticsOptIn
-        }
+        val analytics = LocalDiagnosticsAnalytics { false }
 
         val adCoordinator = RewardedAdCoordinator(
-            adService = adMobService,
+            adService = DisabledAdService,
             saveManager = saveManager,
             analytics = analytics
         )
@@ -78,8 +73,6 @@ class MainActivity : AndroidApplication() {
             view.onApplyWindowInsets(insets)
         }
 
-        // Gather UMP privacy consent and initialize Google Mobile Ads asynchronously without blocking startup
-        adMobService.initializeAfterConsent()
     }
 
     override fun onPause() {

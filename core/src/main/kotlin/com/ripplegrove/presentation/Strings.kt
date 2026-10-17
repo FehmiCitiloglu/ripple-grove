@@ -23,6 +23,8 @@ object Localization {
         "btn_back" to "Back",
         "btn_reset" to "Reset",
         "btn_hint" to "Hint",
+        "hint_empty" to "No Hints Left",
+        "hint_earn_info" to "Earn more in Daily Island",
         "btn_next_level" to "Next Island",
         "btn_replay" to "Replay",
         "btn_map" to "Biomes",
@@ -83,6 +85,8 @@ object Localization {
         "journal_title" to "Flora & Fauna Journal",
         "journal_unlocked" to "Discovered",
         "journal_locked" to "Undiscovered — Keep exploring regions",
+        "journal_achievements" to "Achievements",
+        "journal_species" to "Species",
         "flora_pine_name" to "Emerald Dew Pine",
         "flora_pine_desc" to "Resilient evergreen conifer that turns vibrant jade as soon as spring water reaches its roots.",
         "flora_lotus_name" to "Dawn Water Lotus",
@@ -112,6 +116,7 @@ object Localization {
         "sanctuary_title" to "Sanctuary Garden",
         "sanctuary_subtitle" to "Every island you restore brings lasting life to your personal sanctuary",
         "sanctuary_arrange_btn" to "Arrange Garden Layout",
+        "sanc_unlock_requirement" to "Restore {levels} islands OR unlock for {petals} Petals",
         "sanc_spring" to "Eternal Spring Basin",
         "sanc_boulders" to "Mossy Stepping Stones",
         "sanc_pines" to "Emerald Pine Grove",
@@ -170,10 +175,13 @@ object Localization {
         "setting_control_mode" to "Ring Control Style",
         "setting_language" to "Language / Dil",
         "setting_analytics" to "Local Diagnostics",
-        "setting_privacy_btn" to "Manage Ad Privacy & Consent",
+        "setting_privacy_btn" to "Privacy Policy",
+        "privacy_policy_title" to "Privacy Policy",
+        "privacy_previous" to "Previous",
+        "privacy_next" to "Next",
         "setting_on" to "On",
         "setting_off" to "Off",
-        "privacy_summary" to "Offline-first cozy puzzle. No account required. Optional rewarded ads use Google consent."
+        "privacy_summary" to "Ad-free offline puzzle. No account, tracking, or data collection. Progress stays on this device."
     )
 
     private val tr = mapOf(
@@ -193,6 +201,8 @@ object Localization {
         "btn_back" to "Geri",
         "btn_reset" to "Sıfırla",
         "btn_hint" to "İpucu",
+        "hint_empty" to "İpucu Kalmadı",
+        "hint_earn_info" to "Günlük Ada'da yenilerini kazan",
         "btn_next_level" to "Sonraki Ada",
         "btn_replay" to "Tekrar Oyna",
         "btn_map" to "Bölgeler",
@@ -253,6 +263,8 @@ object Localization {
         "journal_title" to "Flora & Fauna Günlüğü",
         "journal_unlocked" to "Keşfedildi",
         "journal_locked" to "Keşfedilmedi — Bölgeleri tamamlamaya devam edin",
+        "journal_achievements" to "Başarımlar",
+        "journal_species" to "Türler",
         "flora_pine_name" to "Zümrüt Çiy Çamı",
         "flora_pine_desc" to "Köklerine pınar suyu ulaştığı anda canlı yeşile bürünen dayanıklı iğne yapraklı ağaç.",
         "flora_lotus_name" to "Şafak Su Nilüferi",
@@ -282,6 +294,7 @@ object Localization {
         "sanctuary_title" to "Kişisel Sığınak Bahçesi",
         "sanctuary_subtitle" to "Canlandırdığınız her ada kişisel sığınağınıza kalıcı güzellik katar",
         "sanctuary_arrange_btn" to "Bahçe Düzenini Değiştir",
+        "sanc_unlock_requirement" to "{levels} ada canlandır veya {petals} Yaprak ile aç",
         "sanc_spring" to "Ebedi Pınar Havuzu",
         "sanc_boulders" to "Yosunlu Doğal Taşlar",
         "sanc_pines" to "Zümrüt Çam Korusu",
@@ -340,10 +353,13 @@ object Localization {
         "setting_control_mode" to "Halka Kontrol Tipi",
         "setting_language" to "Dil / Language",
         "setting_analytics" to "Yerel Tanılama",
-        "setting_privacy_btn" to "Reklam Gizliliği ve İzin Seçenekleri",
+        "setting_privacy_btn" to "Gizlilik Politikası",
+        "privacy_policy_title" to "Gizlilik Politikası",
+        "privacy_previous" to "Önceki",
+        "privacy_next" to "Sonraki",
         "setting_on" to "Açık",
         "setting_off" to "Kapalı",
-        "privacy_summary" to "Çevrimdışı huzurlu bulmaca. Hesap gerekmez. İsteğe bağlı ödüllü reklamlar Google onaylıdır."
+        "privacy_summary" to "Reklamsız çevrimdışı bulmaca. Hesap, takip veya veri toplama yok. İlerlemeniz bu cihazda kalır."
     )
 
     fun get(key: String, lang: String): String {

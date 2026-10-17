@@ -1,0 +1,10 @@
+Performing Streamed Install
+Success
+
+Starting: Intent { cmp=com.ripplegrove.livingrings/com.ripplegrove.android.MainActivity }
+Status: ok
+LaunchState: COLD
+Activity: com.ripplegrove.livingrings/com.ripplegrove.android.MainActivity
+TotalTime: 900
+WaitTime: 901
+Complete
