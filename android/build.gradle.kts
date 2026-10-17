@@ -15,7 +15,7 @@ android {
     compileSdk = 36
 
     defaultConfig {
-        applicationId = "com.ripplegrove.livingrings.placeholder"
+        applicationId = "com.ripplegrove.livingrings"
         minSdk = 26
         targetSdk = 36
         versionCode = 1
@@ -41,6 +41,30 @@ android {
         buildConfig = true
     }
 
+    val signingDirCandidates = listOf(
+        rootProject.file("keystore"),
+        File(System.getProperty("user.home"), "Library/Mobile Documents/com~apple~CloudDocs/Ripple Grove/Android Signing")
+    )
+    val activeSigningDir = signingDirCandidates.firstOrNull {
+        File(it, "recovery.json").isFile && File(it, "RippleGrove-upload.keystore").isFile
+    }
+
+    signingConfigs {
+        if (activeSigningDir != null) {
+            create("upload") {
+                val recoveryText = File(activeSigningDir, "recovery.json").readText()
+                fun extractJsonString(key: String): String =
+                    Regex("\"$key\"\\s*:\\s*\"([^\"]+)\"").find(recoveryText)?.groupValues?.get(1)
+                        ?: error("Missing $key in recovery.json")
+
+                storeFile = File(activeSigningDir, extractJsonString("keystoreFile"))
+                storePassword = extractJsonString("storePassword")
+                keyAlias = extractJsonString("alias")
+                keyPassword = extractJsonString("keyPassword")
+            }
+        }
+    }
+
     buildTypes {
         getByName("debug") {
             isMinifyEnabled = false
@@ -57,9 +81,11 @@ android {
         }
         getByName("release") {
             isMinifyEnabled = false
-            // Sign with debug key if no release keystore is configured so local smoke testing & AAB inspection work out of the box;
-            // production keystore instructions are documented in README.md.
-            signingConfig = signingConfigs.getByName("debug")
+            signingConfig = if (activeSigningDir != null) {
+                signingConfigs.getByName("upload")
+            } else {
+                signingConfigs.getByName("debug")
+            }
             buildConfigField("String", "AD_ENV_MODE", "\"PRODUCTION\"")
             buildConfigField("boolean", "PRODUCTION_ADS_AUTHORIZED", prodAuthorizedProp.toString())
             buildConfigField("boolean", "INTERSTITIAL_ADS_ENABLED", "false")
