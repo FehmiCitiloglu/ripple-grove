@@ -1,0 +1,28 @@
+{
+  "source_commit": "e41366106c7e8e2648a6a7571f587b2c4c6bcc74",
+  "version_name": "1.0.2",
+  "version_code": 3,
+  "package": "com.ripplegrove.livingrings",
+  "tests": {
+    "tests": 42,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "artifacts": {
+    "android/build/outputs/bundle/release/android-release.aab": {
+      "size_bytes": 7550840,
+      "sha256": "bc87d2186cccd852674b2e1f867c5d9b0021dba709e47c2f7ca4425c722a4f7f"
+    },
+    "android/build/outputs/apk/release/android-release.apk": {
+      "size_bytes": 8162615,
+      "sha256": "ec34353d930020364a543a52de6f71fba9341182030d33e018306742d707d906"
+    }
+  },
+  "signing_certificate_sha256": "cc128dbc5e3b93015ea331a4295f27533f9945b6cf5580aecf7ed056f173903e",
+  "release_lint": {
+    "errors": 0,
+    "warnings": 21
+  },
+  "bundled_audio_matches_workspace": true
+}

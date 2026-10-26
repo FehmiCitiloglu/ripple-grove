@@ -1,0 +1,23 @@
+{
+  "checked_at": "2026-10-26T22:44:04+03:00",
+  "package": "com.ripplegrove.livingrings",
+  "version_name": "1.0.2",
+  "version_code": 3,
+  "release_name": "1.0.2 (3) — Clearer plant targets",
+  "track": "production",
+  "rollout_percent": 100,
+  "source_commit": "e41366106c7e8e2648a6a7571f587b2c4c6bcc74",
+  "console_url": "https://play.google.com/console/u/0/developers/7538126037693507706/app/4974984155318984080/publishing",
+  "console_section": "Changes in review",
+  "review_stage": "Running quick checks for commonly found issues",
+  "automatic_review_submission_after_successful_checks": true,
+  "managed_publishing": false,
+  "previous_1_0_1_review_restarted": true,
+  "public_availability_verified": false,
+  "console_validation_errors": 0,
+  "console_validation_warnings": [
+    "No deobfuscation file (R8/minification disabled)",
+    "No native debug symbols for packaged libGDX native libraries"
+  ],
+  "screenshot": "play-1.0.2-review-status.jpg"
+}
