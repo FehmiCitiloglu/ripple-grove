@@ -1,0 +1,560 @@
+{
+  "date": "2026-10-24",
+  "package": "com.ripplegrove.livingrings",
+  "aab_sha256": "4d66001a1860aaf4c2e85828bf08c546eb7dd1f3dc042641c5b4da8ea895f0e0",
+  "named_license_notice_files": [],
+  "assets": [
+    {
+      "path": "audio/channel_connect.wav",
+      "sha256": "7a24dc5e043652f3e8c4d06425999b9faf362a61cb7915ebeab8cbd0a691409e",
+      "matches_source": true
+    },
+    {
+      "path": "audio/forest_ambience.wav",
+      "sha256": "f855def1227475d3e8660abdbd5fc20bdb2e1c15c5920a02da657ade5a36649b",
+      "matches_source": true
+    },
+    {
+      "path": "audio/petal_reward.wav",
+      "sha256": "eaca20a34bb3da06910b9b6eb309c88b1de8b63e288c696c5b0f41781c61b713",
+      "matches_source": true
+    },
+    {
+      "path": "audio/plant_bloom.wav",
+      "sha256": "0bd2cfedec9c6848b33e016fa4406f95fe6075913ff45fc09abf2a36b4a57568",
+      "matches_source": true
+    },
+    {
+      "path": "audio/ring_click.wav",
+      "sha256": "970b46c9a6fef3b7688023569e3bd407e52eaf130aa6661d19e6bd0779d7da3f",
+      "matches_source": true
+    },
+    {
+      "path": "audio/ui_tap.wav",
+      "sha256": "9b9188b2eea3696cf72b7e690a12e78cf5ed3e193d20b5a7cfa270a15d95e6e5",
+      "matches_source": true
+    },
+    {
+      "path": "audio/victory_chime.wav",
+      "sha256": "a3d0709c3a18d67dd99cf321a583a43a3fc82077dcb45d110c6c07f40195db3a",
+      "matches_source": true
+    },
+    {
+      "path": "audio/water_flow.wav",
+      "sha256": "b7cfc6862984aa82bf952ca46e93def9fed58ba4ade2d212ec931b241dfa9238",
+      "matches_source": true
+    },
+    {
+      "path": "fonts/ripple_body.fnt",
+      "sha256": "744ec9052b524eaf1ae941baede4ea80bd39b62fcc6a84276f52469e0b742ce4",
+      "matches_source": true
+    },
+    {
+      "path": "fonts/ripple_body.png",
+      "sha256": "259c13baa8f12be57dcf31e9b397cbbf8b8ed2a699cddfd42345919553504dd5",
+      "matches_source": true
+    },
+    {
+      "path": "fonts/ripple_display.fnt",
+      "sha256": "712ca7be8a51671bb13902ed4dbb5490da8469253adeda93fe3255a7bc0be511",
+      "matches_source": true
+    },
+    {
+      "path": "fonts/ripple_display.png",
+      "sha256": "c28bd9921fb73c6890bc68fcaebde98bf756de99e4ea7633ed0409d6dc19311e",
+      "matches_source": true
+    },
+    {
+      "path": "fonts/ripple_font.fnt",
+      "sha256": "8afc005fd2412900e2abcac53ddaf063366f14c6cd755c25c242f3f5316c704f",
+      "matches_source": true
+    },
+    {
+      "path": "fonts/ripple_font.png",
+      "sha256": "9425a7a23e05575fe16eea5cd75194e9f2cbc856ffd71db8e6b965b42bc47d3d",
+      "matches_source": true
+    },
+    {
+      "path": "privacy/privacy-policy-en.txt",
+      "sha256": "b21f8ede766a45bcb540a2e63b43506aea9ee3baa14bf64ffc98dc4f5d06439e",
+      "matches_source": true
+    },
+    {
+      "path": "privacy/privacy-policy-tr.txt",
+      "sha256": "8ccadef18177b5ca6877264029f2b986b7c33b46296ebc5514e9fb0db044fcaa",
+      "matches_source": true
+    },
+    {
+      "path": "sprites/cloud_puff.png",
+      "sha256": "9f4d826434c1884a43f91b3d633e5ae749e32b43e07b26efee3679e45f3b7357",
+      "matches_source": true
+    },
+    {
+      "path": "sprites/creature_butterfly.png",
+      "sha256": "d5eda3287106f856e39e75cba5f2fcd31b71087c6f15c1e66a240d790aacb5d4",
+      "matches_source": true
+    },
+    {
+      "path": "sprites/crystal_spire_bloom.png",
+      "sha256": "faf2ee1fb9f9dbe1b3b9e731a4e85aefd9bfafefae5b5fd8f6fed94034fd24c0",
+      "matches_source": true
+    },
+    {
+      "path": "sprites/crystal_spire_dormant.png",
+      "sha256": "e26060964267716122bab0dc260f4a4fa550d0d038f8fa74e2737dfdd55d3593",
+      "matches_source": true
+    },
+    {
+      "path": "sprites/decorative_rock.png",
+      "sha256": "43f6d66053361528e75a108c50e1a6e87994fc7b3ad42a8fbf5f0b71773b490a",
+      "matches_source": true
+    },
+    {
+      "path": "sprites/flower_bush.png",
+      "sha256": "bbf96bb07c29db8e285fc4a0b0106d78a38f0cc9ed43355404b69444cf417d81",
+      "matches_source": true
+    },
+    {
+      "path": "sprites/flower_lotus_bloom.png",
+      "sha256": "6b6e5037e05cbdd6a0440b03e89eb62fb4b97ef0f55cbc33499a48628568263d",
+      "matches_source": true
+    },
+    {
+      "path": "sprites/flower_lotus_dormant.png",
+      "sha256": "826283e3498099e03fd4aedf7545cd4dc28f7ee677297a0216fbbfbc6d8bc0ef",
+      "matches_source": true
+    },
+    {
+      "path": "sprites/grass_tuft.png",
+      "sha256": "f1761a24105ee3abdb139803c60c99e68c72f79bfb357fa4b7459e4b9d15e441",
+      "matches_source": true
+    },
+    {
+      "path": "sprites/hand_cursor.png",
+      "sha256": "3cf0e16dd5442a0d434cd06280ec0a7dd6f631b8c6d60b4f13e5d318b501c78d",
+      "matches_source": true
+    },
+    {
+      "path": "sprites/icon_hint.png",
+      "sha256": "4a6b7302f09c40644df2bdb207cb709a0991423db5ef8de8d2c979f1d2c568a2",
+      "matches_source": true
+    },
+    {
+      "path": "sprites/icon_petal.png",
+      "sha256": "1ea707e2153e5c0742e2a6f678d17e9123cf6710faed5fdb811f59cac0ee0c23",
+      "matches_source": true
+    },
+    {
+      "path": "sprites/icon_star_empty.png",
+      "sha256": "4f6ec77464e2470afe10ba1d57164c22f7705e56eda4cddf550c26581b2a0c78",
+      "matches_source": true
+    },
+    {
+      "path": "sprites/icon_star_filled.png",
+      "sha256": "3ed598edd65d57a8a1294700656de6e3a5201ef072d2ff08a56d1f5d95b16bd9",
+      "matches_source": true
+    },
+    {
+      "path": "sprites/island_base_diorama.png",
+      "sha256": "f96ccf7cf3c888b223eddca9c594fd817ad571631b0d7ed4f688a496a8f9dc80",
+      "matches_source": true
+    },
+    {
+      "path": "sprites/mushroom_cluster_bloom.png",
+      "sha256": "030cce49e0ad0c7a2a23ab79db81faac9dd266347d6e8f4ed673c2c10e52a358",
+      "matches_source": true
+    },
+    {
+      "path": "sprites/mushroom_cluster_dormant.png",
+      "sha256": "44eab5b6ad05372d27f018a5be6ce98d88deebde64c490d0b0acef04e81e5b40",
+      "matches_source": true
+    },
+    {
+      "path": "sprites/spring_fountain.png",
+      "sha256": "c04785519e02d49a3c39e2a4a1d1955638d7df43ed37f5139f64ab79a3191f51",
+      "matches_source": true
+    },
+    {
+      "path": "sprites/tree_pine_bloom.png",
+      "sha256": "2381185a20fefc46a2f820c274b6eae46e694058af89f9c5233628d8615b55ff",
+      "matches_source": true
+    },
+    {
+      "path": "sprites/tree_pine_dormant.png",
+      "sha256": "3afc56a1f0b2b8e5de6d578cf88303405284ed7872f8fac1e9447c502d90fdda",
+      "matches_source": true
+    },
+    {
+      "path": "sprites/tree_sakura_bloom.png",
+      "sha256": "4eb2fa5e1bba732a3a1362163230b4c94dbebf74964f9cbb17f1557adc5f81ac",
+      "matches_source": true
+    },
+    {
+      "path": "sprites/tree_sakura_dormant.png",
+      "sha256": "b45dddbe7f525b90ef4b23f7914bb5ee2849c5a1e98fab722fc4a81fec6a33f2",
+      "matches_source": true
+    }
+  ],
+  "dependency_metadata": [
+    {
+      "coordinate": "org.jetbrains.kotlin:kotlin-stdlib:2.2.21",
+      "pom_found": true,
+      "declared_licenses": [
+        {
+          "name": "Apache-2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ]
+    },
+    {
+      "coordinate": "org.jetbrains:annotations:23.0.0",
+      "pom_found": false,
+      "declared_licenses": []
+    },
+    {
+      "coordinate": "org.jetbrains.kotlin:kotlin-stdlib-common:2.2.21",
+      "pom_found": true,
+      "declared_licenses": [
+        {
+          "name": "Apache-2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ]
+    },
+    {
+      "coordinate": "com.badlogicgames.gdx:gdx:1.14.2",
+      "pom_found": true,
+      "declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ]
+    },
+    {
+      "coordinate": "com.badlogicgames.gdx:gdx-jnigen-loader:2.5.2",
+      "pom_found": true,
+      "declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ]
+    },
+    {
+      "coordinate": "org.jetbrains.kotlinx:kotlinx-serialization-json:1.6.3",
+      "pom_found": true,
+      "declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ]
+    },
+    {
+      "coordinate": "org.jetbrains.kotlinx:kotlinx-serialization-json-jvm:1.6.3",
+      "pom_found": true,
+      "declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ]
+    },
+    {
+      "coordinate": "org.jetbrains.kotlinx:kotlinx-serialization-bom:1.6.3",
+      "pom_found": true,
+      "declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ]
+    },
+    {
+      "coordinate": "org.jetbrains.kotlinx:kotlinx-serialization-core:1.6.3",
+      "pom_found": true,
+      "declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ]
+    },
+    {
+      "coordinate": "org.jetbrains.kotlinx:kotlinx-serialization-core-jvm:1.6.3",
+      "pom_found": true,
+      "declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ]
+    },
+    {
+      "coordinate": "com.badlogicgames.gdx:gdx-backend-android:1.14.2",
+      "pom_found": true,
+      "declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ]
+    },
+    {
+      "coordinate": "androidx.core:core:1.17.0",
+      "pom_found": false,
+      "declared_licenses": []
+    },
+    {
+      "coordinate": "androidx.annotation:annotation:1.8.1",
+      "pom_found": false,
+      "declared_licenses": []
+    },
+    {
+      "coordinate": "androidx.annotation:annotation-jvm:1.8.1",
+      "pom_found": false,
+      "declared_licenses": []
+    },
+    {
+      "coordinate": "androidx.annotation:annotation-experimental:1.4.1",
+      "pom_found": false,
+      "declared_licenses": []
+    },
+    {
+      "coordinate": "androidx.collection:collection:1.4.2",
+      "pom_found": false,
+      "declared_licenses": []
+    },
+    {
+      "coordinate": "androidx.collection:collection-jvm:1.4.2",
+      "pom_found": false,
+      "declared_licenses": []
+    },
+    {
+      "coordinate": "androidx.concurrent:concurrent-futures:1.1.0",
+      "pom_found": false,
+      "declared_licenses": []
+    },
+    {
+      "coordinate": "com.google.guava:listenablefuture:1.0",
+      "pom_found": false,
+      "declared_licenses": []
+    },
+    {
+      "coordinate": "androidx.core:core-viewtree:1.0.0",
+      "pom_found": false,
+      "declared_licenses": []
+    },
+    {
+      "coordinate": "androidx.interpolator:interpolator:1.0.0",
+      "pom_found": false,
+      "declared_licenses": []
+    },
+    {
+      "coordinate": "androidx.lifecycle:lifecycle-common:2.6.2",
+      "pom_found": false,
+      "declared_licenses": []
+    },
+    {
+      "coordinate": "org.jetbrains.kotlinx:kotlinx-coroutines-android:1.8.1",
+      "pom_found": false,
+      "declared_licenses": []
+    },
+    {
+      "coordinate": "org.jetbrains.kotlinx:kotlinx-coroutines-core:1.8.1",
+      "pom_found": false,
+      "declared_licenses": []
+    },
+    {
+      "coordinate": "org.jetbrains.kotlinx:kotlinx-coroutines-core-jvm:1.8.1",
+      "pom_found": false,
+      "declared_licenses": []
+    },
+    {
+      "coordinate": "org.jetbrains.kotlinx:kotlinx-coroutines-bom:1.8.1",
+      "pom_found": false,
+      "declared_licenses": []
+    },
+    {
+      "coordinate": "androidx.lifecycle:lifecycle-livedata-core:2.6.2",
+      "pom_found": false,
+      "declared_licenses": []
+    },
+    {
+      "coordinate": "androidx.arch.core:core-common:2.2.0",
+      "pom_found": false,
+      "declared_licenses": []
+    },
+    {
+      "coordinate": "androidx.arch.core:core-runtime:2.2.0",
+      "pom_found": false,
+      "declared_licenses": []
+    },
+    {
+      "coordinate": "androidx.lifecycle:lifecycle-livedata:2.6.2",
+      "pom_found": false,
+      "declared_licenses": []
+    },
+    {
+      "coordinate": "androidx.lifecycle:lifecycle-process:2.6.2",
+      "pom_found": false,
+      "declared_licenses": []
+    },
+    {
+      "coordinate": "androidx.lifecycle:lifecycle-runtime:2.6.2",
+      "pom_found": false,
+      "declared_licenses": []
+    },
+    {
+      "coordinate": "androidx.profileinstaller:profileinstaller:1.3.1",
+      "pom_found": false,
+      "declared_licenses": []
+    },
+    {
+      "coordinate": "androidx.startup:startup-runtime:1.1.1",
+      "pom_found": false,
+      "declared_licenses": []
+    },
+    {
+      "coordinate": "androidx.tracing:tracing:1.2.0",
+      "pom_found": false,
+      "declared_licenses": []
+    },
+    {
+      "coordinate": "androidx.lifecycle:lifecycle-viewmodel:2.6.2",
+      "pom_found": false,
+      "declared_licenses": []
+    },
+    {
+      "coordinate": "androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.2",
+      "pom_found": false,
+      "declared_licenses": []
+    },
+    {
+      "coordinate": "androidx.core:core-ktx:1.17.0",
+      "pom_found": false,
+      "declared_licenses": []
+    },
+    {
+      "coordinate": "androidx.savedstate:savedstate:1.2.1",
+      "pom_found": false,
+      "declared_licenses": []
+    },
+    {
+      "coordinate": "androidx.versionedparcelable:versionedparcelable:1.1.1",
+      "pom_found": false,
+      "declared_licenses": []
+    },
+    {
+      "coordinate": "org.jspecify:jspecify:1.0.0",
+      "pom_found": false,
+      "declared_licenses": []
+    },
+    {
+      "coordinate": "androidx.appcompat:appcompat:1.7.1",
+      "pom_found": false,
+      "declared_licenses": []
+    },
+    {
+      "coordinate": "androidx.activity:activity:1.8.0",
+      "pom_found": false,
+      "declared_licenses": []
+    },
+    {
+      "coordinate": "androidx.appcompat:appcompat-resources:1.7.1",
+      "pom_found": false,
+      "declared_licenses": []
+    },
+    {
+      "coordinate": "androidx.vectordrawable:vectordrawable:1.1.0",
+      "pom_found": false,
+      "declared_licenses": []
+    },
+    {
+      "coordinate": "androidx.vectordrawable:vectordrawable-animated:1.1.0",
+      "pom_found": false,
+      "declared_licenses": []
+    },
+    {
+      "coordinate": "androidx.cursoradapter:cursoradapter:1.0.0",
+      "pom_found": false,
+      "declared_licenses": []
+    },
+    {
+      "coordinate": "androidx.drawerlayout:drawerlayout:1.0.0",
+      "pom_found": false,
+      "declared_licenses": []
+    },
+    {
+      "coordinate": "androidx.customview:customview:1.0.0",
+      "pom_found": false,
+      "declared_licenses": []
+    },
+    {
+      "coordinate": "androidx.emoji2:emoji2:1.3.0",
+      "pom_found": false,
+      "declared_licenses": []
+    },
+    {
+      "coordinate": "androidx.emoji2:emoji2-views-helper:1.3.0",
+      "pom_found": false,
+      "declared_licenses": []
+    },
+    {
+      "coordinate": "androidx.fragment:fragment:1.5.4",
+      "pom_found": false,
+      "declared_licenses": []
+    },
+    {
+      "coordinate": "androidx.loader:loader:1.0.0",
+      "pom_found": false,
+      "declared_licenses": []
+    },
+    {
+      "coordinate": "androidx.viewpager:viewpager:1.0.0",
+      "pom_found": false,
+      "declared_licenses": []
+    },
+    {
+      "coordinate": "androidx.resourceinspection:resourceinspection-annotation:1.0.1",
+      "pom_found": false,
+      "declared_licenses": []
+    }
+  ],
+  "dependency_metadata_scope": "Existing release sdkDependencies metadata; 55 coordinates include metadata/platform artifacts, not 55 independent shipped SDKs. Native gdx-platform classifiers require separate review.",
+  "audio_regeneration": [
+    {
+      "file": "channel_connect.wav",
+      "regenerated_matches_source": true
+    },
+    {
+      "file": "forest_ambience.wav",
+      "regenerated_matches_source": true
+    },
+    {
+      "file": "petal_reward.wav",
+      "regenerated_matches_source": true
+    },
+    {
+      "file": "plant_bloom.wav",
+      "regenerated_matches_source": true
+    },
+    {
+      "file": "ring_click.wav",
+      "regenerated_matches_source": true
+    },
+    {
+      "file": "ui_tap.wav",
+      "regenerated_matches_source": true
+    },
+    {
+      "file": "victory_chime.wav",
+      "regenerated_matches_source": true
+    },
+    {
+      "file": "water_flow.wav",
+      "regenerated_matches_source": true
+    }
+  ]
+}

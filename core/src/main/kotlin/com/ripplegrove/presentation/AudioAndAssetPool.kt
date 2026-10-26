@@ -1,6 +1,8 @@
 package com.ripplegrove.presentation
 
 import com.badlogic.gdx.Gdx
+import com.badlogic.gdx.Audio
+import com.badlogic.gdx.Files
 import com.badlogic.gdx.audio.Music
 import com.badlogic.gdx.audio.Sound
 import com.badlogic.gdx.graphics.Pixmap
@@ -167,9 +169,9 @@ class PerformanceMonitor {
 
 /**
  * Manages loaded Blender 3D textures, procedural anti-aliased NinePatch UI/circle textures,
- * and synthesized WAV audio with pitch variation and lifecycle safety.
+ * and locally bundled sound effects, nature recordings, and ambient music.
  */
-class AudioAndAssetPool : Disposable {
+class AudioAndAssetPool(private val nanoTime: () -> Long = System::nanoTime) : Disposable {
 
     private val textures = HashMap<String, Texture>()
     private val generatedTextures = ArrayList<Texture>()
@@ -191,8 +193,20 @@ class AudioAndAssetPool : Disposable {
     private var plantBloomSound: Sound? = null
     private var petalRewardSound: Sound? = null
     private var victoryChimeSound: Sound? = null
-    private var forestAmbienceMusic: Music? = null
-    private var waterFlowMusic: Music? = null
+    private class MusicLayer(val path: String, val gain: Float) {
+        var music: Music? = null
+        var volume = 0f
+        var targetVolume = 0f
+        var fadeStartVolume = 0f
+        var fadeElapsed = 0f
+    }
+
+    private val forestAmbience = MusicLayer("audio/forest_ambience.ogg", 0.35f)
+    private val groveMusic = MusicLayer("audio/grove_music.ogg", 0.25f)
+    private val waterFlow = MusicLayer("audio/water_flow.ogg", 0.22f)
+    private val musicLayers = arrayOf(forestAmbience, groveMusic, waterFlow)
+    private var audioPaused = false
+    private var lastNatureFeedbackNanos: Long? = null
 
     fun loadAll() {
         val spritePaths = listOf(
@@ -232,25 +246,18 @@ class AudioAndAssetPool : Disposable {
 
         buildProceduralUiAndGlowTextures()
 
-        try {
-            ringClickSound = loadSoundSafe("audio/ring_click.wav")
-            uiTapSound = loadSoundSafe("audio/ui_tap.wav")
-            channelConnectSound = loadSoundSafe("audio/channel_connect.wav")
-            plantBloomSound = loadSoundSafe("audio/plant_bloom.wav")
-            petalRewardSound = loadSoundSafe("audio/petal_reward.wav")
-            victoryChimeSound = loadSoundSafe("audio/victory_chime.wav")
+        loadAudio()
+    }
 
-            if (Gdx.files.internal("audio/forest_ambience.wav").exists()) {
-                forestAmbienceMusic = Gdx.audio.newMusic(Gdx.files.internal("audio/forest_ambience.wav")).apply {
-                    isLooping = true
-                }
-            }
-            if (Gdx.files.internal("audio/water_flow.wav").exists()) {
-                waterFlowMusic = Gdx.audio.newMusic(Gdx.files.internal("audio/water_flow.wav")).apply {
-                    isLooping = true
-                }
-            }
-        } catch (_: Exception) {
+    internal fun loadAudio(audio: Audio = Gdx.audio, files: Files = Gdx.files) {
+        ringClickSound = loadSoundSafe(audio, files, "audio/ring_click.wav")
+        uiTapSound = loadSoundSafe(audio, files, "audio/ui_tap.wav")
+        channelConnectSound = loadSoundSafe(audio, files, "audio/channel_connect.wav")
+        plantBloomSound = loadSoundSafe(audio, files, "audio/plant_bloom.wav")
+        petalRewardSound = loadSoundSafe(audio, files, "audio/petal_reward.wav")
+        victoryChimeSound = loadSoundSafe(audio, files, "audio/victory_chime.wav")
+        for (layer in musicLayers) {
+            layer.music = loadMusicSafe(audio, files, layer.path)
         }
     }
 
@@ -356,80 +363,165 @@ class AudioAndAssetPool : Disposable {
         return outside + inside - r
     }
 
-    private fun loadSoundSafe(path: String): Sound? {
-        return if (Gdx.files.internal(path).exists()) {
-            Gdx.audio.newSound(Gdx.files.internal(path))
-        } else null
+    private fun loadSoundSafe(audio: Audio, files: Files, path: String): Sound? = try {
+        val file = files.internal(path)
+        check(file.exists()) { "Audio asset missing" }
+        audio.newSound(file)
+    } catch (error: Exception) {
+        Gdx.app?.error("RippleAudio", "Unable to load $path", error)
+        null
+    }
+
+    private fun loadMusicSafe(audio: Audio, files: Files, path: String): Music? {
+        var music: Music? = null
+        return try {
+            val file = files.internal(path)
+            check(file.exists()) { "Audio asset missing" }
+            music = audio.newMusic(file)
+            music.volume = 0f
+            music.isLooping = true
+            music
+        } catch (error: Exception) {
+            runCatching { music?.dispose() }
+            Gdx.app?.error("RippleAudio", "Unable to load $path", error)
+            null
+        }
     }
 
     fun getTexture(path: String): Texture? = textures[path]
 
     fun syncAmbience(settings: UserSettings, inActiveGameplay: Boolean) {
-        try {
-            if (settings.musicEnabled && settings.musicVolume > 0.01f) {
-                forestAmbienceMusic?.volume = settings.musicVolume * 0.45f
-                if (forestAmbienceMusic?.isPlaying == false) {
-                    forestAmbienceMusic?.play()
-                }
-            } else {
-                forestAmbienceMusic?.pause()
-            }
+        audioPaused = false
+        val musicEnabled = settings.musicEnabled && settings.musicVolume > 0.01f
+        val soundEnabled = settings.soundEnabled && settings.soundVolume > 0.01f
+        syncLayer(forestAmbience, if (musicEnabled) settings.musicVolume else 0f, !musicEnabled)
+        syncLayer(groveMusic, if (musicEnabled) settings.musicVolume else 0f, !musicEnabled)
+        syncLayer(waterFlow, if (soundEnabled && inActiveGameplay) settings.soundVolume else 0f, !soundEnabled)
+        if (!soundEnabled) stopSoundEffects()
+    }
 
-            if (settings.soundEnabled && settings.soundVolume > 0.01f && inActiveGameplay) {
-                waterFlowMusic?.volume = settings.soundVolume * 0.22f
-                if (waterFlowMusic?.isPlaying == false) {
-                    waterFlowMusic?.play()
-                }
-            } else {
-                waterFlowMusic?.pause()
+    private fun syncLayer(layer: MusicLayer, volume: Float, immediately: Boolean) {
+        val music = layer.music ?: return
+        try {
+            if (immediately) {
+                pauseLayer(layer)
+                return
             }
-        } catch (_: Exception) {
+            val target = volume.coerceIn(0f, 1f) * layer.gain
+            if (target == 0f && layer.volume == 0f) {
+                pauseLayer(layer)
+                return
+            }
+            if (target > 0f && !music.isPlaying) {
+                layer.volume = 0f
+                music.volume = 0f
+                music.play()
+            }
+            if (layer.targetVolume != target || (layer.volume == 0f && target > 0f)) {
+                layer.fadeStartVolume = layer.volume
+                layer.fadeElapsed = 0f
+                layer.targetVolume = target
+            }
+        } catch (error: Exception) {
+            Gdx.app?.error("RippleAudio", "Unable to synchronize ${layer.path}", error)
+        }
+    }
+
+    /** Smooth one-second transitions; explicit mute and application pause remain immediate. */
+    fun updateAudio(dt: Float) {
+        if (audioPaused || !dt.isFinite() || dt <= 0f) return
+        for (layer in musicLayers) {
+            val music = layer.music ?: continue
+            if (layer.volume == layer.targetVolume) continue
+            try {
+                layer.fadeElapsed = (layer.fadeElapsed + dt).coerceAtMost(1f)
+                layer.volume = if (layer.fadeElapsed == 1f) layer.targetVolume else
+                    layer.fadeStartVolume + (layer.targetVolume - layer.fadeStartVolume) * layer.fadeElapsed
+                music.volume = layer.volume
+                if (layer.volume == 0f && layer.targetVolume == 0f) music.pause()
+            } catch (error: Exception) {
+                Gdx.app?.error("RippleAudio", "Unable to fade ${layer.path}", error)
+            }
         }
     }
 
     fun pauseAllAudio() {
+        audioPaused = true
+        for (layer in musicLayers) pauseLayer(layer)
+        stopSoundEffects()
+        lastNatureFeedbackNanos = null
+    }
+
+    private fun pauseLayer(layer: MusicLayer) {
+        layer.volume = 0f
+        layer.targetVolume = 0f
+        layer.fadeStartVolume = 0f
+        layer.fadeElapsed = 0f
         try {
-            forestAmbienceMusic?.pause()
-            waterFlowMusic?.pause()
-        } catch (_: Exception) {
+            layer.music?.volume = 0f
+            layer.music?.pause()
+        } catch (error: Exception) {
+            Gdx.app?.error("RippleAudio", "Unable to pause ${layer.path}", error)
         }
     }
 
+    private fun stopSoundEffects() {
+        runCatching { ringClickSound?.stop() }
+        runCatching { uiTapSound?.stop() }
+        runCatching { channelConnectSound?.stop() }
+        runCatching { plantBloomSound?.stop() }
+        runCatching { petalRewardSound?.stop() }
+        runCatching { victoryChimeSound?.stop() }
+    }
+
+    private fun canPlaySound(settings: UserSettings): Boolean =
+        !audioPaused && settings.soundEnabled && settings.soundVolume > 0.01f
+
+    private fun allowNatureFeedback(): Boolean {
+        val now = nanoTime()
+        val last = lastNatureFeedbackNanos
+        if (last != null && now - last < 180_000_000L) return false
+        lastNatureFeedbackNanos = now
+        // Multiple plant/channel events during a drag should not accumulate long musical tails.
+        channelConnectSound?.stop()
+        plantBloomSound?.stop()
+        return true
+    }
+
     fun playRingClick(settings: UserSettings) {
-        if (!settings.soundEnabled) return
-        val pitch = 0.94f + Random.nextFloat() * 0.12f
-        ringClickSound?.play(settings.soundVolume * 0.65f, pitch, 0f)
+        if (!canPlaySound(settings)) return
+        val pitch = 0.98f + Random.nextFloat() * 0.04f
+        ringClickSound?.play(settings.soundVolume.coerceIn(0f, 1f) * 0.48f, pitch, 0f)
     }
 
     fun playUiTap(settings: UserSettings) {
-        if (!settings.soundEnabled) return
-        val pitch = 0.98f + Random.nextFloat() * 0.06f
-        uiTapSound?.play(settings.soundVolume * 0.68f, pitch, 0f)
+        if (!canPlaySound(settings)) return
+        val pitch = 0.99f + Random.nextFloat() * 0.02f
+        uiTapSound?.play(settings.soundVolume.coerceIn(0f, 1f) * 0.42f, pitch, 0f)
     }
 
     fun playChannelConnect(settings: UserSettings) {
-        if (!settings.soundEnabled) return
-        val pitch = 0.97f + Random.nextFloat() * 0.08f
-        channelConnectSound?.play(settings.soundVolume * 0.8f, pitch, 0f)
+        if (!canPlaySound(settings) || channelConnectSound == null || !allowNatureFeedback()) return
+        channelConnectSound?.play(settings.soundVolume.coerceIn(0f, 1f) * 0.55f, 1f, 0f)
     }
 
     fun playPlantBloom(settings: UserSettings) {
-        if (!settings.soundEnabled) return
-        val pitch = 0.98f + Random.nextFloat() * 0.07f
-        plantBloomSound?.play(settings.soundVolume * 0.85f, pitch, 0f)
+        if (!canPlaySound(settings) || plantBloomSound == null || !allowNatureFeedback()) return
+        plantBloomSound?.play(settings.soundVolume.coerceIn(0f, 1f) * 0.58f, 1f, 0f)
     }
 
     fun playPetalReward(settings: UserSettings) {
-        if (!settings.soundEnabled) return
-        petalRewardSound?.play(settings.soundVolume * 0.9f, 1.0f, 0f)
+        if (!canPlaySound(settings)) return
+        petalRewardSound?.play(settings.soundVolume.coerceIn(0f, 1f) * 0.60f, 1.0f, 0f)
     }
 
     fun playVictoryChime(settings: UserSettings) {
-        if (!settings.soundEnabled) return
-        victoryChimeSound?.play(settings.soundVolume * 0.95f, 1.0f, 0f)
+        if (!canPlaySound(settings)) return
+        victoryChimeSound?.play(settings.soundVolume.coerceIn(0f, 1f) * 0.65f, 1.0f, 0f)
     }
 
     override fun dispose() {
+        pauseAllAudio()
         textures.values.forEach { runCatching { it.dispose() } }
         textures.clear()
         generatedTextures.forEach { runCatching { it.dispose() } }
@@ -440,7 +532,6 @@ class AudioAndAssetPool : Disposable {
         runCatching { plantBloomSound?.dispose() }
         runCatching { petalRewardSound?.dispose() }
         runCatching { victoryChimeSound?.dispose() }
-        runCatching { forestAmbienceMusic?.dispose() }
-        runCatching { waterFlowMusic?.dispose() }
+        musicLayers.forEach { layer -> runCatching { layer.music?.dispose() } }
     }
 }

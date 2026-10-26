@@ -1,0 +1,19 @@
+Ripple Grove includes the following third-party software. These entries list
+components whose license declarations were verified in the available Maven
+metadata; this list is not a complete inventory of every transitive component.
+
+libGDX 1.14.2 and gdx-jnigen-loader 2.5.2
+https://github.com/libgdx/libgdx
+Apache License, Version 2.0; see Apache-2.0.txt.
+
+Kotlin standard library 2.2.21
+https://kotlinlang.org/
+Apache License, Version 2.0; see Apache-2.0.txt.
+
+kotlinx.serialization 1.6.3
+https://github.com/Kotlin/kotlinx.serialization
+Apache License, Version 2.0; see Apache-2.0.txt.
+
+AndroidX Core 1.17.0, Core KTX 1.17.0 and Core ViewTree 1.0.0
+https://developer.android.com/jetpack/androidx
+Apache License, Version 2.0; see Apache-2.0.txt.

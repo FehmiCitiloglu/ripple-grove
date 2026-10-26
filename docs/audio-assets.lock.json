@@ -1,0 +1,212 @@
+{
+  "version": 1,
+  "verified_date": "2026-10-26",
+  "license": "CC0-1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "sources": {
+    "interface.zip": {
+      "title": "Interface Sounds",
+      "author": "Kenney",
+      "page": "https://kenney.nl/assets/interface-sounds",
+      "download": "https://kenney.nl/media/pages/assets/interface-sounds/fa43c1dd4d-1677589452/kenney_interface-sounds.zip",
+      "sha256": "f2193d072726d6758a5f7871b2dcc54dcce0d5c35c6f0a62f92549b327c81232"
+    },
+    "jingles.zip": {
+      "title": "Music Jingles",
+      "author": "Kenney",
+      "page": "https://kenney.nl/assets/music-jingles",
+      "download": "https://kenney.nl/media/pages/assets/music-jingles/f37e530b9e-1677590399/kenney_music-jingles.zip",
+      "sha256": "b729ba57959bd58793d2c5cafa348aaf2655d354f3da35ec4729e03ec77197b8"
+    },
+    "water.zip": {
+      "title": "40 CC0 water / splash / slime SFX",
+      "author": "rubberduck",
+      "page": "https://opengameart.org/content/40-cc0-water-splash-slime-sfx",
+      "download": "https://opengameart.org/sites/default/files/water-splash-slime-sfx.zip",
+      "sha256": "7cd39abb49d4362a37ba18dc0e454c7dc1d08029d4e5b683149046bc237b2eba"
+    },
+    "birds.ogg": {
+      "title": "Ambient Bird Sounds",
+      "author": "isaiah658",
+      "page": "https://opengameart.org/content/ambient-bird-sounds",
+      "download": "https://opengameart.org/sites/default/files/birds-isaiah658_0.ogg",
+      "sha256": "359e4e3f9da9d75aac64cede511c7e3ef8b461f9d9f8c230f8f80e44c4b3e35f"
+    },
+    "river.wav": {
+      "title": "Park ambiences (river)",
+      "author": "Thimras",
+      "page": "https://opengameart.org/content/park-ambiences",
+      "download": "https://opengameart.org/sites/default/files/park_ambience_river.wav",
+      "sha256": "da0c0c9b1249a83a1611cc116d5737b0864a8db9f45f1ae8dcc079d0f7c0bbbf"
+    },
+    "heavenly.flac": {
+      "title": "Heavenly Loop",
+      "author": "isaiah658",
+      "page": "https://opengameart.org/content/heavenly-loop",
+      "download": "https://opengameart.org/sites/default/files/Heavenly%20Loop.flac",
+      "sha256": "1324464c995635ce1a7833c5b3f33eba7356b60e17e802ebbf286bd1abe0a5a4"
+    }
+  },
+  "assets": {
+    "ring_click.wav": {
+      "recipe": {
+        "source": "interface.zip",
+        "member": "Audio/pluck_002.ogg",
+        "rms_db": -22
+      },
+      "output": {
+        "sha256": "adf8334db34ff37b29aaeddbcbe0ff0f5248a33a6a4198b46d9117c697acc747",
+        "bytes": 14558,
+        "duration_seconds": 0.164558,
+        "sample_rate": 44100,
+        "channels": 1,
+        "peak_dbfs": -8.0,
+        "rms_dbfs": -26.912,
+        "loop_seam_delta": 0.0
+      }
+    },
+    "ui_tap.wav": {
+      "recipe": {
+        "source": "interface.zip",
+        "member": "Audio/click_001.ogg",
+        "rms_db": -24
+      },
+      "output": {
+        "sha256": "2708cf9e3eebbf0b007c29dd3564f9b1c8105268e47fd0a7fd48615fb2833c86",
+        "bytes": 8866,
+        "duration_seconds": 0.100023,
+        "sample_rate": 44100,
+        "channels": 1,
+        "peak_dbfs": -8.0,
+        "rms_dbfs": -31.079,
+        "loop_seam_delta": 0.0
+      }
+    },
+    "channel_connect.wav": {
+      "recipe": {
+        "source": "water.zip",
+        "member": "bubble_02.ogg",
+        "rms_db": -22
+      },
+      "output": {
+        "sha256": "47ad56b827a05c7d40315c9328c3b71729a55e9a491bb707afc937ace34cebce",
+        "bytes": 31828,
+        "duration_seconds": 0.360363,
+        "sample_rate": 44100,
+        "channels": 1,
+        "peak_dbfs": -7.999,
+        "rms_dbfs": -22.864,
+        "loop_seam_delta": 0.0
+      }
+    },
+    "plant_bloom.wav": {
+      "recipe": {
+        "source": "jingles.zip",
+        "member": "Audio/Pizzicato jingles/jingles_PIZZI00.ogg",
+        "rms_db": -22
+      },
+      "output": {
+        "sha256": "302a97364620029bd40c633f29b10913dfbb28bd0e436508ae1b954ca97c909b",
+        "bytes": 43630,
+        "duration_seconds": 0.494172,
+        "sample_rate": 44100,
+        "channels": 1,
+        "peak_dbfs": -10.637,
+        "rms_dbfs": -22.0,
+        "loop_seam_delta": 0.0
+      }
+    },
+    "petal_reward.wav": {
+      "recipe": {
+        "source": "jingles.zip",
+        "member": "Audio/Pizzicato jingles/jingles_PIZZI04.ogg",
+        "rms_db": -22
+      },
+      "output": {
+        "sha256": "6b4b4cb83c9e974b79447748cfc8ff352f4e6849b46ca957bdb3bfd93cd224e3",
+        "bytes": 49800,
+        "duration_seconds": 0.564127,
+        "sample_rate": 44100,
+        "channels": 1,
+        "peak_dbfs": -8.611,
+        "rms_dbfs": -22.0,
+        "loop_seam_delta": 0.0
+      }
+    },
+    "victory_chime.wav": {
+      "recipe": {
+        "source": "jingles.zip",
+        "member": "Audio/Pizzicato jingles/jingles_PIZZI01.ogg",
+        "rms_db": -20
+      },
+      "output": {
+        "sha256": "2a550472760fd84a647987a550dbcc6e6f312fd1c732ceab0d3357b4ef8817a2",
+        "bytes": 88452,
+        "duration_seconds": 1.002358,
+        "sample_rate": 44100,
+        "channels": 1,
+        "peak_dbfs": -9.999,
+        "rms_dbfs": -20.0,
+        "loop_seam_delta": 0.0
+      }
+    },
+    "forest_ambience.ogg": {
+      "recipe": {
+        "source": "birds.ogg",
+        "rms_db": -24,
+        "loop": true,
+        "crossfade_seconds": 2.0,
+        "lowpass_hz": 10000
+      },
+      "output": {
+        "sha256": "cdd0763783ea72c8a8497d27c224f81f7f4cb52e7e7f4c09b4b1a7eb0fb2ef9f",
+        "bytes": 462311,
+        "duration_seconds": 28.688254,
+        "sample_rate": 44100,
+        "channels": 2,
+        "peak_dbfs": -8.038,
+        "rms_dbfs": -32.49,
+        "loop_seam_delta": 0.0022953
+      }
+    },
+    "water_flow.ogg": {
+      "recipe": {
+        "source": "river.wav",
+        "rms_db": -24,
+        "loop": true,
+        "start_seconds": 45,
+        "duration_seconds": 64,
+        "crossfade_seconds": 4.0,
+        "lowpass_hz": 6500
+      },
+      "output": {
+        "sha256": "94591b73627eda8128340aa1e9b1f817b1eef29290c9286df8b3cf2ef0e72e64",
+        "bytes": 908269,
+        "duration_seconds": 60.0,
+        "sample_rate": 44100,
+        "channels": 2,
+        "peak_dbfs": -8.523,
+        "rms_dbfs": -27.412,
+        "loop_seam_delta": 0.005194
+      }
+    },
+    "grove_music.ogg": {
+      "recipe": {
+        "source": "heavenly.flac",
+        "rms_db": -25,
+        "loop": true,
+        "preserve_source_loop": true
+      },
+      "output": {
+        "sha256": "35e92b046b3253099ef7ee1ff6610e5650cd1964738597b46cd34d709f85ec03",
+        "bytes": 545952,
+        "duration_seconds": 33.652494,
+        "sample_rate": 44100,
+        "channels": 2,
+        "peak_dbfs": -10.576,
+        "rms_dbfs": -24.979,
+        "loop_seam_delta": 0.002074
+      }
+    }
+  }
+}

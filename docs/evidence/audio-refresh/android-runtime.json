@@ -1,0 +1,75 @@
+{
+  "music_disabled_in_settings": {
+    "started_music_players": 0,
+    "players": [
+      "AudioPlaybackConfiguration piid:39 deviceIds:[] type:android.media.SoundPool u/pid:10237/2350 state:idle attr:AudioAttributes: usage=USAGE_GAME content=CONTENT_TYPE_SONIFICATION flags=0x800(FLAG_MUTE_HAPTIC)  tags= bundle=null sessionId:0 mutedState:none  FormatInfo{isSpatialized=false, channelMask=0x0, sampleRate=0}",
+      "AudioPlaybackConfiguration piid:47 deviceIds:[2] type:android.media.MediaPlayer u/pid:10237/2350 state:paused attr:AudioAttributes: usage=USAGE_GAME content=CONTENT_TYPE_MUSIC flags=0x800(FLAG_MUTE_HAPTIC)  tags= bundle=null sessionId:25 mutedState:none  FormatInfo{isSpatialized=false, channelMask=0x3, sampleRate=44100}",
+      "AudioPlaybackConfiguration piid:55 deviceIds:[2] type:android.media.MediaPlayer u/pid:10237/2350 state:paused attr:AudioAttributes: usage=USAGE_GAME content=CONTENT_TYPE_MUSIC flags=0x800(FLAG_MUTE_HAPTIC)  tags= bundle=null sessionId:33 mutedState:none  FormatInfo{isSpatialized=false, channelMask=0x3, sampleRate=44100}",
+      "AudioPlaybackConfiguration piid:63 deviceIds:[2] type:android.media.MediaPlayer u/pid:10237/2350 state:paused attr:AudioAttributes: usage=USAGE_GAME content=CONTENT_TYPE_MUSIC flags=0x800(FLAG_MUTE_HAPTIC)  tags= bundle=null sessionId:41 mutedState:none  FormatInfo{isSpatialized=false, channelMask=0x3, sampleRate=44100}"
+    ]
+  },
+  "music_reenabled_in_settings": {
+    "started_music_players": 2,
+    "players": [
+      "AudioPlaybackConfiguration piid:39 deviceIds:[] type:android.media.SoundPool u/pid:10237/2350 state:idle attr:AudioAttributes: usage=USAGE_GAME content=CONTENT_TYPE_SONIFICATION flags=0x800(FLAG_MUTE_HAPTIC)  tags= bundle=null sessionId:0 mutedState:none  FormatInfo{isSpatialized=false, channelMask=0x0, sampleRate=0}",
+      "AudioPlaybackConfiguration piid:47 deviceIds:[2] type:android.media.MediaPlayer u/pid:10237/2350 state:started attr:AudioAttributes: usage=USAGE_GAME content=CONTENT_TYPE_MUSIC flags=0x800(FLAG_MUTE_HAPTIC)  tags= bundle=null sessionId:25 mutedState:none  FormatInfo{isSpatialized=false, channelMask=0x3, sampleRate=44100}",
+      "AudioPlaybackConfiguration piid:55 deviceIds:[2] type:android.media.MediaPlayer u/pid:10237/2350 state:started attr:AudioAttributes: usage=USAGE_GAME content=CONTENT_TYPE_MUSIC flags=0x800(FLAG_MUTE_HAPTIC)  tags= bundle=null sessionId:33 mutedState:none  FormatInfo{isSpatialized=false, channelMask=0x3, sampleRate=44100}",
+      "AudioPlaybackConfiguration piid:63 deviceIds:[2] type:android.media.MediaPlayer u/pid:10237/2350 state:paused attr:AudioAttributes: usage=USAGE_GAME content=CONTENT_TYPE_MUSIC flags=0x800(FLAG_MUTE_HAPTIC)  tags= bundle=null sessionId:41 mutedState:none  FormatInfo{isSpatialized=false, channelMask=0x3, sampleRate=44100}"
+    ]
+  },
+  "effects_disabled_in_settings": {
+    "started_music_players": 2,
+    "players": [
+      "AudioPlaybackConfiguration piid:39 deviceIds:[] type:android.media.SoundPool u/pid:10237/2350 state:idle attr:AudioAttributes: usage=USAGE_GAME content=CONTENT_TYPE_SONIFICATION flags=0x800(FLAG_MUTE_HAPTIC)  tags= bundle=null sessionId:0 mutedState:none  FormatInfo{isSpatialized=false, channelMask=0x0, sampleRate=0}",
+      "AudioPlaybackConfiguration piid:47 deviceIds:[2] type:android.media.MediaPlayer u/pid:10237/2350 state:started attr:AudioAttributes: usage=USAGE_GAME content=CONTENT_TYPE_MUSIC flags=0x800(FLAG_MUTE_HAPTIC)  tags= bundle=null sessionId:25 mutedState:none  FormatInfo{isSpatialized=false, channelMask=0x3, sampleRate=44100}",
+      "AudioPlaybackConfiguration piid:55 deviceIds:[2] type:android.media.MediaPlayer u/pid:10237/2350 state:started attr:AudioAttributes: usage=USAGE_GAME content=CONTENT_TYPE_MUSIC flags=0x800(FLAG_MUTE_HAPTIC)  tags= bundle=null sessionId:33 mutedState:none  FormatInfo{isSpatialized=false, channelMask=0x3, sampleRate=44100}",
+      "AudioPlaybackConfiguration piid:63 deviceIds:[2] type:android.media.MediaPlayer u/pid:10237/2350 state:paused attr:AudioAttributes: usage=USAGE_GAME content=CONTENT_TYPE_MUSIC flags=0x800(FLAG_MUTE_HAPTIC)  tags= bundle=null sessionId:41 mutedState:none  FormatInfo{isSpatialized=false, channelMask=0x3, sampleRate=44100}"
+    ]
+  },
+  "gameplay_with_effects_disabled": {
+    "started_music_players": 2,
+    "players": [
+      "AudioPlaybackConfiguration piid:39 deviceIds:[] type:android.media.SoundPool u/pid:10237/2350 state:idle attr:AudioAttributes: usage=USAGE_GAME content=CONTENT_TYPE_SONIFICATION flags=0x800(FLAG_MUTE_HAPTIC)  tags= bundle=null sessionId:0 mutedState:none  FormatInfo{isSpatialized=false, channelMask=0x0, sampleRate=0}",
+      "AudioPlaybackConfiguration piid:47 deviceIds:[2] type:android.media.MediaPlayer u/pid:10237/2350 state:started attr:AudioAttributes: usage=USAGE_GAME content=CONTENT_TYPE_MUSIC flags=0x800(FLAG_MUTE_HAPTIC)  tags= bundle=null sessionId:25 mutedState:none  FormatInfo{isSpatialized=false, channelMask=0x3, sampleRate=44100}",
+      "AudioPlaybackConfiguration piid:55 deviceIds:[2] type:android.media.MediaPlayer u/pid:10237/2350 state:started attr:AudioAttributes: usage=USAGE_GAME content=CONTENT_TYPE_MUSIC flags=0x800(FLAG_MUTE_HAPTIC)  tags= bundle=null sessionId:33 mutedState:none  FormatInfo{isSpatialized=false, channelMask=0x3, sampleRate=44100}",
+      "AudioPlaybackConfiguration piid:63 deviceIds:[2] type:android.media.MediaPlayer u/pid:10237/2350 state:paused attr:AudioAttributes: usage=USAGE_GAME content=CONTENT_TYPE_MUSIC flags=0x800(FLAG_MUTE_HAPTIC)  tags= bundle=null sessionId:41 mutedState:none  FormatInfo{isSpatialized=false, channelMask=0x3, sampleRate=44100}"
+    ]
+  },
+  "settings_restored_both_enabled": {
+    "started_music_players": 2,
+    "players": [
+      "AudioPlaybackConfiguration piid:39 deviceIds:[] type:android.media.SoundPool u/pid:10237/2350 state:idle attr:AudioAttributes: usage=USAGE_GAME content=CONTENT_TYPE_SONIFICATION flags=0x800(FLAG_MUTE_HAPTIC)  tags= bundle=null sessionId:0 mutedState:none  FormatInfo{isSpatialized=false, channelMask=0x0, sampleRate=0}",
+      "AudioPlaybackConfiguration piid:47 deviceIds:[2] type:android.media.MediaPlayer u/pid:10237/2350 state:started attr:AudioAttributes: usage=USAGE_GAME content=CONTENT_TYPE_MUSIC flags=0x800(FLAG_MUTE_HAPTIC)  tags= bundle=null sessionId:25 mutedState:none  FormatInfo{isSpatialized=false, channelMask=0x3, sampleRate=44100}",
+      "AudioPlaybackConfiguration piid:55 deviceIds:[2] type:android.media.MediaPlayer u/pid:10237/2350 state:started attr:AudioAttributes: usage=USAGE_GAME content=CONTENT_TYPE_MUSIC flags=0x800(FLAG_MUTE_HAPTIC)  tags= bundle=null sessionId:33 mutedState:none  FormatInfo{isSpatialized=false, channelMask=0x3, sampleRate=44100}",
+      "AudioPlaybackConfiguration piid:63 deviceIds:[2] type:android.media.MediaPlayer u/pid:10237/2350 state:paused attr:AudioAttributes: usage=USAGE_GAME content=CONTENT_TYPE_MUSIC flags=0x800(FLAG_MUTE_HAPTIC)  tags= bundle=null sessionId:41 mutedState:none  FormatInfo{isSpatialized=false, channelMask=0x3, sampleRate=44100}"
+    ]
+  },
+  "gameplay_restored_both_enabled": {
+    "started_music_players": 3,
+    "players": [
+      "AudioPlaybackConfiguration piid:39 deviceIds:[] type:android.media.SoundPool u/pid:10237/2350 state:idle attr:AudioAttributes: usage=USAGE_GAME content=CONTENT_TYPE_SONIFICATION flags=0x800(FLAG_MUTE_HAPTIC)  tags= bundle=null sessionId:0 mutedState:none  FormatInfo{isSpatialized=false, channelMask=0x0, sampleRate=0}",
+      "AudioPlaybackConfiguration piid:47 deviceIds:[2] type:android.media.MediaPlayer u/pid:10237/2350 state:started attr:AudioAttributes: usage=USAGE_GAME content=CONTENT_TYPE_MUSIC flags=0x800(FLAG_MUTE_HAPTIC)  tags= bundle=null sessionId:25 mutedState:none  FormatInfo{isSpatialized=false, channelMask=0x3, sampleRate=44100}",
+      "AudioPlaybackConfiguration piid:55 deviceIds:[2] type:android.media.MediaPlayer u/pid:10237/2350 state:started attr:AudioAttributes: usage=USAGE_GAME content=CONTENT_TYPE_MUSIC flags=0x800(FLAG_MUTE_HAPTIC)  tags= bundle=null sessionId:33 mutedState:none  FormatInfo{isSpatialized=false, channelMask=0x3, sampleRate=44100}",
+      "AudioPlaybackConfiguration piid:63 deviceIds:[2] type:android.media.MediaPlayer u/pid:10237/2350 state:started attr:AudioAttributes: usage=USAGE_GAME content=CONTENT_TYPE_MUSIC flags=0x800(FLAG_MUTE_HAPTIC)  tags= bundle=null sessionId:41 mutedState:none  FormatInfo{isSpatialized=false, channelMask=0x3, sampleRate=44100}"
+    ]
+  },
+  "background": {
+    "started_music_players": 0,
+    "players": [
+      "AudioPlaybackConfiguration piid:39 deviceIds:[] type:android.media.SoundPool u/pid:10237/2350 state:idle attr:AudioAttributes: usage=USAGE_GAME content=CONTENT_TYPE_SONIFICATION flags=0x800(FLAG_MUTE_HAPTIC)  tags= bundle=null sessionId:0 mutedState:none  FormatInfo{isSpatialized=false, channelMask=0x0, sampleRate=0}",
+      "AudioPlaybackConfiguration piid:47 deviceIds:[2] type:android.media.MediaPlayer u/pid:10237/2350 state:paused attr:AudioAttributes: usage=USAGE_GAME content=CONTENT_TYPE_MUSIC flags=0x800(FLAG_MUTE_HAPTIC)  tags= bundle=null sessionId:25 mutedState:none  FormatInfo{isSpatialized=false, channelMask=0x3, sampleRate=44100}",
+      "AudioPlaybackConfiguration piid:55 deviceIds:[2] type:android.media.MediaPlayer u/pid:10237/2350 state:paused attr:AudioAttributes: usage=USAGE_GAME content=CONTENT_TYPE_MUSIC flags=0x800(FLAG_MUTE_HAPTIC)  tags= bundle=null sessionId:33 mutedState:none  FormatInfo{isSpatialized=false, channelMask=0x3, sampleRate=44100}",
+      "AudioPlaybackConfiguration piid:63 deviceIds:[2] type:android.media.MediaPlayer u/pid:10237/2350 state:paused attr:AudioAttributes: usage=USAGE_GAME content=CONTENT_TYPE_MUSIC flags=0x800(FLAG_MUTE_HAPTIC)  tags= bundle=null sessionId:41 mutedState:none  FormatInfo{isSpatialized=false, channelMask=0x3, sampleRate=44100}"
+    ]
+  },
+  "resumed_gameplay": {
+    "started_music_players": 3,
+    "players": [
+      "AudioPlaybackConfiguration piid:39 deviceIds:[] type:android.media.SoundPool u/pid:10237/2350 state:idle attr:AudioAttributes: usage=USAGE_GAME content=CONTENT_TYPE_SONIFICATION flags=0x800(FLAG_MUTE_HAPTIC)  tags= bundle=null sessionId:0 mutedState:none  FormatInfo{isSpatialized=false, channelMask=0x0, sampleRate=0}",
+      "AudioPlaybackConfiguration piid:47 deviceIds:[2] type:android.media.MediaPlayer u/pid:10237/2350 state:started attr:AudioAttributes: usage=USAGE_GAME content=CONTENT_TYPE_MUSIC flags=0x800(FLAG_MUTE_HAPTIC)  tags= bundle=null sessionId:25 mutedState:none  FormatInfo{isSpatialized=false, channelMask=0x3, sampleRate=44100}",
+      "AudioPlaybackConfiguration piid:55 deviceIds:[2] type:android.media.MediaPlayer u/pid:10237/2350 state:started attr:AudioAttributes: usage=USAGE_GAME content=CONTENT_TYPE_MUSIC flags=0x800(FLAG_MUTE_HAPTIC)  tags= bundle=null sessionId:33 mutedState:none  FormatInfo{isSpatialized=false, channelMask=0x3, sampleRate=44100}",
+      "AudioPlaybackConfiguration piid:63 deviceIds:[2] type:android.media.MediaPlayer u/pid:10237/2350 state:started attr:AudioAttributes: usage=USAGE_GAME content=CONTENT_TYPE_MUSIC flags=0x800(FLAG_MUTE_HAPTIC)  tags= bundle=null sessionId:41 mutedState:none  FormatInfo{isSpatialized=false, channelMask=0x3, sampleRate=44100}"
+    ]
+  },
+  "decoder_error_log": ""
+}

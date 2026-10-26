@@ -1,6 +1,6 @@
 # Asset License & Attribution Inventory — Ripple Grove 2.0
 
-All 3D diorama sprites, procedural UI NinePatches, synthesized audio tracks, and AngelCode bitmap fonts in **Ripple Grove — Living Rings** are **100% original, clean-room generated assets** produced specifically for this project. No third-party copyrighted or restricted-license assets are bundled.
+**Ripple Grove — Living Rings** combines project-generated visual assets with third-party audio released under CC0. The audio sources, authors and adaptations are recorded below; source and shipped-file hashes are recorded in [`docs/audio-assets.lock.json`](docs/audio-assets.lock.json). The visual-asset sections retain their existing generation records. This inventory does not establish the provenance or license of the underlying font used to rasterize the bitmap fonts, or replace a dependency-license review.
 
 ---
 
@@ -55,7 +55,22 @@ Generated via [`scripts/GenerateBitmapFont.java`](file:///Users/alien/.gemini/an
 
 ---
 
-## 4. Synthesized Audio (`android/assets/audio/`)
+## 4. Third-Party Audio (`android/assets/audio/`)
 
-Generated via [`scripts/generate_audio_and_store_assets.py`](file:///Users/alien/.gemini/antigravity/scratch/ripple-grove/scripts/generate_audio_and_store_assets.py) as 44.1 kHz 16-bit PCM WAV files:
-- `forest_ambience.wav`, `water_flow.wav`, `ring_click.wav`, `ui_tap.wav`, `channel_connect.wav`, `plant_bloom.wav`, `petal_reward.wav`, `victory_chime.wav`.
+The former synthesized sounds were replaced on 2026-10-26 with the following CC0 assets. Each linked publisher page identifies the license as [CC0 1.0 Universal](https://creativecommons.org/publicdomain/zero/1.0/), allowing commercial use and adaptation without required attribution. The credits below are retained voluntarily.
+
+| Shipped file | Original file | Author and source | License |
+| :--- | :--- | :--- | :--- |
+| `ring_click.wav` | `Audio/pluck_002.ogg` | [Kenney — Interface Sounds](https://kenney.nl/assets/interface-sounds) | CC0 1.0 |
+| `ui_tap.wav` | `Audio/click_001.ogg` | [Kenney — Interface Sounds](https://kenney.nl/assets/interface-sounds) | CC0 1.0 |
+| `channel_connect.wav` | `bubble_02.ogg` | [rubberduck — 40 CC0 water / splash / slime SFX](https://opengameart.org/content/40-cc0-water-splash-slime-sfx) | CC0 1.0 |
+| `plant_bloom.wav` | `Audio/Pizzicato jingles/jingles_PIZZI00.ogg` | [Kenney — Music Jingles](https://kenney.nl/assets/music-jingles) | CC0 1.0 |
+| `petal_reward.wav` | `Audio/Pizzicato jingles/jingles_PIZZI04.ogg` | [Kenney — Music Jingles](https://kenney.nl/assets/music-jingles) | CC0 1.0 |
+| `victory_chime.wav` | `Audio/Pizzicato jingles/jingles_PIZZI01.ogg` | [Kenney — Music Jingles](https://kenney.nl/assets/music-jingles) | CC0 1.0 |
+| `forest_ambience.ogg` | `birds-isaiah658_0.ogg` | [isaiah658 — Ambient Bird Sounds](https://opengameart.org/content/ambient-bird-sounds) | CC0 1.0 |
+| `water_flow.ogg` | `park_ambience_river.wav` | [Thimras — Park ambiences](https://opengameart.org/content/park-ambiences) | CC0 1.0 |
+| `grove_music.ogg` | `Heavenly Loop.flac` | [isaiah658 — Heavenly Loop](https://opengameart.org/content/heavenly-loop) | CC0 1.0 |
+
+Adaptations are prepared by [`scripts/prepare_audio.py`](scripts/prepare_audio.py). Short effects are exported as PCM WAV; longer layers are encoded as Ogg Vorbis. The bird recording has a two-second crossfade at the loop join (28.688-second output). The river uses seconds 45–109 of the original recording with a four-second crossfade (60-second output). Heavenly Loop retains its approximately 33.652-second musical cycle. Level balancing and file-specific processing are documented by the preparation script and lock file.
+
+[`docs/audio-refresh.md`](docs/audio-refresh.md) documents playback behavior and regeneration. `scripts/generate_audio_and_store_assets.py` now generates store icons only and must not recreate the retired synthesized audio.

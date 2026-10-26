@@ -1,13 +1,13 @@
 # Google Play yayın dosyaları — Ripple Grove
 
-Bu paket, reklamsız Android `1.0.0` sürümü için hazırlanmıştır. Paket adı `com.ripplegrove.livingrings`; mağaza hesabı `fehmi@kaizokuoni.com` olmalıdır.
+Bu paket, reklamsız Android `1.0.2` sürümü için hazırlanmıştır. Paket adı `com.ripplegrove.livingrings`; mağaza hesabı `fehmi@kaizokuoni.com` olmalıdır.
 
 ## Dosyalar
 
-- `metadata/en-US/` ve `metadata/tr-TR/`: başlık, kısa açıklama, tam açıklama ve `changelogs/1.txt`
+- `metadata/en-US/` ve `metadata/tr-TR/`: başlık, kısa açıklama, tam açıklama ve sürüme göre `changelogs/*.txt`
 - Her dilin `images/icon.png`: mevcut uygulama simgesi, 512×512 PNG
 - Her dilin `images/featureGraphic.jpg`: mevcut özellik görselinin alfa kanalsız JPEG kopyası, 1024×500
-- `release-notes.json`: iki dilde ilk sürüm notları
+- `release-notes.json`: iki dilde güncel sürüm notları
 - `listing-character-counts.json`: karakter sayıları
 - `../Evidence/20261017/`: yerel doğrulama kanıtları
 
@@ -17,8 +17,8 @@ Bu paket, reklamsız Android `1.0.0` sürümü için hazırlanmıştır. Paket a
 
 | Dil | Başlık / 30 | Kısa / 80 | Tam / 4000 | Sürüm notu / 500 |
 | --- | ---: | ---: | ---: | ---: |
-| en-US | 26 | 74 | 1555 | 270 |
-| tr-TR | 28 | 70 | 1593 | 296 |
+| en-US | 26 | 74 | 1555 | 277 |
+| tr-TR | 28 | 70 | 1593 | 269 |
 
 ## Yerel doğrulama
 

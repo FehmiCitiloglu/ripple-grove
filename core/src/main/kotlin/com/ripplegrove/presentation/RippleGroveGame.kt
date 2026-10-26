@@ -124,6 +124,7 @@ class RippleGroveGame(
     private var privacyPolicyPages: List<String> = emptyList()
     private var privacyPolicyPage: Int = 0
     private val plantBurstTriggered = BooleanArray(8)
+    private var focusedPlantIndex: Int = -1
 
     private var stateTime: Float = 0f
     private var splashTimer: Float = 0f
@@ -210,6 +211,7 @@ class RippleGroveGame(
 
     fun navigateTo(screen: ScreenId) {
         currentScreen = screen
+        focusedPlantIndex = -1
         dragActiveRing = -1
         activePointerId = -1
         particles.clear()
@@ -227,6 +229,7 @@ class RippleGroveGame(
 
     private fun resetCurrentLevel(session: PuzzleSession) {
         session.reset()
+        focusedPlantIndex = -1
         lastCompletionOutcome = null
         for (i in plantBurstTriggered.indices) plantBurstTriggered[i] = false
     }
@@ -265,6 +268,7 @@ class RippleGroveGame(
     override fun render() {
         val rawDt = Gdx.graphics.deltaTime
         val dt = rawDt.coerceIn(0f, 0.05f)
+        assets.updateAudio(dt)
         val settings = saveManager.state.settings
         perfMonitor.recordFrame(rawDt, settings.graphicsQuality, settings.reducedMotion, currentScreen.name)
         val quality = perfMonitor.effectiveQuality(settings.graphicsQuality, settings.reducedMotion)
@@ -1084,18 +1088,18 @@ class RippleGroveGame(
         }
 
         // 4. Staged Plant Restoration Pads around Outer Shoreline
-        val plantRadiusDist = outerRingBoundary + 32f * victoryZoom
         for ((pIdx, plant) in level.plants.withIndex()) {
             val angleDeg = plant.worldSector * session.degreesPerSector
             val rad = Math.toRadians((90.0 - angleDeg))
             val cosA = cos(rad).toFloat()
             val sinA = sin(rad).toFloat()
-            val px = cx + cosA * plantRadiusDist
-            val py = cy + sinA * plantRadiusDist
+            val px = PlantTargetLayout.plantX(cx, plant.worldSector, session.sectorCount, victoryZoom)
+            val py = PlantTargetLayout.plantY(cy, plant.worldSector, session.sectorCount, victoryZoom)
             val rimX = cx + cosA * outerRingBoundary
             val rimY = cy + sinA * outerRingBoundary
 
             val bloom = session.plantBloomProgress[pIdx]
+            val isWatered = plant.id in sim.wateredPlantIds
 
             // Stage 1: Water arrives visibly in the root conduit
             shapeRenderer.color = DesignTokens.warmSand
@@ -1103,11 +1107,16 @@ class RippleGroveGame(
             shapeRenderer.color = if (bloom > 0.05f) tmpWaterColor else palette.dryChannelTrough
             shapeRenderer.rectLine(rimX, rimY, px, py, 10f)
 
+            // A consistent target rim separates irrigation goals from shoreline decoration.
+            shapeRenderer.color = if (pIdx == focusedPlantIndex) DesignTokens.creamText
+                else if (isWatered) DesignTokens.waterTurquoise else DesignTokens.goldAccent
+            shapeRenderer.circle(px, py, PlantTargetLayout.PAD_RADIUS + if (pIdx == focusedPlantIndex) 6f else 3f, 32)
+
             // Stage 2: Soil darkens from dry sand to moist earth
             val soilStage = (bloom / 0.35f).coerceIn(0f, 1f)
             tmpColor2.set(palette.drySoil).lerp(DesignTokens.dryEarth, soilStage)
             shapeRenderer.color = tmpColor2
-            shapeRenderer.circle(px, py, 33f + bloom * 5f, 24)
+            shapeRenderer.circle(px, py, PlantTargetLayout.PAD_RADIUS + bloom * 2f, 32)
 
             // Stage 3: Fresh grass grows outward
             if (bloom > 0.22f) {
@@ -1157,8 +1166,10 @@ class RippleGroveGame(
                     else -> "sprites/flower_bush.png"
                 }
                 assets.getTexture(propPath)?.let { tex ->
-                    val sz = (46f + irrigatedRatio * 10f) * victoryZoom
+                    val sz = (36f + irrigatedRatio * 6f) * victoryZoom
+                    batch.setColor(1f, 1f, 1f, 0.70f)
                     batch.draw(tex, dx - sz * 0.5f, dy - sz * 0.5f, sz, sz)
+                    batch.setColor(Color.WHITE)
                 }
             }
         }
@@ -1171,10 +1182,8 @@ class RippleGroveGame(
 
         // Staged 3D Plant Growth & Butterflies
         for ((pIdx, plant) in level.plants.withIndex()) {
-            val angleDeg = plant.worldSector * session.degreesPerSector
-            val rad = Math.toRadians((90.0 - angleDeg))
-            val px = cx + cos(rad).toFloat() * plantRadiusDist
-            val py = cy + sin(rad).toFloat() * plantRadiusDist
+            val px = PlantTargetLayout.plantX(cx, plant.worldSector, session.sectorCount, victoryZoom)
+            val py = PlantTargetLayout.plantY(cy, plant.worldSector, session.sectorCount, victoryZoom)
             val bloom = session.plantBloomProgress[pIdx]
             val sway = if (settings.reducedMotion) 0f else sin(stateTime * 2.8f + pIdx) * 3f
 
@@ -1194,8 +1203,9 @@ class RippleGroveGame(
 
             // Main plant sprite with smooth elastic bloom scale
             val spritePath = if (bloom >= 0.45f) plant.species.bloomSprite else plant.species.dormantSprite
-            val elasticBounce = if (bloom > 0.45f && bloom < 0.95f) sin((bloom - 0.45f) * 2f * MathUtils.PI) * 10f else 0f
-            val scale = (68f + bloom * 24f + elasticBounce) * victoryZoom
+            val elasticBounce = if (!settings.reducedMotion && bloom > 0.45f && bloom < 0.95f) sin((bloom - 0.45f) * 2f * MathUtils.PI) * 8f else 0f
+            val focusScale = if (!session.victoryTriggered && pIdx == focusedPlantIndex) 1.08f else 1f
+            val scale = (112f + bloom * 16f + elasticBounce) * victoryZoom * focusScale
 
             assets.getTexture(spritePath)?.let { tex ->
                 batch.draw(tex, px - scale * 0.5f + sway, py - scale * 0.45f, scale, scale)
@@ -1211,6 +1221,35 @@ class RippleGroveGame(
                 }
             }
         }
+
+        // Persistent shape cues remain readable without color or animation.
+        batch.end()
+        shapeRenderer.begin(ShapeRenderer.ShapeType.Filled)
+        for ((pIdx, plant) in level.plants.withIndex()) {
+            val bx = PlantTargetLayout.badgeX(cx, plant.worldSector, session.sectorCount, victoryZoom)
+            val by = PlantTargetLayout.badgeY(cy, plant.worldSector, session.sectorCount, victoryZoom)
+            val watered = plant.id in sim.wateredPlantIds
+            val accent = if (watered) DesignTokens.waterTurquoise else DesignTokens.goldAccent
+            shapeRenderer.color = if (pIdx == focusedPlantIndex) DesignTokens.creamText else accent
+            shapeRenderer.circle(bx, by, PlantTargetLayout.BADGE_RADIUS + 3f, 24)
+            shapeRenderer.color = DesignTokens.forestCard
+            shapeRenderer.circle(bx, by, PlantTargetLayout.BADGE_RADIUS, 24)
+            shapeRenderer.color = accent
+            if (watered) {
+                shapeRenderer.rectLine(bx - 7f, by, bx - 2f, by - 5f, 3.5f)
+                shapeRenderer.rectLine(bx - 2f, by - 5f, bx + 8f, by + 6f, 3.5f)
+            } else {
+                shapeRenderer.circle(bx, by - 3f, 6f, 16)
+                shapeRenderer.triangle(bx - 5.5f, by - 1f, bx + 5.5f, by - 1f, bx, by + 9f)
+            }
+            if (plant.isOptionalBonus) {
+                // A small sparkle distinguishes bonus targets from required targets.
+                shapeRenderer.rectLine(bx + 14f, by + 7f, bx + 14f, by + 17f, 2f)
+                shapeRenderer.rectLine(bx + 9f, by + 12f, bx + 19f, by + 12f, 2f)
+            }
+        }
+        shapeRenderer.end()
+        batch.begin()
 
         // Batched particles
         drawParticlesInBatch()
@@ -1279,6 +1318,7 @@ class RippleGroveGame(
                 captionFont.color = DesignTokens.creamText
                 captionFont.draw(batch, tr(tutKey), 48f, bannerY + 49f, w - 96f, Align.center, true)
             }
+            renderPlantGuide(session, cx, cy)
         }
         batch.end()
 
@@ -1317,6 +1357,37 @@ class RippleGroveGame(
             renderActivePlayBottomControls(session)
         } else if (session.victoryTimer >= 0.42f || settings.reducedMotion) {
             renderVictoryOverlay(session)
+        }
+    }
+
+    /** Target inspection never changes rotations, moves, hints, or progression. */
+    private fun renderPlantGuide(session: PuzzleSession, cx: Float, cy: Float) {
+        val w = viewport.worldWidth
+        val cardY = cy - 466f
+        var requiredCount = 0
+        var wateredCount = 0
+        for (plant in session.level.plants) {
+            if (!plant.isOptionalBonus) {
+                requiredCount++
+                if (plant.id in session.simulation.wateredPlantIds) wateredCount++
+            }
+        }
+        assets.cardNinePatch?.let { card ->
+            batch.setColor(0.06f, 0.20f, 0.17f, 0.97f)
+            card.draw(batch, 36f, cardY, w - 72f, 110f)
+        }
+        batch.setColor(Color.WHITE)
+        drawCenteredText(sectionFont, "${tr("plants_watered")}: $wateredCount / $requiredCount", cx, cardY + 87f, DesignTokens.creamText)
+        val focused = session.level.plants.getOrNull(focusedPlantIndex)
+        if (focused != null) {
+            val watered = focused.id in session.simulation.wateredPlantIds
+            val statusKey = if (watered) "plant_watered" else "plant_needs_water"
+            val bonus = if (focused.isOptionalBonus) " • ${tr("plant_bonus")}" else ""
+            drawCenteredText(bodyFont, tr(focused.species.nameKey), cx, cardY + 56f, DesignTokens.creamText)
+            drawCenteredText(captionFont, tr(statusKey) + bonus, cx, cardY + 25f, if (watered) DesignTokens.waterTurquoise else DesignTokens.goldAccent)
+        } else {
+            drawCenteredText(captionFont, tr("plants_goal_help"), cx, cardY + 55f, DesignTokens.goldAccent)
+            drawCenteredText(captionFont, tr("plants_tap_help"), cx, cardY + 25f, DesignTokens.creamText)
         }
     }
 
@@ -2223,11 +2294,21 @@ class RippleGroveGame(
             // If in PLAY screen and puzzle not yet won, check if user touched a rotatable ring
             val session = activeSession
             if (currentScreen == ScreenId.PLAY && session != null && !session.victoryTriggered) {
+                val plantIndex = PlantTargetLayout.findPlantAt(
+                    session.level.plants, session.sectorCount, islandCenterX, islandCenterY,
+                    touchWorld.x, touchWorld.y
+                )
+                if (plantIndex >= 0) {
+                    focusedPlantIndex = plantIndex
+                    assets.playUiTap(saveManager.state.settings)
+                    return true
+                }
+                focusedPlantIndex = -1
                 val dx = touchWorld.x - islandCenterX
                 val dy = touchWorld.y - islandCenterY
                 val dist = hypot(dx, dy)
                 val innerSpringRadius = 52f
-                val outerRingBoundary = 244f
+                val outerRingBoundary = PlantTargetLayout.RING_TOUCH_OUTER_RADIUS
                 if (dist in innerSpringRadius..outerRingBoundary) {
                     val ringBandWidth = (236f - 56f) / session.ringCount.toFloat()
                     val rIdx = ((dist - 56f) / ringBandWidth).toInt().coerceIn(0, session.ringCount - 1)

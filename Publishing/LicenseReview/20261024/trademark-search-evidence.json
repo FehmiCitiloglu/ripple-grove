@@ -1,0 +1,69 @@
+{
+  "date": "2026-10-24",
+  "source": "https://www.turkpatent.gov.tr/arastirma-yap?form=trademark",
+  "method": "Live browser accessibility observations; all mark types and all Nice classes",
+  "queries": [
+    {
+      "term": "ripple grove",
+      "match": "contains",
+      "result": "Sonuç bulunamadı"
+    },
+    {
+      "term": "living rings",
+      "match": "contains",
+      "result": "Sonuç bulunamadı"
+    },
+    {
+      "term": "canlı halkalar",
+      "match": "contains",
+      "result": "Sonuç bulunamadı"
+    },
+    {
+      "term": "ripple",
+      "match": "contains",
+      "record_count": 33,
+      "pages": 2,
+      "scope": "First page observed; not all 33 records reviewed"
+    },
+    {
+      "term": "ripple",
+      "match": "equals",
+      "record_count": 12,
+      "pages": 1
+    }
+  ],
+  "record_reviewed": {
+    "application": "2017/95364",
+    "registration_date": "2018-12-07",
+    "mark": "ripple",
+    "holder": "RIPPLE LABS INC.",
+    "international_registration": "1370036",
+    "header_classes": [
+      "09",
+      "36",
+      "38",
+      "42"
+    ],
+    "goods_services_table_classes": [
+      "36",
+      "38",
+      "42"
+    ],
+    "goods_services_summary": "Financial and payment services, virtual currency, electronic financial data transmission, financial platform SaaS and virtual currency storage. No game goods/services shown in the displayed table.",
+    "decision": "KISMİ YAYIN",
+    "decision_reason": "5/1 (ç)",
+    "current_status_field": "-",
+    "limitation": "Header class list is not a substitute for the accepted goods/services and full registration file."
+  },
+  "uspto_tsdr": {
+    "serial": "85858297",
+    "browser_result": "429 Too Many Requests",
+    "current_official_status_verified": false
+  },
+  "not_completed": [
+    "EUIPO/TMview search set",
+    "WIPO global search set",
+    "All target jurisdictions",
+    "Comprehensive similarity/logo search"
+  ]
+}

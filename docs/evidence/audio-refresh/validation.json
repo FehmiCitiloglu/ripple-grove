@@ -1,0 +1,21 @@
+{
+  "date": "2026-10-26",
+  "core_tests": {
+    "tests": 35,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "audio_tests": 7
+  },
+  "android_debug_build": "passed",
+  "android_debug_lint": {
+    "errors": 0,
+    "warnings": 21
+  },
+  "asset_count": 9,
+  "apk_audio_hash_match": true,
+  "apk_sha256": "5a49ca65dfe70781ab69a5859b057c1fe6a948f7efd6b1b96654a8fe06234f76",
+  "emulator": "Pixel_10a / sdk_gphone16k_arm64",
+  "physical_device_tested": false,
+  "preview_is_device_recording": false
+}
